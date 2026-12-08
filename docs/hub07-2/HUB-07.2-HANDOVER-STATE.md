@@ -6,10 +6,11 @@
 **当前状态**：一期代码改动 **已完成并提交**；性能矩阵与门禁 **已完成**；
 视觉验收与功能回归 **未完成**（本轮在此暂停）。
 
-> **接手后续（2026-12-08 22:55）**：本文件是暂停点快照，下文 §3 的两项阻塞已补齐——
+> **接手后续（2026-12-08 23:12）**：本文件是暂停点快照，下文 §3 的两项阻塞已补齐——
 > 功能回归见 `HUB-07.2-REGRESSION-REPORT.md`（双侧 9 步 / 8 断言全 PASS），
-> 视觉验收见 `HUB-07.2-VISUAL-QA.md`（静态场景 DPR1+DPR2、动态场景 DPR1）。
-> 仍**未推送、未开 Draft PR**。
+> 视觉验收见 `HUB-07.2-VISUAL-QA.md`（静态场景 DPR1+DPR2；新增 §2.3 结算页胜者立绘）。
+> 已推送分支并创建 **Draft PR #4**：<https://github.com/Xin-zimu/bluff-tavern/pull/4>
+> 未合并、未部署、未触碰生产。
 
 ---
 
@@ -160,4 +161,5 @@ gh pr create --draft --base codex/v7.2-party-expansion --title "HUB-07.2 诡牌�
 
 - `/srv/bluff-tavern` 未触碰：仍 53 文件 / 89 MB，仓库在 `9e7f88b`，服务未重启；
 - 未改 `sw.js`、Nginx、Cloudflare、Basic Auth、服务端与协议；
-- 未推送、未开 PR、未部署。
+- 已推送 `feature/hub07-2-tavern-performance` 并创建 **Draft PR #4**（未合并、未部署）：
+  <https://github.com/Xin-zimu/bluff-tavern/pull/4>
