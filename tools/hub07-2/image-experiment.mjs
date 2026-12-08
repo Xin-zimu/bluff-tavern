@@ -62,6 +62,21 @@ for (const i of ['spyglass', 'swap_glove', 'wax_seal', 'wooden_mug', 'pocket_wat
 
 const WEBP_Q = [95, 90, 85, 80, 75, 70]
 const AVIF_Q = [70, 60, 50, 40, 32]
+
+// 发布参数（一期）：按类别定画质，参照 HUB-07.2-VISUAL-QA 的实测结论
+// 角色/UI 用高质量保边缘与金属反光；背景可用中高档；特效宽容度高。
+const SHIP = {
+  char_idle: { q: 90, alphaQuality: 100 },
+  char_eliminated: { q: 90, alphaQuality: 100 },
+  char_victory: { q: 86, alphaQuality: 100 },
+  item: { q: 90, alphaQuality: 100 },
+  card: { q: 88, alphaQuality: 100 },
+  ui: { q: 90, alphaQuality: 100 },
+  texture: { q: 85, alphaQuality: 100 },
+  background: { q: 88, alphaQuality: 100, smartSubsample: false },
+  effect: { q: 85, alphaQuality: 100 },
+  cinematic: { q: 85, alphaQuality: 100 },
+}
 const SAMPLES = [
   'assets/characters/wolf/idle.png',
   'assets/characters/cat/victory.png',
@@ -279,8 +294,65 @@ async function variant() {
   console.log(JSON.stringify({ converted: converted.length, patched, totalsMB: { png: +(totals.png / 1048576).toFixed(2), webp: +(totals.webp / 1048576).toFixed(2) } }, null, 1))
 }
 
+// 发布产物：从 PNG 源目录生成 .webp 到 public/assets（同目录同基名），并输出旧→新映射表。
+// 原 PNG 由 assets/published-png/ 保留（git mv 迁出 public，避免随包发布）。
+async function ship() {
+  const srcRoot = resolve(argv.src || 'assets/published-png')
+  const destRoot = resolve(argv.dest || 'apps/web/public/assets')
+  const mapPath = resolve(argv.map || 'docs/hub07-2/asset-map.csv')
+  const pngs = walk(srcRoot, srcRoot).filter((f) => f.toLowerCase().endsWith('.png'))
+  if (!pngs.length) throw new Error(`no png under ${srcRoot}`)
+  const rows = []
+  for (const rel of pngs.sort()) {
+    const spec = SPEC[`assets/${rel}`]
+    if (!spec) throw new Error(`no spec for ${rel}`)
+    const q = SHIP[spec.kind]
+    if (!q) throw new Error(`no ship params for kind ${spec.kind}`)
+    const srcPath = join(srcRoot, rel)
+    const base = await sharp(srcPath).resize({ width: spec.maxW || undefined, height: spec.maxH || undefined, fit: 'inside', kernel: 'lanczos3' }).toBuffer()
+    const meta = await sharp(base).metadata()
+    const webp = await sharp(base)
+      .webp({ quality: q.q, alphaQuality: q.alphaQuality, effort: 6, ...(q.smartSubsample === false ? { smartSubsample: false } : {}) })
+      .toBuffer()
+    const destRel = rel.replace(/\.png$/, '.webp')
+    const destPath = join(destRoot, destRel)
+    mkdirSync(dirname(destPath), { recursive: true })
+    writeFileSync(destPath, webp)
+    const srcBuf = readFileSync(srcPath)
+    rows.push({
+      old_url: `/assets/${rel}`,
+      new_url: `/assets/${destRel}`,
+      kind: spec.kind,
+      src_px: `${meta.width}x${meta.height}`,
+      png_bytes: srcBuf.length,
+      png_sha256: createHash('sha256').update(srcBuf).digest('hex').slice(0, 16),
+      webp_bytes: webp.length,
+      webp_sha256: createHash('sha256').update(webp).digest('hex').slice(0, 16),
+      quality: q.q,
+      ratio: +(srcBuf.length / webp.length).toFixed(1),
+    })
+  }
+  const total = rows.reduce((s, r) => ({ png: s.png + r.png_bytes, webp: s.webp + r.webp_bytes }), { png: 0, webp: 0 })
+  mkdirSync(dirname(mapPath), { recursive: true })
+  const header = ['old_url', 'new_url', 'kind', 'src_px', 'png_bytes', 'png_sha256', 'webp_bytes', 'webp_sha256', 'quality', 'ratio']
+  writeFileSync(mapPath, [header.join(','), ...rows.map((r) => header.map((k) => r[k]).join(','))].join('\n') + '\n')
+  writeFileSync(mapPath.replace(/\.csv$/, '.json'), JSON.stringify({ totals: { ...total, count: rows.length, ratio: +(total.png / total.webp).toFixed(2) }, rows }, null, 1))
+  console.log(JSON.stringify({ files: rows.length, pngMiB: +(total.png / 1048576).toFixed(2), webpMiB: +(total.webp / 1048576).toFixed(2), ratio: +(total.png / total.webp).toFixed(1), map: mapPath }, null, 1))
+  const byKind = {}
+  for (const r of rows) {
+    byKind[r.kind] = byKind[r.kind] || { n: 0, png: 0, webp: 0 }
+    byKind[r.kind].n += 1
+    byKind[r.kind].png += r.png_bytes
+    byKind[r.kind].webp += r.webp_bytes
+  }
+  for (const [k, v] of Object.entries(byKind).sort((a, b) => b[1].png - a[1].png)) {
+    console.log(`  ${k.padEnd(16)} n=${String(v.n).padStart(2)} ${(v.png / 1048576).toFixed(2)} MiB -> ${(v.webp / 1024).toFixed(1)} KiB (${(v.png / v.webp).toFixed(0)}x, q${SHIP[k].q})`)
+  }
+}
+
 if (MODE === 'inventory') await inventory()
 else if (MODE === 'probe') await probe()
 else if (MODE === 'convert') await convert()
 else if (MODE === 'variant') await variant()
+else if (MODE === 'ship') await ship()
 else throw new Error(`unknown mode ${MODE}`)
