@@ -79,6 +79,82 @@ def pair_png(before_path, after_path, out_path, crop=None):
     canvas.save(out_path)
 
 
+def save_pair(bi, ai, out_path):
+    w, h = bi.size
+    canvas = Image.new('RGB', (w * 2 + 12, h), (18, 13, 11))
+    canvas.paste(bi, (0, 0))
+    canvas.paste(ai, (w + 12, 0))
+    os.makedirs(os.path.dirname(out_path), exist_ok=True)
+    canvas.save(out_path)
+
+
+def scene_meta(side, scene):
+    """读 scenes.json 里某个场景的采集元数据（滚动位置、立绘 rect 等）。"""
+    p = os.path.join(BEFORE if side == 'before' else AFTER, 'scenes.json')
+    if not os.path.exists(p):
+        return None
+    try:
+        data = json.load(open(p, encoding='utf-8'))
+    except Exception:
+        return None
+    for s in data.get('scenes', []):
+        if s.get('scene') == scene:
+            return s.get('meta')
+    return None
+
+
+def char_of(url):
+    parts = (url or '').split('?')[0].split('/')
+    if 'characters' in parts:
+        i = parts.index('characters')
+        if i + 2 < len(parts):
+            return parts[i + 1]
+    return ''
+
+
+def portrait_entry():
+    """09b 胜者立绘：按各自记录的 rect 裁同一块（244×244 CSS + 20 帧边），核对完整性/裁切/锐度。"""
+    mb = scene_meta('before', '09b-victory-banner')
+    ma = scene_meta('after', '09b-victory-banner')
+    if not (mb and ma and mb.get('rect') and ma.get('rect')):
+        return {'status': 'missing-meta'}
+
+    def crop_at(side, meta):
+        path = os.path.join(BEFORE if side == 'before' else AFTER, '09b-victory-banner-dpr2.png')
+        im = Image.open(path).convert('RGB')
+        r = meta['rect']
+        pad = 20
+        box = (
+            max(0, (r['x'] - pad)) * 2,
+            max(0, (r['y'] - pad)) * 2,
+            min(im.width, (r['x'] + r['w'] + pad) * 2),
+            min(im.height, (r['y'] + r['h'] + pad) * 2),
+        )
+        return im.crop(box)
+
+    bi, ai = crop_at('before', mb), crop_at('after', ma)
+    if ai.size != bi.size:
+        ai = ai.resize(bi.size)
+    bn, an = np.array(bi, dtype=np.float64), np.array(ai, dtype=np.float64)
+    cb, ca = char_of(mb.get('url', '')), char_of(ma.get('url', ''))
+    keys = ('natural', 'rect', 'fullyVisible', 'complete', 'scrollY', 'viewport')
+    out = {
+        'status': 'ok',
+        'character': {'before': cb, 'after': ca},
+        'same_character': bool(cb) and cb == ca,
+        'before': {k: mb.get(k) for k in keys},
+        'after': {k: ma.get(k) for k in keys},
+        'size': f'{bi.width}x{bi.height}',
+        'gradient_before': round(gradient_energy(bn), 2),
+        'gradient_after': round(gradient_energy(an), 2),
+        'ssim': round(ssim(bn, an), 4),
+    }
+    if out['same_character']:
+        out['sharpness_ratio'] = round(gradient_energy(an) / max(1e-6, gradient_energy(bn)), 3)
+    save_pair(bi, ai, os.path.join(OUT, '09b-victory-portrait.png'))
+    return out
+
+
 os.makedirs(OUT, exist_ok=True)
 report = []
 for bp in sorted(glob.glob(os.path.join(BEFORE, '*-dpr1.png'))):
@@ -86,6 +162,11 @@ for bp in sorted(glob.glob(os.path.join(BEFORE, '*-dpr1.png'))):
     ap = os.path.join(AFTER, f'{stem}-dpr1.png')
     if not os.path.exists(ap):
         report.append({'scene': stem, 'status': 'missing-after'})
+        continue
+    if stem == '09b-victory-banner':
+        # 整页 SSIM 无意义（胜者名字/粒子不同），只对"立绘 + 边框"这一块做 1:1 复核
+        pair_png(bp, ap, os.path.join(OUT, f'{stem}-full.png'))
+        report.append({'scene': stem, 'status': 'ok', 'portrait': portrait_entry()})
         continue
     if stem in DYNAMIC:
         # 动态过场：前后不是同一帧（随机手牌、过场时序、淘汰与结算同屏），
@@ -129,6 +210,16 @@ print(f"{'scene':<24} {'DPR1 SSIM':>9} {'DPR2 SSIM':>9} | 局部锐度比（afte
 for r in report:
     if r['status'] != 'ok':
         print(f"{r['scene']:<24} {r['status']}")
+        continue
+    if 'portrait' in r:
+        p = r['portrait']
+        if p.get('status') != 'ok':
+            print(f"{r['scene']:<24} portrait: {p.get('status')}")
+            continue
+        ratio = p.get('sharpness_ratio')
+        print(f"{r['scene']:<24} portrait {p['character']['before']}->{p['character']['after']} "
+              f"same={p['same_character']} ratio={ratio if ratio is not None else '-'} ssim={p['ssim']} "
+              f"fullyVisible={p['before']['fullyVisible']}/{p['after']['fullyVisible']}")
         continue
     crops = r.get('crops') or {}
     parts = '  '.join(f"{k}={v['sharpness_ratio']}" for k, v in crops.items())

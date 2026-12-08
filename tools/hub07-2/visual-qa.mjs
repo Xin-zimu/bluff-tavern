@@ -1,5 +1,5 @@
 // HUB-07.2 视觉验收：改造前/后、同场景、同视口，分别以 DPR1 与 DPR2 抓图。
-// 场景：首页 / 大厅（房主、客机）/ 选角后 / 开局 / 出牌后 / 质疑结果 / 淘汰 / 结算 / 再来一局
+// 场景：首页 / 大厅（房主、客机）/ 选角后 / 开局 / 出牌后 / 质疑结果 / 淘汰 / 结算 / 胜者条幅 / 再来一局
 // 说明：DPR2 用同一 CSS 视口 + deviceScaleFactor=2，用于检查"图片在最大实际显示尺寸下是否糊"。
 //
 // usage: node tools/hub07-2/visual-qa.mjs --url=http://127.0.0.1:3200/ --side=after
@@ -30,7 +30,7 @@ const CDP_TIMEOUT = Number(argv.cdpTimeout || 20000)
 const SHOT_TIMEOUT = Number(argv.shotTimeout || 90000)
 // 只对"静态/可重复"的场景抓 DPR2：游戏中的过场（出牌、质疑、淘汰、结算）每帧都在变，
 // 连拍两档 DPR 时间差 2–4 s，抓到的已不是同一画面，算出来的锐度比没有意义。
-const DPR2_SCENES = new Set(String(argv.dpr2Scenes || '01-home,02-lobby-host,03-lobby-guest,04-character,05-game-start,10-rematch').split(','))
+const DPR2_SCENES = new Set(String(argv.dpr2Scenes || '01-home,02-lobby-host,03-lobby-guest,04-character,05-game-start,09b-victory-banner,10-rematch').split(','))
 const VIEW = { width: 1440, height: 900 }
 mkdirSync(outDir, { recursive: true })
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms))
@@ -200,9 +200,9 @@ const goto = async (c) => {
   await Promise.race([loaded, sleep(45000)])
   await sleep(1500)
 }
-const pushScene = async (c, scene) => {
+const pushScene = async (c, scene, meta) => {
   const files = await capturePair(c, scene)
-  scenes.push({ scene, files, at: new Date().toISOString() })
+  scenes.push({ scene, files, at: new Date().toISOString(), ...(meta ? { meta } : {}) })
   flushScenes()
 }
 
@@ -242,6 +242,9 @@ try {
   await evalJs(A, `(() => { const b = [...document.querySelectorAll('.character-picker button')].filter((e) => !e.disabled); if (b[0]) b[0].click(); })()`)
   await sleep(700)
   await pushScene(A, '04-character')
+  // 客机也选一个角色：胜者立绘只在"胜者有角色"时渲染，否则 09b 会缺图
+  await evalJs(B, `(() => { const b = [...document.querySelectorAll('.character-picker button')].filter((e) => !e.disabled); if (b.length) b[b.length - 1].click(); })()`)
+  await sleep(400)
 
   await clickText(A, /准备/)
   await sleep(300)
@@ -278,6 +281,36 @@ try {
     if (/最终胜者/.test(ta)) {
       await sleep(900)
       await pushScene(A, '09-victory')
+      // 09b：胜者条幅在首屏下方（1440×900 只露出条幅开头），单独滚过去采一次立绘
+      const scrolled = await evalJs(A, `(() => {
+        const el = document.querySelector('.victory-portrait')
+        if (!el) return { found: false, scrollY: Math.round(window.scrollY) }
+        el.scrollIntoView({ block: 'center', inline: 'center' })
+        return { found: true, scrollY: Math.round(window.scrollY) }
+      })()`)
+      await settle(A, 3500)
+      const banner = await evalJs(A, `(() => {
+        const el = document.querySelector('.victory-portrait')
+        if (!el) return { found: false, scrollY: Math.round(window.scrollY) }
+        const r = el.getBoundingClientRect()
+        const img = el.querySelector('img')
+        const frame = 20
+        return {
+          found: true,
+          url: img ? (img.currentSrc || img.src) : '',
+          natural: img ? [img.naturalWidth, img.naturalHeight] : [0, 0],
+          complete: img ? img.complete : false,
+          rect: { x: Math.round(r.x), y: Math.round(r.y), w: Math.round(r.width), h: Math.round(r.height) },
+          fullyVisible: r.x - frame >= 0 && r.y - frame >= 0 && r.x + r.width + frame <= innerWidth && r.y + r.height + frame <= innerHeight,
+          scrollY: Math.round(window.scrollY),
+          viewport: [innerWidth, innerHeight],
+          docHeight: document.documentElement.scrollHeight,
+        }
+      })()`)
+      log('victory-banner', JSON.stringify({ scrolled, banner }))
+      await pushScene(A, '09b-victory-banner', { ...banner, scrollRequested: scrolled })
+      // 回滚到页顶，避免影响"再来一局"后的大厅取景
+      await evalJs(A, `window.scrollTo(0, 0); document.scrollingElement && (document.scrollingElement.scrollTop = 0); true`).catch(() => {})
       break
     }
     const now = Date.now()
