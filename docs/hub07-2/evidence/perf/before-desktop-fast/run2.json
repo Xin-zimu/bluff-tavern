@@ -1,0 +1,3464 @@
+{
+  "url": "http://127.0.0.1:3100/",
+  "profile": "desktop",
+  "net": "fast",
+  "tag": "run2",
+  "netParams": null,
+  "cpuSlow": 1,
+  "states": {
+    "home": {
+      "imagesReady": true,
+      "imageReadyMs": 14,
+      "decodeMs": 10.4,
+      "wallNow": 1796735496944,
+      "metrics": {
+        "fcp": 1044,
+        "lcp": 1044,
+        "lcpElement": {
+          "t": 1044,
+          "size": 212160,
+          "tag": "IMG",
+          "cls": "emblem",
+          "url": "http://127.0.0.1:3100/assets/ui/game_emblem.png"
+        },
+        "dcl": 75.90000000037253,
+        "load": 80,
+        "ttfb": 5.600000001490116,
+        "rootMountedAt": 92.60000000149012,
+        "domNodes": 33,
+        "longTaskCount": 1,
+        "longTaskTotal": 76,
+        "tbt": 26,
+        "imageTotal": 1,
+        "imageVisible": 1,
+        "imageReady": 1,
+        "decodedBytesEstimate": 6293408,
+        "resourceCount": 10,
+        "text": "Server Connected BLUFF TAVERN 诡牌酒馆 推开暗门，找张椅子。今晚先从聚齐牌友开始。 酒馆称呼 创建房间 或凭房间码入席 6 位房间码 加入房间 V7.2.0 · Part"
+      },
+      "perf": {
+        "TaskDuration": 0.203,
+        "ScriptDuration": 0.057,
+        "LayoutDuration": 0.054,
+        "RecalcStyleDuration": 0.025,
+        "JSHeapUsedSize": 2008124,
+        "Nodes": 116
+      },
+      "display": [
+        {
+          "kind": "bg",
+          "src": "http://127.0.0.1:3100/assets/backgrounds/bg_01_tavern_v1.png",
+          "cssW": 1440,
+          "cssH": 900,
+          "naturalW": null,
+          "naturalH": null,
+          "sel": ""
+        },
+        {
+          "kind": "img",
+          "src": "http://127.0.0.1:3100/assets/ui/game_emblem.png",
+          "cssW": 260,
+          "cssH": 144,
+          "naturalW": 1672,
+          "naturalH": 941
+        }
+      ],
+      "viewport": {
+        "w": 1440,
+        "h": 900,
+        "dpr": 1
+      },
+      "originBytesAtSnapshot": 2519626,
+      "originRequestsAtSnapshot": 10
+    },
+    "lobby": {
+      "reachedLobby": true,
+      "msToText": 83,
+      "imagesReady": true,
+      "imageReadyMs": 681,
+      "decodeMs": 362.7,
+      "imagesVisible": 8,
+      "wallMs": 767,
+      "wallNow": 1796735497978,
+      "metrics": {
+        "fcp": 1044,
+        "lcp": 1044,
+        "lcpElement": {
+          "t": 1044,
+          "size": 212160,
+          "tag": "IMG",
+          "cls": "emblem",
+          "url": "http://127.0.0.1:3100/assets/ui/game_emblem.png"
+        },
+        "dcl": 75.90000000037253,
+        "load": 80,
+        "ttfb": 5.600000001490116,
+        "rootMountedAt": 92.60000000149012,
+        "domNodes": 139,
+        "longTaskCount": 1,
+        "longTaskTotal": 76,
+        "tbt": 26,
+        "imageTotal": 8,
+        "imageVisible": 8,
+        "imageReady": 8,
+        "decodedBytesEstimate": 50330600,
+        "resourceCount": 21,
+        "text": "Server Connected 等待牌友入席 酒馆大厅 离开房间 房间码 764R7A 复制 已入席玩家 1 / 8 最大人数 2 人 3 人 4 人 5 人 6 人 7 人 8 人 经典模式 15"
+      },
+      "perf": {
+        "TaskDuration": 0.366,
+        "ScriptDuration": 0.062,
+        "LayoutDuration": 0.124,
+        "RecalcStyleDuration": 0.033,
+        "JSHeapUsedSize": 2422176,
+        "Nodes": 353
+      },
+      "display": [
+        {
+          "kind": "bg",
+          "src": "http://127.0.0.1:3100/assets/backgrounds/bg_01_tavern_v1.png",
+          "cssW": 1440,
+          "cssH": 900,
+          "naturalW": null,
+          "naturalH": null,
+          "sel": ""
+        },
+        {
+          "kind": "bg",
+          "src": "http://127.0.0.1:3100/assets/backgrounds/bg_lobby.png",
+          "cssW": 1440,
+          "cssH": 900,
+          "naturalW": null,
+          "naturalH": null,
+          "sel": "app-shell app-shell--lobby"
+        },
+        {
+          "kind": "bg",
+          "src": "http://127.0.0.1:3100/assets/ui/room_code_plaque.png",
+          "cssW": 362,
+          "cssH": 142,
+          "naturalW": null,
+          "naturalH": null,
+          "sel": "room-sign"
+        },
+        {
+          "kind": "img",
+          "src": "http://127.0.0.1:3100/assets/characters/wolf/idle.png",
+          "cssW": 98,
+          "cssH": 72,
+          "naturalW": 1240,
+          "naturalH": 1269
+        },
+        {
+          "kind": "img",
+          "src": "http://127.0.0.1:3100/assets/characters/fox/idle.png",
+          "cssW": 98,
+          "cssH": 72,
+          "naturalW": 1312,
+          "naturalH": 1199
+        },
+        {
+          "kind": "img",
+          "src": "http://127.0.0.1:3100/assets/characters/bear/idle.png",
+          "cssW": 98,
+          "cssH": 72,
+          "naturalW": 1230,
+          "naturalH": 1278
+        },
+        {
+          "kind": "img",
+          "src": "http://127.0.0.1:3100/assets/characters/rabbit/idle.png",
+          "cssW": 98,
+          "cssH": 72,
+          "naturalW": 1234,
+          "naturalH": 1274
+        },
+        {
+          "kind": "img",
+          "src": "http://127.0.0.1:3100/assets/characters/cat/idle.png",
+          "cssW": 98,
+          "cssH": 72,
+          "naturalW": 1206,
+          "naturalH": 1305
+        },
+        {
+          "kind": "img",
+          "src": "http://127.0.0.1:3100/assets/characters/raccoon/idle.png",
+          "cssW": 98,
+          "cssH": 72,
+          "naturalW": 1230,
+          "naturalH": 1278
+        },
+        {
+          "kind": "img",
+          "src": "http://127.0.0.1:3100/assets/characters/frog/idle.png",
+          "cssW": 98,
+          "cssH": 72,
+          "naturalW": 1312,
+          "naturalH": 1199
+        },
+        {
+          "kind": "img",
+          "src": "http://127.0.0.1:3100/assets/characters/panda/idle.png",
+          "cssW": 98,
+          "cssH": 72,
+          "naturalW": 1312,
+          "naturalH": 1199
+        },
+        {
+          "kind": "bg",
+          "src": "http://127.0.0.1:3100/assets/ui/play_button_plate.png",
+          "cssW": 369,
+          "cssH": 60,
+          "naturalW": null,
+          "naturalH": null,
+          "sel": "button button--primary button--art-start"
+        }
+      ],
+      "viewport": {
+        "w": 1440,
+        "h": 900,
+        "dpr": 1
+      },
+      "originBytesAtSnapshot": 24907418,
+      "originRequestsAtSnapshot": 21
+    },
+    "guestHome": {
+      "wallNow": 1796735499820,
+      "metrics": {
+        "fcp": 1640,
+        "lcp": 1640,
+        "lcpElement": {
+          "t": 1640,
+          "size": 212160,
+          "tag": "IMG",
+          "cls": "emblem",
+          "url": "http://127.0.0.1:3100/assets/ui/game_emblem.png"
+        },
+        "dcl": 108.90000000037253,
+        "load": 113.30000000074506,
+        "ttfb": 7.300000000745058,
+        "rootMountedAt": 136.30000000074506,
+        "domNodes": 33,
+        "longTaskCount": 1,
+        "longTaskTotal": 137,
+        "tbt": 87,
+        "imageTotal": 1,
+        "imageVisible": 1,
+        "imageReady": 1,
+        "decodedBytesEstimate": 6293408,
+        "resourceCount": 10,
+        "text": "Server Connected BLUFF TAVERN 诡牌酒馆 推开暗门，找张椅子。今晚先从聚齐牌友开始。 酒馆称呼 创建房间 或凭房间码入席 6 位房间码 加入房间 V7.2.0 · Part"
+      },
+      "perf": {
+        "TaskDuration": 1.097,
+        "ScriptDuration": 0.103,
+        "LayoutDuration": 0.1,
+        "RecalcStyleDuration": 0.044,
+        "JSHeapUsedSize": 2000196,
+        "Nodes": 116
+      },
+      "display": [
+        {
+          "kind": "bg",
+          "src": "http://127.0.0.1:3100/assets/backgrounds/bg_01_tavern_v1.png",
+          "cssW": 1440,
+          "cssH": 900,
+          "naturalW": null,
+          "naturalH": null,
+          "sel": ""
+        },
+        {
+          "kind": "img",
+          "src": "http://127.0.0.1:3100/assets/ui/game_emblem.png",
+          "cssW": 260,
+          "cssH": 144,
+          "naturalW": 1672,
+          "naturalH": 941
+        }
+      ],
+      "viewport": {
+        "w": 1440,
+        "h": 900,
+        "dpr": 1
+      },
+      "originBytesAtSnapshot": 27427044,
+      "originRequestsAtSnapshot": 31
+    },
+    "guestLobby": {
+      "joined": true,
+      "msToText": 58,
+      "imagesReady": true,
+      "imageReadyMs": 602,
+      "decodeMs": 226.7,
+      "imagesVisible": 8,
+      "wallMs": 1069,
+      "wallNow": 1796735500897,
+      "metrics": {
+        "fcp": 1640,
+        "lcp": 1640,
+        "lcpElement": {
+          "t": 1640,
+          "size": 212160,
+          "tag": "IMG",
+          "cls": "emblem",
+          "url": "http://127.0.0.1:3100/assets/ui/game_emblem.png"
+        },
+        "dcl": 108.90000000037253,
+        "load": 113.30000000074506,
+        "ttfb": 7.300000000745058,
+        "rootMountedAt": 136.30000000074506,
+        "domNodes": 131,
+        "longTaskCount": 1,
+        "longTaskTotal": 137,
+        "tbt": 87,
+        "imageTotal": 8,
+        "imageVisible": 8,
+        "imageReady": 8,
+        "decodedBytesEstimate": 50330600,
+        "resourceCount": 20,
+        "text": "Server Connected 等待牌友入席 酒馆大厅 离开房间 房间码 764R7A 复制 已入席玩家 2 / 8 经典模式 15 秒 标准诈唬、质疑、左轮惩罚。 快速模式 7 秒 更短回合倒计时"
+      },
+      "perf": {
+        "TaskDuration": 1.226,
+        "ScriptDuration": 0.11,
+        "LayoutDuration": 0.149,
+        "RecalcStyleDuration": 0.046,
+        "JSHeapUsedSize": 2452336,
+        "Nodes": 289
+      },
+      "display": [
+        {
+          "kind": "bg",
+          "src": "http://127.0.0.1:3100/assets/backgrounds/bg_01_tavern_v1.png",
+          "cssW": 1440,
+          "cssH": 900,
+          "naturalW": null,
+          "naturalH": null,
+          "sel": ""
+        },
+        {
+          "kind": "bg",
+          "src": "http://127.0.0.1:3100/assets/backgrounds/bg_lobby.png",
+          "cssW": 1440,
+          "cssH": 900,
+          "naturalW": null,
+          "naturalH": null,
+          "sel": "app-shell app-shell--lobby"
+        },
+        {
+          "kind": "bg",
+          "src": "http://127.0.0.1:3100/assets/ui/room_code_plaque.png",
+          "cssW": 362,
+          "cssH": 142,
+          "naturalW": null,
+          "naturalH": null,
+          "sel": "room-sign"
+        },
+        {
+          "kind": "img",
+          "src": "http://127.0.0.1:3100/assets/characters/wolf/idle.png",
+          "cssW": 98,
+          "cssH": 72,
+          "naturalW": 1240,
+          "naturalH": 1269
+        },
+        {
+          "kind": "img",
+          "src": "http://127.0.0.1:3100/assets/characters/fox/idle.png",
+          "cssW": 98,
+          "cssH": 72,
+          "naturalW": 1312,
+          "naturalH": 1199
+        },
+        {
+          "kind": "img",
+          "src": "http://127.0.0.1:3100/assets/characters/bear/idle.png",
+          "cssW": 98,
+          "cssH": 72,
+          "naturalW": 1230,
+          "naturalH": 1278
+        },
+        {
+          "kind": "img",
+          "src": "http://127.0.0.1:3100/assets/characters/rabbit/idle.png",
+          "cssW": 98,
+          "cssH": 72,
+          "naturalW": 1234,
+          "naturalH": 1274
+        },
+        {
+          "kind": "img",
+          "src": "http://127.0.0.1:3100/assets/characters/cat/idle.png",
+          "cssW": 98,
+          "cssH": 72,
+          "naturalW": 1206,
+          "naturalH": 1305
+        },
+        {
+          "kind": "img",
+          "src": "http://127.0.0.1:3100/assets/characters/raccoon/idle.png",
+          "cssW": 98,
+          "cssH": 72,
+          "naturalW": 1230,
+          "naturalH": 1278
+        },
+        {
+          "kind": "img",
+          "src": "http://127.0.0.1:3100/assets/characters/frog/idle.png",
+          "cssW": 98,
+          "cssH": 72,
+          "naturalW": 1312,
+          "naturalH": 1199
+        },
+        {
+          "kind": "img",
+          "src": "http://127.0.0.1:3100/assets/characters/panda/idle.png",
+          "cssW": 98,
+          "cssH": 72,
+          "naturalW": 1312,
+          "naturalH": 1199
+        }
+      ],
+      "viewport": {
+        "w": 1440,
+        "h": 900,
+        "dpr": 1
+      },
+      "originBytesAtSnapshot": 47813049,
+      "originRequestsAtSnapshot": 41
+    },
+    "character": {
+      "imagesReady": true,
+      "imageReadyMs": 34,
+      "decodeMs": 0.7,
+      "imagesVisible": 9,
+      "wallNow": 1796735500959,
+      "metrics": {
+        "fcp": 1044,
+        "lcp": 1044,
+        "lcpElement": {
+          "t": 1044,
+          "size": 212160,
+          "tag": "IMG",
+          "cls": "emblem",
+          "url": "http://127.0.0.1:3100/assets/ui/game_emblem.png"
+        },
+        "dcl": 75.90000000037253,
+        "load": 80,
+        "ttfb": 5.600000001490116,
+        "rootMountedAt": 92.60000000149012,
+        "domNodes": 148,
+        "longTaskCount": 1,
+        "longTaskTotal": 76,
+        "tbt": 26,
+        "imageTotal": 9,
+        "imageVisible": 9,
+        "imageReady": 9,
+        "decodedBytesEstimate": 56624840,
+        "resourceCount": 21,
+        "text": "Server Connected 等待牌友入席 酒馆大厅 离开房间 房间码 764R7A 复制 已入席玩家 2 / 8 最大人数 2 人 3 人 4 人 5 人 6 人 7 人 8 人 经典模式 15"
+      },
+      "perf": {
+        "TaskDuration": 0.397,
+        "ScriptDuration": 0.067,
+        "LayoutDuration": 0.13,
+        "RecalcStyleDuration": 0.034,
+        "JSHeapUsedSize": 2590312,
+        "Nodes": 369
+      },
+      "display": [
+        {
+          "kind": "bg",
+          "src": "http://127.0.0.1:3100/assets/backgrounds/bg_01_tavern_v1.png",
+          "cssW": 1440,
+          "cssH": 900,
+          "naturalW": null,
+          "naturalH": null,
+          "sel": ""
+        },
+        {
+          "kind": "bg",
+          "src": "http://127.0.0.1:3100/assets/backgrounds/bg_lobby.png",
+          "cssW": 1440,
+          "cssH": 900,
+          "naturalW": null,
+          "naturalH": null,
+          "sel": "app-shell app-shell--lobby"
+        },
+        {
+          "kind": "bg",
+          "src": "http://127.0.0.1:3100/assets/ui/room_code_plaque.png",
+          "cssW": 362,
+          "cssH": 142,
+          "naturalW": null,
+          "naturalH": null,
+          "sel": "room-sign"
+        },
+        {
+          "kind": "img",
+          "src": "http://127.0.0.1:3100/assets/characters/wolf/idle.png",
+          "cssW": 36,
+          "cssH": 36,
+          "naturalW": 1240,
+          "naturalH": 1269
+        },
+        {
+          "kind": "img",
+          "src": "http://127.0.0.1:3100/assets/characters/wolf/idle.png",
+          "cssW": 98,
+          "cssH": 72,
+          "naturalW": 1240,
+          "naturalH": 1269
+        },
+        {
+          "kind": "img",
+          "src": "http://127.0.0.1:3100/assets/characters/fox/idle.png",
+          "cssW": 98,
+          "cssH": 72,
+          "naturalW": 1312,
+          "naturalH": 1199
+        },
+        {
+          "kind": "img",
+          "src": "http://127.0.0.1:3100/assets/characters/bear/idle.png",
+          "cssW": 98,
+          "cssH": 72,
+          "naturalW": 1230,
+          "naturalH": 1278
+        },
+        {
+          "kind": "img",
+          "src": "http://127.0.0.1:3100/assets/characters/rabbit/idle.png",
+          "cssW": 98,
+          "cssH": 72,
+          "naturalW": 1234,
+          "naturalH": 1274
+        },
+        {
+          "kind": "img",
+          "src": "http://127.0.0.1:3100/assets/characters/cat/idle.png",
+          "cssW": 98,
+          "cssH": 72,
+          "naturalW": 1206,
+          "naturalH": 1305
+        },
+        {
+          "kind": "img",
+          "src": "http://127.0.0.1:3100/assets/characters/raccoon/idle.png",
+          "cssW": 98,
+          "cssH": 72,
+          "naturalW": 1230,
+          "naturalH": 1278
+        },
+        {
+          "kind": "img",
+          "src": "http://127.0.0.1:3100/assets/characters/frog/idle.png",
+          "cssW": 98,
+          "cssH": 72,
+          "naturalW": 1312,
+          "naturalH": 1199
+        },
+        {
+          "kind": "img",
+          "src": "http://127.0.0.1:3100/assets/characters/panda/idle.png",
+          "cssW": 98,
+          "cssH": 72,
+          "naturalW": 1312,
+          "naturalH": 1199
+        },
+        {
+          "kind": "bg",
+          "src": "http://127.0.0.1:3100/assets/ui/play_button_plate.png",
+          "cssW": 369,
+          "cssH": 60,
+          "naturalW": null,
+          "naturalH": null,
+          "sel": "button button--primary button--art-start"
+        }
+      ],
+      "viewport": {
+        "w": 1440,
+        "h": 900,
+        "dpr": 1
+      },
+      "originBytesAtSnapshot": 49023183,
+      "originRequestsAtSnapshot": 42
+    },
+    "game": {
+      "started": true,
+      "msToBoard": 282,
+      "imagesReady": true,
+      "imageReadyMs": 5,
+      "decodeMs": 0.3,
+      "imagesVisible": 1,
+      "wallMs": 296,
+      "guestInGame": true,
+      "wallNow": 1796735502195,
+      "metrics": {
+        "fcp": 1044,
+        "lcp": 1044,
+        "lcpElement": {
+          "t": 1044,
+          "size": 212160,
+          "tag": "IMG",
+          "cls": "emblem",
+          "url": "http://127.0.0.1:3100/assets/ui/game_emblem.png"
+        },
+        "dcl": 75.90000000037253,
+        "load": 80,
+        "ttfb": 5.600000001490116,
+        "rootMountedAt": 92.60000000149012,
+        "domNodes": 93,
+        "longTaskCount": 2,
+        "longTaskTotal": 282,
+        "tbt": 182,
+        "imageTotal": 1,
+        "imageVisible": 1,
+        "imageReady": 1,
+        "decodedBytesEstimate": 6294240,
+        "resourceCount": 22,
+        "text": "Server Connected 第 1 轮 · 经典 15 秒 · #1 诡牌酒桌 3s 已出 0 张 规则 全屏 退出房间 音效开 性能满 动画全 本轮目标是 Q。你可以出任意牌，但声明都会按 Q"
+      },
+      "perf": {
+        "TaskDuration": 0.692,
+        "ScriptDuration": 0.283,
+        "LayoutDuration": 0.183,
+        "RecalcStyleDuration": 0.038,
+        "JSHeapUsedSize": 2586616,
+        "Nodes": 512
+      },
+      "display": [
+        {
+          "kind": "bg",
+          "src": "http://127.0.0.1:3100/assets/backgrounds/bg_01_tavern_v1.png",
+          "cssW": 1440,
+          "cssH": 1057,
+          "naturalW": null,
+          "naturalH": null,
+          "sel": ""
+        },
+        {
+          "kind": "bg",
+          "src": "http://127.0.0.1:3100/assets/textures/dark_walnut_table.png",
+          "cssW": 1020,
+          "cssH": 459,
+          "naturalW": null,
+          "naturalH": null,
+          "sel": "panel game-table"
+        },
+        {
+          "kind": "bg",
+          "src": "http://127.0.0.1:3100/assets/textures/dark_walnut_table.png",
+          "cssW": 948,
+          "cssH": 237,
+          "naturalW": null,
+          "naturalH": null,
+          "sel": "table-surface"
+        },
+        {
+          "kind": "img",
+          "src": "http://127.0.0.1:3100/assets/characters/wolf/idle.png",
+          "cssW": 56,
+          "cssH": 56,
+          "naturalW": 1240,
+          "naturalH": 1269
+        },
+        {
+          "kind": "bg",
+          "src": "http://127.0.0.1:3100/assets/ui/play_button_plate.png",
+          "cssW": 300,
+          "cssH": 60,
+          "naturalW": null,
+          "naturalH": null,
+          "sel": "button button--primary button--art-start"
+        },
+        {
+          "kind": "bg",
+          "src": "http://127.0.0.1:3100/assets/cards/card_back.png",
+          "cssW": 45,
+          "cssH": 60,
+          "naturalW": null,
+          "naturalH": null,
+          "sel": ""
+        }
+      ],
+      "viewport": {
+        "w": 1440,
+        "h": 900,
+        "dpr": 1
+      },
+      "originBytesAtSnapshot": 68294171,
+      "originRequestsAtSnapshot": 51
+    },
+    "resumeWarm": {
+      "msToBoard": 401,
+      "backToGame": true,
+      "fellBackToLobby": false,
+      "imagesReady": true,
+      "imageReadyMs": 61,
+      "decodeMs": 52.7,
+      "wallMs": 472,
+      "wallNow": 1796735502677,
+      "metrics": {
+        "fcp": null,
+        "lcp": null,
+        "lcpElement": null,
+        "dcl": 72.80000000074506,
+        "load": 404.2000000011176,
+        "ttfb": 30.90000000037253,
+        "rootMountedAt": 76.40000000037253,
+        "domNodes": 93,
+        "longTaskCount": 1,
+        "longTaskTotal": 207,
+        "tbt": 157,
+        "imageTotal": 3,
+        "imageVisible": 3,
+        "imageReady": 3,
+        "decodedBytesEstimate": 18877152,
+        "resourceCount": 19,
+        "text": "Server Connected 第 1 轮 · 经典 15 秒 · #1 诡牌酒桌 2s 已出 0 张 规则 全屏 退出房间 音效开 性能满 动画全 本轮目标是 Q。你可以出任意牌，但声明都会按 Q"
+      },
+      "perf": {
+        "TaskDuration": 0.337,
+        "ScriptDuration": 0.231,
+        "LayoutDuration": 0.003,
+        "RecalcStyleDuration": 0.007,
+        "JSHeapUsedSize": 3334160,
+        "Nodes": 804
+      },
+      "display": [
+        {
+          "kind": "bg",
+          "src": "http://127.0.0.1:3100/assets/backgrounds/bg_01_tavern_v1.png",
+          "cssW": 1440,
+          "cssH": 1057,
+          "naturalW": null,
+          "naturalH": null,
+          "sel": ""
+        },
+        {
+          "kind": "bg",
+          "src": "http://127.0.0.1:3100/assets/textures/dark_walnut_table.png",
+          "cssW": 1019,
+          "cssH": 459,
+          "naturalW": null,
+          "naturalH": null,
+          "sel": "panel game-table"
+        },
+        {
+          "kind": "bg",
+          "src": "http://127.0.0.1:3100/assets/textures/dark_walnut_table.png",
+          "cssW": 947,
+          "cssH": 237,
+          "naturalW": null,
+          "naturalH": null,
+          "sel": "table-surface"
+        },
+        {
+          "kind": "img",
+          "src": "http://127.0.0.1:3100/assets/characters/wolf/idle.png",
+          "cssW": 56,
+          "cssH": 56,
+          "naturalW": 1240,
+          "naturalH": 1269
+        },
+        {
+          "kind": "img",
+          "src": "http://127.0.0.1:3100/assets/cards/joker.png",
+          "cssW": 60,
+          "cssH": 112,
+          "naturalW": 1024,
+          "naturalH": 1536
+        },
+        {
+          "kind": "bg",
+          "src": "http://127.0.0.1:3100/assets/ui/play_button_plate.png",
+          "cssW": 300,
+          "cssH": 60,
+          "naturalW": null,
+          "naturalH": null,
+          "sel": "button button--primary button--art-start"
+        },
+        {
+          "kind": "bg",
+          "src": "http://127.0.0.1:3100/assets/cards/card_back.png",
+          "cssW": 45,
+          "cssH": 60,
+          "naturalW": null,
+          "naturalH": null,
+          "sel": ""
+        }
+      ],
+      "viewport": {
+        "w": 1440,
+        "h": 900,
+        "dpr": 1
+      },
+      "originBytesAtSnapshot": 70811392,
+      "originRequestsAtSnapshot": 57
+    },
+    "resumeCold": {
+      "msToBoard": 257,
+      "backToGame": true,
+      "fellBackToLobby": false,
+      "imagesReady": true,
+      "imageReadyMs": 1535,
+      "decodeMs": 1519.3,
+      "wallMs": 1801,
+      "wallNow": 1796735504544,
+      "metrics": {
+        "fcp": null,
+        "lcp": null,
+        "lcpElement": null,
+        "dcl": 51.69999999925494,
+        "load": 212,
+        "ttfb": 5.199999999254942,
+        "rootMountedAt": 55.5,
+        "domNodes": 93,
+        "longTaskCount": 1,
+        "longTaskTotal": 52,
+        "tbt": 2,
+        "imageTotal": 3,
+        "imageVisible": 3,
+        "imageReady": 3,
+        "decodedBytesEstimate": 18877152,
+        "resourceCount": 19,
+        "text": "Server Connected 第 1 轮 · 经典 15 秒 · #1 诡牌酒桌 1s 已出 0 张 规则 全屏 退出房间 音效开 性能满 动画全 本轮目标是 Q。你可以出任意牌，但声明都会按 Q"
+      },
+      "perf": {
+        "TaskDuration": 1.465,
+        "ScriptDuration": 0.068,
+        "LayoutDuration": 0.003,
+        "RecalcStyleDuration": 0.006,
+        "JSHeapUsedSize": 4157624,
+        "Nodes": 1041
+      },
+      "display": [
+        {
+          "kind": "bg",
+          "src": "http://127.0.0.1:3100/assets/backgrounds/bg_01_tavern_v1.png",
+          "cssW": 1440,
+          "cssH": 1057,
+          "naturalW": null,
+          "naturalH": null,
+          "sel": ""
+        },
+        {
+          "kind": "bg",
+          "src": "http://127.0.0.1:3100/assets/textures/dark_walnut_table.png",
+          "cssW": 1019,
+          "cssH": 459,
+          "naturalW": null,
+          "naturalH": null,
+          "sel": "panel game-table"
+        },
+        {
+          "kind": "bg",
+          "src": "http://127.0.0.1:3100/assets/textures/dark_walnut_table.png",
+          "cssW": 947,
+          "cssH": 237,
+          "naturalW": null,
+          "naturalH": null,
+          "sel": "table-surface"
+        },
+        {
+          "kind": "img",
+          "src": "http://127.0.0.1:3100/assets/characters/wolf/idle.png",
+          "cssW": 56,
+          "cssH": 56,
+          "naturalW": 1240,
+          "naturalH": 1269
+        },
+        {
+          "kind": "img",
+          "src": "http://127.0.0.1:3100/assets/cards/joker.png",
+          "cssW": 60,
+          "cssH": 112,
+          "naturalW": 1024,
+          "naturalH": 1536
+        },
+        {
+          "kind": "bg",
+          "src": "http://127.0.0.1:3100/assets/ui/play_button_plate.png",
+          "cssW": 300,
+          "cssH": 60,
+          "naturalW": null,
+          "naturalH": null,
+          "sel": "button button--primary button--art-start"
+        },
+        {
+          "kind": "bg",
+          "src": "http://127.0.0.1:3100/assets/cards/card_back.png",
+          "cssW": 39,
+          "cssH": 51,
+          "naturalW": null,
+          "naturalH": null,
+          "sel": ""
+        }
+      ],
+      "viewport": {
+        "w": 1440,
+        "h": 900,
+        "dpr": 1
+      },
+      "originBytesAtSnapshot": 87041999,
+      "originRequestsAtSnapshot": 74
+    }
+  },
+  "coldProof": {
+    "navigationTransferSize": 988,
+    "navigationEncodedBodySize": 688,
+    "bundleTransferSize": 92912,
+    "swEntrySeen": false,
+    "swControllerNow": true,
+    "cacheStorageKeys": [
+      "bluff-tavern-v7.2.0-party-expansion"
+    ],
+    "disposition": "network",
+    "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36"
+  },
+  "roomCode": "764R7A",
+  "origin": {
+    "bytes": 87041999,
+    "requests": 74,
+    "homeBytes": 2519626,
+    "afterHomeBytes": 84522373,
+    "entries": [
+      {
+        "t": 1796735495341,
+        "url": "/",
+        "status": 200,
+        "bytes": 688,
+        "type": "text/html; charset=utf-8",
+        "gzip": false
+      },
+      {
+        "t": 1796735495359,
+        "url": "/assets/index-9TF-NsOn.js",
+        "status": 200,
+        "bytes": 92612,
+        "type": "application/javascript",
+        "gzip": true
+      },
+      {
+        "t": 1796735495360,
+        "url": "/assets/index-CsHanTQk.css",
+        "status": 200,
+        "bytes": 11100,
+        "type": "text/css",
+        "gzip": true
+      },
+      {
+        "t": 1796735495364,
+        "url": "/manifest.webmanifest",
+        "status": 200,
+        "bytes": 400,
+        "type": "application/manifest+json",
+        "gzip": false
+      },
+      {
+        "t": 1796735495381,
+        "url": "/assets/backgrounds/bg_01_tavern_v1.png",
+        "status": 200,
+        "bytes": 1516878,
+        "type": "image/png",
+        "gzip": false
+      },
+      {
+        "t": 1796735495432,
+        "url": "/assets/ui/game_emblem.png",
+        "status": 200,
+        "bytes": 895543,
+        "type": "image/png",
+        "gzip": false
+      },
+      {
+        "t": 1796735495432,
+        "url": "/sw.js",
+        "status": 200,
+        "bytes": 534,
+        "type": "application/javascript",
+        "gzip": true
+      },
+      {
+        "t": 1796735495456,
+        "url": "/",
+        "status": 200,
+        "bytes": 688,
+        "type": "text/html; charset=utf-8",
+        "gzip": false
+      },
+      {
+        "t": 1796735495519,
+        "url": "/favicon.ico",
+        "status": 200,
+        "bytes": 688,
+        "type": "text/html; charset=utf-8",
+        "gzip": false
+      },
+      {
+        "t": 1796735495522,
+        "url": "/icons/app-icon.svg",
+        "status": 200,
+        "bytes": 495,
+        "type": "image/svg+xml",
+        "gzip": true
+      },
+      {
+        "t": 1796735497206,
+        "url": "/assets/backgrounds/bg_lobby.png",
+        "status": 200,
+        "bytes": 1493879,
+        "type": "image/png",
+        "gzip": false
+      },
+      {
+        "t": 1796735497207,
+        "url": "/assets/ui/room_code_plaque.png",
+        "status": 200,
+        "bytes": 1907022,
+        "type": "image/png",
+        "gzip": false
+      },
+      {
+        "t": 1796735497215,
+        "url": "/assets/ui/play_button_plate.png",
+        "status": 200,
+        "bytes": 2001787,
+        "type": "image/png",
+        "gzip": false
+      },
+      {
+        "t": 1796735497290,
+        "url": "/assets/characters/wolf/idle.png",
+        "status": 200,
+        "bytes": 1998590,
+        "type": "image/png",
+        "gzip": false
+      },
+      {
+        "t": 1796735497291,
+        "url": "/assets/characters/fox/idle.png",
+        "status": 200,
+        "bytes": 1845432,
+        "type": "image/png",
+        "gzip": false
+      },
+      {
+        "t": 1796735497293,
+        "url": "/assets/characters/bear/idle.png",
+        "status": 200,
+        "bytes": 2698481,
+        "type": "image/png",
+        "gzip": false
+      },
+      {
+        "t": 1796735497296,
+        "url": "/assets/characters/rabbit/idle.png",
+        "status": 200,
+        "bytes": 1738389,
+        "type": "image/png",
+        "gzip": false
+      },
+      {
+        "t": 1796735497298,
+        "url": "/assets/characters/cat/idle.png",
+        "status": 200,
+        "bytes": 1915471,
+        "type": "image/png",
+        "gzip": false
+      },
+      {
+        "t": 1796735497298,
+        "url": "/assets/characters/raccoon/idle.png",
+        "status": 200,
+        "bytes": 2061267,
+        "type": "image/png",
+        "gzip": false
+      },
+      {
+        "t": 1796735497409,
+        "url": "/assets/characters/frog/idle.png",
+        "status": 200,
+        "bytes": 2556039,
+        "type": "image/png",
+        "gzip": false
+      },
+      {
+        "t": 1796735497411,
+        "url": "/assets/characters/panda/idle.png",
+        "status": 200,
+        "bytes": 2171435,
+        "type": "image/png",
+        "gzip": false
+      },
+      {
+        "t": 1796735497990,
+        "url": "/",
+        "status": 200,
+        "bytes": 688,
+        "type": "text/html; charset=utf-8",
+        "gzip": false
+      },
+      {
+        "t": 1796735498016,
+        "url": "/assets/index-CsHanTQk.css",
+        "status": 200,
+        "bytes": 11100,
+        "type": "text/css",
+        "gzip": true
+      },
+      {
+        "t": 1796735498018,
+        "url": "/assets/index-9TF-NsOn.js",
+        "status": 200,
+        "bytes": 92612,
+        "type": "application/javascript",
+        "gzip": true
+      },
+      {
+        "t": 1796735498023,
+        "url": "/manifest.webmanifest",
+        "status": 200,
+        "bytes": 400,
+        "type": "application/manifest+json",
+        "gzip": false
+      },
+      {
+        "t": 1796735498026,
+        "url": "/assets/backgrounds/bg_01_tavern_v1.png",
+        "status": 200,
+        "bytes": 1516878,
+        "type": "image/png",
+        "gzip": false
+      },
+      {
+        "t": 1796735498122,
+        "url": "/sw.js",
+        "status": 200,
+        "bytes": 534,
+        "type": "application/javascript",
+        "gzip": true
+      },
+      {
+        "t": 1796735498124,
+        "url": "/assets/ui/game_emblem.png",
+        "status": 200,
+        "bytes": 895543,
+        "type": "image/png",
+        "gzip": false
+      },
+      {
+        "t": 1796735498161,
+        "url": "/",
+        "status": 200,
+        "bytes": 688,
+        "type": "text/html; charset=utf-8",
+        "gzip": false
+      },
+      {
+        "t": 1796735498310,
+        "url": "/favicon.ico",
+        "status": 200,
+        "bytes": 688,
+        "type": "text/html; charset=utf-8",
+        "gzip": false
+      },
+      {
+        "t": 1796735498311,
+        "url": "/icons/app-icon.svg",
+        "status": 200,
+        "bytes": 495,
+        "type": "image/svg+xml",
+        "gzip": true
+      },
+      {
+        "t": 1796735500235,
+        "url": "/assets/backgrounds/bg_lobby.png",
+        "status": 200,
+        "bytes": 1493879,
+        "type": "image/png",
+        "gzip": false
+      },
+      {
+        "t": 1796735500236,
+        "url": "/assets/ui/room_code_plaque.png",
+        "status": 200,
+        "bytes": 1907022,
+        "type": "image/png",
+        "gzip": false
+      },
+      {
+        "t": 1796735500289,
+        "url": "/assets/characters/wolf/idle.png",
+        "status": 200,
+        "bytes": 1998590,
+        "type": "image/png",
+        "gzip": false
+      },
+      {
+        "t": 1796735500290,
+        "url": "/assets/characters/fox/idle.png",
+        "status": 200,
+        "bytes": 1845432,
+        "type": "image/png",
+        "gzip": false
+      },
+      {
+        "t": 1796735500291,
+        "url": "/assets/characters/bear/idle.png",
+        "status": 200,
+        "bytes": 2698481,
+        "type": "image/png",
+        "gzip": false
+      },
+      {
+        "t": 1796735500296,
+        "url": "/assets/characters/rabbit/idle.png",
+        "status": 200,
+        "bytes": 1738389,
+        "type": "image/png",
+        "gzip": false
+      },
+      {
+        "t": 1796735500302,
+        "url": "/assets/characters/cat/idle.png",
+        "status": 200,
+        "bytes": 1915471,
+        "type": "image/png",
+        "gzip": false
+      },
+      {
+        "t": 1796735500331,
+        "url": "/assets/characters/raccoon/idle.png",
+        "status": 200,
+        "bytes": 2061267,
+        "type": "image/png",
+        "gzip": false
+      },
+      {
+        "t": 1796735500459,
+        "url": "/assets/characters/frog/idle.png",
+        "status": 200,
+        "bytes": 2556039,
+        "type": "image/png",
+        "gzip": false
+      },
+      {
+        "t": 1796735500462,
+        "url": "/assets/characters/panda/idle.png",
+        "status": 200,
+        "bytes": 2171435,
+        "type": "image/png",
+        "gzip": false
+      },
+      {
+        "t": 1796735500904,
+        "url": "/assets/ui/portrait_frame_final.png",
+        "status": 200,
+        "bytes": 1210134,
+        "type": "image/png",
+        "gzip": false
+      },
+      {
+        "t": 1796735501031,
+        "url": "/assets/ui/portrait_frame_final.png",
+        "status": 200,
+        "bytes": 1210134,
+        "type": "image/png",
+        "gzip": false
+      },
+      {
+        "t": 1796735502091,
+        "url": "/assets/textures/dark_walnut_table.png",
+        "status": 200,
+        "bytes": 2047903,
+        "type": "image/png",
+        "gzip": false
+      },
+      {
+        "t": 1796735502091,
+        "url": "/assets/cards/joker.png",
+        "status": 200,
+        "bytes": 3360765,
+        "type": "image/png",
+        "gzip": false
+      },
+      {
+        "t": 1796735502091,
+        "url": "/assets/textures/dark_walnut_table.png",
+        "status": 200,
+        "bytes": 2047903,
+        "type": "image/png",
+        "gzip": false
+      },
+      {
+        "t": 1796735502092,
+        "url": "/assets/ui/portrait_frame_active.png",
+        "status": 200,
+        "bytes": 1541456,
+        "type": "image/png",
+        "gzip": false
+      },
+      {
+        "t": 1796735502094,
+        "url": "/assets/cards/card_back.png",
+        "status": 200,
+        "bytes": 2759792,
+        "type": "image/png",
+        "gzip": false
+      },
+      {
+        "t": 1796735502095,
+        "url": "/assets/ui/portrait_frame_active.png",
+        "status": 200,
+        "bytes": 1541456,
+        "type": "image/png",
+        "gzip": false
+      },
+      {
+        "t": 1796735502098,
+        "url": "/assets/ui/play_button_plate.png",
+        "status": 200,
+        "bytes": 2001787,
+        "type": "image/png",
+        "gzip": false
+      },
+      {
+        "t": 1796735502098,
+        "url": "/assets/cards/card_back.png",
+        "status": 200,
+        "bytes": 2759792,
+        "type": "image/png",
+        "gzip": false
+      },
+      {
+        "t": 1796735502218,
+        "url": "/",
+        "status": 200,
+        "bytes": 688,
+        "type": "text/html; charset=utf-8",
+        "gzip": false
+      },
+      {
+        "t": 1796735502251,
+        "url": "/assets/index-9TF-NsOn.js",
+        "status": 200,
+        "bytes": 92612,
+        "type": "application/javascript",
+        "gzip": true
+      },
+      {
+        "t": 1796735502252,
+        "url": "/assets/index-CsHanTQk.css",
+        "status": 200,
+        "bytes": 11100,
+        "type": "text/css",
+        "gzip": true
+      },
+      {
+        "t": 1796735502264,
+        "url": "/manifest.webmanifest",
+        "status": 200,
+        "bytes": 400,
+        "type": "application/manifest+json",
+        "gzip": false
+      },
+      {
+        "t": 1796735502281,
+        "url": "/assets/backgrounds/bg_01_tavern_v1.png",
+        "status": 200,
+        "bytes": 1516878,
+        "type": "image/png",
+        "gzip": false
+      },
+      {
+        "t": 1796735502284,
+        "url": "/assets/ui/game_emblem.png",
+        "status": 200,
+        "bytes": 895543,
+        "type": "image/png",
+        "gzip": false
+      },
+      {
+        "t": 1796735502740,
+        "url": "/",
+        "status": 200,
+        "bytes": 688,
+        "type": "text/html; charset=utf-8",
+        "gzip": false
+      },
+      {
+        "t": 1796735502765,
+        "url": "/assets/index-9TF-NsOn.js",
+        "status": 200,
+        "bytes": 92612,
+        "type": "application/javascript",
+        "gzip": true
+      },
+      {
+        "t": 1796735502767,
+        "url": "/assets/index-CsHanTQk.css",
+        "status": 200,
+        "bytes": 11100,
+        "type": "text/css",
+        "gzip": true
+      },
+      {
+        "t": 1796735502770,
+        "url": "/manifest.webmanifest",
+        "status": 200,
+        "bytes": 400,
+        "type": "application/manifest+json",
+        "gzip": false
+      },
+      {
+        "t": 1796735502790,
+        "url": "/assets/backgrounds/bg_01_tavern_v1.png",
+        "status": 200,
+        "bytes": 1516878,
+        "type": "image/png",
+        "gzip": false
+      },
+      {
+        "t": 1796735502794,
+        "url": "/assets/ui/game_emblem.png",
+        "status": 200,
+        "bytes": 895543,
+        "type": "image/png",
+        "gzip": false
+      },
+      {
+        "t": 1796735502876,
+        "url": "/assets/characters/wolf/idle.png",
+        "status": 200,
+        "bytes": 1998590,
+        "type": "image/png",
+        "gzip": false
+      },
+      {
+        "t": 1796735502876,
+        "url": "/assets/cards/joker.png",
+        "status": 200,
+        "bytes": 3360765,
+        "type": "image/png",
+        "gzip": false
+      },
+      {
+        "t": 1796735502951,
+        "url": "/assets/textures/dark_walnut_table.png",
+        "status": 200,
+        "bytes": 2047903,
+        "type": "image/png",
+        "gzip": false
+      },
+      {
+        "t": 1796735502952,
+        "url": "/sw.js",
+        "status": 200,
+        "bytes": 534,
+        "type": "application/javascript",
+        "gzip": true
+      },
+      {
+        "t": 1796735502952,
+        "url": "/assets/ui/portrait_frame_active.png",
+        "status": 200,
+        "bytes": 1541456,
+        "type": "image/png",
+        "gzip": false
+      },
+      {
+        "t": 1796735502953,
+        "url": "/assets/ui/play_button_plate.png",
+        "status": 200,
+        "bytes": 2001787,
+        "type": "image/png",
+        "gzip": false
+      },
+      {
+        "t": 1796735502954,
+        "url": "/assets/cards/card_back.png",
+        "status": 200,
+        "bytes": 2759792,
+        "type": "image/png",
+        "gzip": false
+      },
+      {
+        "t": 1796735502965,
+        "url": "/favicon.ico",
+        "status": 200,
+        "bytes": 688,
+        "type": "text/html; charset=utf-8",
+        "gzip": false
+      },
+      {
+        "t": 1796735502965,
+        "url": "/icons/app-icon.svg",
+        "status": 200,
+        "bytes": 495,
+        "type": "image/svg+xml",
+        "gzip": true
+      },
+      {
+        "t": 1796735502979,
+        "url": "/favicon.ico",
+        "status": 200,
+        "bytes": 688,
+        "type": "text/html; charset=utf-8",
+        "gzip": false
+      },
+      {
+        "t": 1796735503011,
+        "url": "/",
+        "status": 200,
+        "bytes": 688,
+        "type": "text/html; charset=utf-8",
+        "gzip": false
+      }
+    ]
+  },
+  "consoleErrors": [],
+  "cdp": {
+    "host": {
+      "requests": 27,
+      "images": 17,
+      "swServed": 18,
+      "failed": 0
+    },
+    "guest": {
+      "requests": 67,
+      "images": 34,
+      "swServed": 33,
+      "failed": 0
+    }
+  },
+  "requestList": {
+    "host": [
+      {
+        "url": "http://127.0.0.1:3100/",
+        "type": "Document",
+        "method": "GET",
+        "initiator": "other",
+        "status": 200,
+        "mimeType": "text/html",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Connection": "keep-alive",
+          "Content-Length": "688",
+          "Content-Type": "text/html; charset=utf-8",
+          "Date": "Tue, 08 Dec 2026 13:11:35 GMT",
+          "Keep-Alive": "timeout=5",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/assets/index-9TF-NsOn.js",
+        "type": "Script",
+        "method": "GET",
+        "initiator": "parser",
+        "status": 200,
+        "mimeType": "application/javascript",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Content-Encoding": "gzip",
+          "Connection": "keep-alive",
+          "X-Content-Type-Options": "nosniff",
+          "Content-Length": "92612",
+          "Keep-Alive": "timeout=5",
+          "Date": "Tue, 08 Dec 2026 13:11:35 GMT",
+          "Content-Type": "application/javascript",
+          "Vary": "Accept-Encoding"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/assets/index-CsHanTQk.css",
+        "type": "Stylesheet",
+        "method": "GET",
+        "initiator": "parser",
+        "status": 200,
+        "mimeType": "text/css",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Content-Encoding": "gzip",
+          "Connection": "keep-alive",
+          "X-Content-Type-Options": "nosniff",
+          "Content-Length": "11100",
+          "Keep-Alive": "timeout=5",
+          "Date": "Tue, 08 Dec 2026 13:11:35 GMT",
+          "Content-Type": "text/css",
+          "Vary": "Accept-Encoding"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/manifest.webmanifest",
+        "type": "Manifest",
+        "method": "GET",
+        "initiator": "parser",
+        "status": 200,
+        "mimeType": "application/manifest+json",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Content-Length": "400",
+          "Keep-Alive": "timeout=5",
+          "Date": "Tue, 08 Dec 2026 13:11:35 GMT",
+          "Content-Type": "application/manifest+json",
+          "Connection": "keep-alive",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/assets/backgrounds/bg_01_tavern_v1.png",
+        "type": "Image",
+        "method": "GET",
+        "initiator": "parser",
+        "status": 200,
+        "mimeType": "image/png",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Content-Length": "1516878",
+          "Keep-Alive": "timeout=5",
+          "Date": "Tue, 08 Dec 2026 13:11:35 GMT",
+          "Content-Type": "image/png",
+          "Connection": "keep-alive",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/assets/ui/game_emblem.png",
+        "type": "Image",
+        "method": "GET",
+        "initiator": "other",
+        "status": 200,
+        "mimeType": "image/png",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Content-Length": "895543",
+          "Keep-Alive": "timeout=5",
+          "Date": "Tue, 08 Dec 2026 13:11:35 GMT",
+          "Content-Type": "image/png",
+          "Connection": "keep-alive",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/socket.io/?EIO=4&transport=polling&t=px93snuu",
+        "type": "XHR",
+        "method": "GET",
+        "initiator": "script",
+        "status": 200,
+        "mimeType": "text/plain",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "failed": false,
+        "headers": {
+          "cache-control": "no-store",
+          "connection": "keep-alive",
+          "access-control-allow-origin": "http://127.0.0.1:3100",
+          "content-length": "118",
+          "keep-alive": "timeout=72",
+          "date": "Tue, 08 Dec 2026 13:11:35 GMT",
+          "content-type": "text/plain; charset=UTF-8",
+          "vary": "Origin"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/favicon.ico",
+        "type": "Other",
+        "method": "GET",
+        "initiator": "other",
+        "status": 200,
+        "mimeType": "text/html",
+        "fromDiskCache": false,
+        "fromServiceWorker": true,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Content-Length": "688",
+          "Keep-Alive": "timeout=5",
+          "Date": "Tue, 08 Dec 2026 13:11:35 GMT",
+          "Content-Type": "text/html; charset=utf-8",
+          "Connection": "keep-alive",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/icons/app-icon.svg",
+        "type": "Other",
+        "method": "GET",
+        "initiator": "other",
+        "status": 200,
+        "mimeType": "image/svg+xml",
+        "fromDiskCache": false,
+        "fromServiceWorker": true,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Content-Encoding": "gzip",
+          "Connection": "keep-alive",
+          "X-Content-Type-Options": "nosniff",
+          "Content-Length": "495",
+          "Keep-Alive": "timeout=5",
+          "Date": "Tue, 08 Dec 2026 13:11:35 GMT",
+          "Content-Type": "image/svg+xml",
+          "Vary": "Accept-Encoding"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/socket.io/?EIO=4&transport=polling&t=px942f4v&sid=mzsYOgZNlbbDOmJbAACW",
+        "type": "XHR",
+        "method": "POST",
+        "initiator": "script",
+        "status": 200,
+        "mimeType": "text/html",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "failed": false,
+        "headers": {
+          "cache-control": "no-store",
+          "connection": "keep-alive",
+          "access-control-allow-origin": "http://127.0.0.1:3100",
+          "content-length": "2",
+          "keep-alive": "timeout=72",
+          "date": "Tue, 08 Dec 2026 13:11:35 GMT",
+          "content-type": "text/html",
+          "vary": "Origin"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/socket.io/?EIO=4&transport=polling&t=px944jtg&sid=mzsYOgZNlbbDOmJbAACW",
+        "type": "XHR",
+        "method": "GET",
+        "initiator": "script",
+        "status": 200,
+        "mimeType": "text/plain",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "failed": false,
+        "headers": {
+          "cache-control": "no-store",
+          "connection": "keep-alive",
+          "access-control-allow-origin": "http://127.0.0.1:3100",
+          "content-length": "32",
+          "keep-alive": "timeout=72",
+          "date": "Tue, 08 Dec 2026 13:11:35 GMT",
+          "content-type": "text/plain; charset=UTF-8",
+          "vary": "Origin"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/assets/backgrounds/bg_lobby.png",
+        "type": "Image",
+        "method": "GET",
+        "initiator": "parser",
+        "status": 200,
+        "mimeType": "image/png",
+        "fromDiskCache": false,
+        "fromServiceWorker": true,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Content-Length": "1493879",
+          "Keep-Alive": "timeout=5",
+          "Date": "Tue, 08 Dec 2026 13:11:37 GMT",
+          "Content-Type": "image/png",
+          "Connection": "keep-alive",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/assets/ui/room_code_plaque.png",
+        "type": "Image",
+        "method": "GET",
+        "initiator": "parser",
+        "status": 200,
+        "mimeType": "image/png",
+        "fromDiskCache": false,
+        "fromServiceWorker": true,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Content-Length": "1907022",
+          "Keep-Alive": "timeout=5",
+          "Date": "Tue, 08 Dec 2026 13:11:37 GMT",
+          "Content-Type": "image/png",
+          "Connection": "keep-alive",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/assets/ui/play_button_plate.png",
+        "type": "Image",
+        "method": "GET",
+        "initiator": "parser",
+        "status": 200,
+        "mimeType": "image/png",
+        "fromDiskCache": false,
+        "fromServiceWorker": true,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Content-Length": "2001787",
+          "Keep-Alive": "timeout=5",
+          "Date": "Tue, 08 Dec 2026 13:11:37 GMT",
+          "Content-Type": "image/png",
+          "Connection": "keep-alive",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/assets/characters/wolf/idle.png",
+        "type": "Image",
+        "method": "GET",
+        "initiator": "other",
+        "status": 200,
+        "mimeType": "image/png",
+        "fromDiskCache": false,
+        "fromServiceWorker": true,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Content-Length": "1998590",
+          "Keep-Alive": "timeout=5",
+          "Date": "Tue, 08 Dec 2026 13:11:37 GMT",
+          "Content-Type": "image/png",
+          "Connection": "keep-alive",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/assets/characters/fox/idle.png",
+        "type": "Image",
+        "method": "GET",
+        "initiator": "other",
+        "status": 200,
+        "mimeType": "image/png",
+        "fromDiskCache": false,
+        "fromServiceWorker": true,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Content-Length": "1845432",
+          "Keep-Alive": "timeout=5",
+          "Date": "Tue, 08 Dec 2026 13:11:37 GMT",
+          "Content-Type": "image/png",
+          "Connection": "keep-alive",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/assets/characters/bear/idle.png",
+        "type": "Image",
+        "method": "GET",
+        "initiator": "other",
+        "status": 200,
+        "mimeType": "image/png",
+        "fromDiskCache": false,
+        "fromServiceWorker": true,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Content-Length": "2698481",
+          "Keep-Alive": "timeout=5",
+          "Date": "Tue, 08 Dec 2026 13:11:37 GMT",
+          "Content-Type": "image/png",
+          "Connection": "keep-alive",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/assets/characters/rabbit/idle.png",
+        "type": "Image",
+        "method": "GET",
+        "initiator": "other",
+        "status": 200,
+        "mimeType": "image/png",
+        "fromDiskCache": false,
+        "fromServiceWorker": true,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Content-Length": "1738389",
+          "Keep-Alive": "timeout=5",
+          "Date": "Tue, 08 Dec 2026 13:11:37 GMT",
+          "Content-Type": "image/png",
+          "Connection": "keep-alive",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/assets/characters/cat/idle.png",
+        "type": "Image",
+        "method": "GET",
+        "initiator": "other",
+        "status": 200,
+        "mimeType": "image/png",
+        "fromDiskCache": false,
+        "fromServiceWorker": true,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Content-Length": "1915471",
+          "Keep-Alive": "timeout=5",
+          "Date": "Tue, 08 Dec 2026 13:11:37 GMT",
+          "Content-Type": "image/png",
+          "Connection": "keep-alive",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/assets/characters/raccoon/idle.png",
+        "type": "Image",
+        "method": "GET",
+        "initiator": "other",
+        "status": 200,
+        "mimeType": "image/png",
+        "fromDiskCache": false,
+        "fromServiceWorker": true,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Content-Length": "2061267",
+          "Keep-Alive": "timeout=5",
+          "Date": "Tue, 08 Dec 2026 13:11:37 GMT",
+          "Content-Type": "image/png",
+          "Connection": "keep-alive",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/assets/characters/frog/idle.png",
+        "type": "Image",
+        "method": "GET",
+        "initiator": "other",
+        "status": 200,
+        "mimeType": "image/png",
+        "fromDiskCache": false,
+        "fromServiceWorker": true,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Content-Length": "2556039",
+          "Keep-Alive": "timeout=5",
+          "Date": "Tue, 08 Dec 2026 13:11:37 GMT",
+          "Content-Type": "image/png",
+          "Connection": "keep-alive",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/assets/characters/panda/idle.png",
+        "type": "Image",
+        "method": "GET",
+        "initiator": "other",
+        "status": 200,
+        "mimeType": "image/png",
+        "fromDiskCache": false,
+        "fromServiceWorker": true,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Content-Length": "2171435",
+          "Keep-Alive": "timeout=5",
+          "Date": "Tue, 08 Dec 2026 13:11:37 GMT",
+          "Content-Type": "image/png",
+          "Connection": "keep-alive",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/assets/ui/portrait_frame_final.png",
+        "type": "Image",
+        "method": "GET",
+        "initiator": "parser",
+        "status": 200,
+        "mimeType": "image/png",
+        "fromDiskCache": false,
+        "fromServiceWorker": true,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Content-Length": "1210134",
+          "Keep-Alive": "timeout=5",
+          "Date": "Tue, 08 Dec 2026 13:11:40 GMT",
+          "Content-Type": "image/png",
+          "Connection": "keep-alive",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/assets/textures/dark_walnut_table.png",
+        "type": "Image",
+        "method": "GET",
+        "initiator": "parser",
+        "status": 200,
+        "mimeType": "image/png",
+        "fromDiskCache": false,
+        "fromServiceWorker": true,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Content-Length": "2047903",
+          "Keep-Alive": "timeout=5",
+          "Date": "Tue, 08 Dec 2026 13:11:42 GMT",
+          "Content-Type": "image/png",
+          "Connection": "keep-alive",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/assets/ui/portrait_frame_active.png",
+        "type": "Image",
+        "method": "GET",
+        "initiator": "parser",
+        "status": 200,
+        "mimeType": "image/png",
+        "fromDiskCache": false,
+        "fromServiceWorker": true,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Content-Length": "1541456",
+          "Keep-Alive": "timeout=5",
+          "Date": "Tue, 08 Dec 2026 13:11:42 GMT",
+          "Content-Type": "image/png",
+          "Connection": "keep-alive",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/assets/cards/card_back.png",
+        "type": "Image",
+        "method": "GET",
+        "initiator": "parser",
+        "status": 200,
+        "mimeType": "image/png",
+        "fromDiskCache": false,
+        "fromServiceWorker": true,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Content-Length": "2759792",
+          "Keep-Alive": "timeout=5",
+          "Date": "Tue, 08 Dec 2026 13:11:42 GMT",
+          "Content-Type": "image/png",
+          "Connection": "keep-alive",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/favicon.ico",
+        "type": "Other",
+        "method": "GET",
+        "initiator": "other",
+        "status": 200,
+        "mimeType": "text/html",
+        "fromDiskCache": true,
+        "fromServiceWorker": true,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Content-Length": "688",
+          "Keep-Alive": "timeout=5",
+          "Date": "Tue, 08 Dec 2026 13:11:35 GMT",
+          "Content-Type": "text/html; charset=utf-8",
+          "Connection": "keep-alive",
+          "X-Content-Type-Options": "nosniff"
+        }
+      }
+    ],
+    "guest": [
+      {
+        "url": "http://127.0.0.1:3100/",
+        "type": "Document",
+        "method": "GET",
+        "initiator": "other",
+        "status": 200,
+        "mimeType": "text/html",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Connection": "keep-alive",
+          "Content-Length": "688",
+          "Content-Type": "text/html; charset=utf-8",
+          "Date": "Tue, 08 Dec 2026 13:11:37 GMT",
+          "Keep-Alive": "timeout=5",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/assets/index-9TF-NsOn.js",
+        "type": "Script",
+        "method": "GET",
+        "initiator": "parser",
+        "status": 200,
+        "mimeType": "application/javascript",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Content-Encoding": "gzip",
+          "Connection": "keep-alive",
+          "X-Content-Type-Options": "nosniff",
+          "Content-Length": "92612",
+          "Keep-Alive": "timeout=5",
+          "Date": "Tue, 08 Dec 2026 13:11:38 GMT",
+          "Content-Type": "application/javascript",
+          "Vary": "Accept-Encoding"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/assets/index-CsHanTQk.css",
+        "type": "Stylesheet",
+        "method": "GET",
+        "initiator": "parser",
+        "status": 200,
+        "mimeType": "text/css",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Content-Encoding": "gzip",
+          "Connection": "keep-alive",
+          "X-Content-Type-Options": "nosniff",
+          "Content-Length": "11100",
+          "Keep-Alive": "timeout=5",
+          "Date": "Tue, 08 Dec 2026 13:11:38 GMT",
+          "Content-Type": "text/css",
+          "Vary": "Accept-Encoding"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/manifest.webmanifest",
+        "type": "Manifest",
+        "method": "GET",
+        "initiator": "parser",
+        "status": 200,
+        "mimeType": "application/manifest+json",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Content-Length": "400",
+          "Keep-Alive": "timeout=5",
+          "Date": "Tue, 08 Dec 2026 13:11:38 GMT",
+          "Content-Type": "application/manifest+json",
+          "Connection": "keep-alive",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/assets/backgrounds/bg_01_tavern_v1.png",
+        "type": "Image",
+        "method": "GET",
+        "initiator": "parser",
+        "status": 200,
+        "mimeType": "image/png",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Content-Length": "1516878",
+          "Keep-Alive": "timeout=5",
+          "Date": "Tue, 08 Dec 2026 13:11:38 GMT",
+          "Content-Type": "image/png",
+          "Connection": "keep-alive",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/assets/ui/game_emblem.png",
+        "type": "Image",
+        "method": "GET",
+        "initiator": "other",
+        "status": 200,
+        "mimeType": "image/png",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Content-Length": "895543",
+          "Keep-Alive": "timeout=5",
+          "Date": "Tue, 08 Dec 2026 13:11:38 GMT",
+          "Content-Type": "image/png",
+          "Connection": "keep-alive",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/socket.io/?EIO=4&transport=polling&t=pxb8ffvx",
+        "type": "XHR",
+        "method": "GET",
+        "initiator": "script",
+        "status": 200,
+        "mimeType": "text/plain",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "failed": false,
+        "headers": {
+          "cache-control": "no-store",
+          "connection": "keep-alive",
+          "access-control-allow-origin": "http://127.0.0.1:3100",
+          "content-length": "118",
+          "keep-alive": "timeout=72",
+          "date": "Tue, 08 Dec 2026 13:11:38 GMT",
+          "content-type": "text/plain; charset=UTF-8",
+          "vary": "Origin"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/favicon.ico",
+        "type": "Other",
+        "method": "GET",
+        "initiator": "other",
+        "status": 200,
+        "mimeType": "text/html",
+        "fromDiskCache": false,
+        "fromServiceWorker": true,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Content-Length": "688",
+          "Keep-Alive": "timeout=5",
+          "Date": "Tue, 08 Dec 2026 13:11:38 GMT",
+          "Content-Type": "text/html; charset=utf-8",
+          "Connection": "keep-alive",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/icons/app-icon.svg",
+        "type": "Other",
+        "method": "GET",
+        "initiator": "other",
+        "status": 200,
+        "mimeType": "image/svg+xml",
+        "fromDiskCache": false,
+        "fromServiceWorker": true,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Content-Encoding": "gzip",
+          "Connection": "keep-alive",
+          "X-Content-Type-Options": "nosniff",
+          "Content-Length": "495",
+          "Keep-Alive": "timeout=5",
+          "Date": "Tue, 08 Dec 2026 13:11:38 GMT",
+          "Content-Type": "image/svg+xml",
+          "Vary": "Accept-Encoding"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/socket.io/?EIO=4&transport=polling&t=pxb9b7jf&sid=hc-Jo8bebPHKIVbUAACY",
+        "type": "XHR",
+        "method": "POST",
+        "initiator": "script",
+        "status": 200,
+        "mimeType": "text/html",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "failed": false,
+        "headers": {
+          "cache-control": "no-store",
+          "connection": "keep-alive",
+          "access-control-allow-origin": "http://127.0.0.1:3100",
+          "content-length": "2",
+          "keep-alive": "timeout=72",
+          "date": "Tue, 08 Dec 2026 13:11:38 GMT",
+          "content-type": "text/html",
+          "vary": "Origin"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/socket.io/?EIO=4&transport=polling&t=pxb9e0bz&sid=hc-Jo8bebPHKIVbUAACY",
+        "type": "XHR",
+        "method": "GET",
+        "initiator": "script",
+        "status": 200,
+        "mimeType": "text/plain",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "failed": false,
+        "headers": {
+          "cache-control": "no-store",
+          "connection": "keep-alive",
+          "access-control-allow-origin": "http://127.0.0.1:3100",
+          "content-length": "32",
+          "keep-alive": "timeout=72",
+          "date": "Tue, 08 Dec 2026 13:11:38 GMT",
+          "content-type": "text/plain; charset=UTF-8",
+          "vary": "Origin"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/assets/backgrounds/bg_lobby.png",
+        "type": "Image",
+        "method": "GET",
+        "initiator": "parser",
+        "status": 200,
+        "mimeType": "image/png",
+        "fromDiskCache": false,
+        "fromServiceWorker": true,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Content-Length": "1493879",
+          "Keep-Alive": "timeout=5",
+          "Date": "Tue, 08 Dec 2026 13:11:40 GMT",
+          "Content-Type": "image/png",
+          "Connection": "keep-alive",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/assets/ui/room_code_plaque.png",
+        "type": "Image",
+        "method": "GET",
+        "initiator": "parser",
+        "status": 200,
+        "mimeType": "image/png",
+        "fromDiskCache": false,
+        "fromServiceWorker": true,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Content-Length": "1907022",
+          "Keep-Alive": "timeout=5",
+          "Date": "Tue, 08 Dec 2026 13:11:40 GMT",
+          "Content-Type": "image/png",
+          "Connection": "keep-alive",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/assets/characters/wolf/idle.png",
+        "type": "Image",
+        "method": "GET",
+        "initiator": "other",
+        "status": 200,
+        "mimeType": "image/png",
+        "fromDiskCache": false,
+        "fromServiceWorker": true,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Content-Length": "1998590",
+          "Keep-Alive": "timeout=5",
+          "Date": "Tue, 08 Dec 2026 13:11:40 GMT",
+          "Content-Type": "image/png",
+          "Connection": "keep-alive",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/assets/characters/fox/idle.png",
+        "type": "Image",
+        "method": "GET",
+        "initiator": "other",
+        "status": 200,
+        "mimeType": "image/png",
+        "fromDiskCache": false,
+        "fromServiceWorker": true,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Content-Length": "1845432",
+          "Keep-Alive": "timeout=5",
+          "Date": "Tue, 08 Dec 2026 13:11:40 GMT",
+          "Content-Type": "image/png",
+          "Connection": "keep-alive",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/assets/characters/bear/idle.png",
+        "type": "Image",
+        "method": "GET",
+        "initiator": "other",
+        "status": 200,
+        "mimeType": "image/png",
+        "fromDiskCache": false,
+        "fromServiceWorker": true,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Content-Length": "2698481",
+          "Keep-Alive": "timeout=5",
+          "Date": "Tue, 08 Dec 2026 13:11:40 GMT",
+          "Content-Type": "image/png",
+          "Connection": "keep-alive",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/assets/characters/rabbit/idle.png",
+        "type": "Image",
+        "method": "GET",
+        "initiator": "other",
+        "status": 200,
+        "mimeType": "image/png",
+        "fromDiskCache": false,
+        "fromServiceWorker": true,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Content-Length": "1738389",
+          "Keep-Alive": "timeout=5",
+          "Date": "Tue, 08 Dec 2026 13:11:40 GMT",
+          "Content-Type": "image/png",
+          "Connection": "keep-alive",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/assets/characters/cat/idle.png",
+        "type": "Image",
+        "method": "GET",
+        "initiator": "other",
+        "status": 200,
+        "mimeType": "image/png",
+        "fromDiskCache": false,
+        "fromServiceWorker": true,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Content-Length": "1915471",
+          "Keep-Alive": "timeout=5",
+          "Date": "Tue, 08 Dec 2026 13:11:40 GMT",
+          "Content-Type": "image/png",
+          "Connection": "keep-alive",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/assets/characters/raccoon/idle.png",
+        "type": "Image",
+        "method": "GET",
+        "initiator": "other",
+        "status": 200,
+        "mimeType": "image/png",
+        "fromDiskCache": false,
+        "fromServiceWorker": true,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Content-Length": "2061267",
+          "Keep-Alive": "timeout=5",
+          "Date": "Tue, 08 Dec 2026 13:11:40 GMT",
+          "Content-Type": "image/png",
+          "Connection": "keep-alive",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/assets/characters/frog/idle.png",
+        "type": "Image",
+        "method": "GET",
+        "initiator": "other",
+        "status": 200,
+        "mimeType": "image/png",
+        "fromDiskCache": false,
+        "fromServiceWorker": true,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Content-Length": "2556039",
+          "Keep-Alive": "timeout=5",
+          "Date": "Tue, 08 Dec 2026 13:11:40 GMT",
+          "Content-Type": "image/png",
+          "Connection": "keep-alive",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/assets/characters/panda/idle.png",
+        "type": "Image",
+        "method": "GET",
+        "initiator": "other",
+        "status": 200,
+        "mimeType": "image/png",
+        "fromDiskCache": false,
+        "fromServiceWorker": true,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Content-Length": "2171435",
+          "Keep-Alive": "timeout=5",
+          "Date": "Tue, 08 Dec 2026 13:11:40 GMT",
+          "Content-Type": "image/png",
+          "Connection": "keep-alive",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/assets/ui/portrait_frame_final.png",
+        "type": "Image",
+        "method": "GET",
+        "initiator": "parser",
+        "status": 200,
+        "mimeType": "image/png",
+        "fromDiskCache": false,
+        "fromServiceWorker": true,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Content-Length": "1210134",
+          "Keep-Alive": "timeout=5",
+          "Date": "Tue, 08 Dec 2026 13:11:41 GMT",
+          "Content-Type": "image/png",
+          "Connection": "keep-alive",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/assets/cards/joker.png",
+        "type": "Image",
+        "method": "GET",
+        "initiator": "other",
+        "status": 200,
+        "mimeType": "image/png",
+        "fromDiskCache": false,
+        "fromServiceWorker": true,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Content-Length": "3360765",
+          "Keep-Alive": "timeout=5",
+          "Date": "Tue, 08 Dec 2026 13:11:42 GMT",
+          "Content-Type": "image/png",
+          "Connection": "keep-alive",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/assets/textures/dark_walnut_table.png",
+        "type": "Image",
+        "method": "GET",
+        "initiator": "parser",
+        "status": 200,
+        "mimeType": "image/png",
+        "fromDiskCache": false,
+        "fromServiceWorker": true,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Content-Length": "2047903",
+          "Keep-Alive": "timeout=5",
+          "Date": "Tue, 08 Dec 2026 13:11:42 GMT",
+          "Content-Type": "image/png",
+          "Connection": "keep-alive",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/assets/ui/portrait_frame_active.png",
+        "type": "Image",
+        "method": "GET",
+        "initiator": "parser",
+        "status": 200,
+        "mimeType": "image/png",
+        "fromDiskCache": false,
+        "fromServiceWorker": true,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Content-Length": "1541456",
+          "Keep-Alive": "timeout=5",
+          "Date": "Tue, 08 Dec 2026 13:11:42 GMT",
+          "Content-Type": "image/png",
+          "Connection": "keep-alive",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/assets/ui/play_button_plate.png",
+        "type": "Image",
+        "method": "GET",
+        "initiator": "parser",
+        "status": 200,
+        "mimeType": "image/png",
+        "fromDiskCache": false,
+        "fromServiceWorker": true,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Content-Length": "2001787",
+          "Keep-Alive": "timeout=5",
+          "Date": "Tue, 08 Dec 2026 13:11:42 GMT",
+          "Content-Type": "image/png",
+          "Connection": "keep-alive",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/assets/cards/card_back.png",
+        "type": "Image",
+        "method": "GET",
+        "initiator": "parser",
+        "status": 200,
+        "mimeType": "image/png",
+        "fromDiskCache": false,
+        "fromServiceWorker": true,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Content-Length": "2759792",
+          "Keep-Alive": "timeout=5",
+          "Date": "Tue, 08 Dec 2026 13:11:42 GMT",
+          "Content-Type": "image/png",
+          "Connection": "keep-alive",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/",
+        "type": "Document",
+        "method": "GET",
+        "initiator": "other",
+        "status": 200,
+        "mimeType": "text/html",
+        "fromDiskCache": false,
+        "fromServiceWorker": true,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Connection": "keep-alive",
+          "Content-Length": "688",
+          "Content-Type": "text/html; charset=utf-8",
+          "Date": "Tue, 08 Dec 2026 13:11:42 GMT",
+          "Keep-Alive": "timeout=5",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/assets/index-9TF-NsOn.js",
+        "type": "Script",
+        "method": "GET",
+        "initiator": "parser",
+        "status": 200,
+        "mimeType": "application/javascript",
+        "fromDiskCache": false,
+        "fromServiceWorker": true,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Content-Encoding": "gzip",
+          "Connection": "keep-alive",
+          "X-Content-Type-Options": "nosniff",
+          "Content-Length": "92612",
+          "Keep-Alive": "timeout=5",
+          "Date": "Tue, 08 Dec 2026 13:11:42 GMT",
+          "Content-Type": "application/javascript",
+          "Vary": "Accept-Encoding"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/assets/index-CsHanTQk.css",
+        "type": "Stylesheet",
+        "method": "GET",
+        "initiator": "parser",
+        "status": 200,
+        "mimeType": "text/css",
+        "fromDiskCache": false,
+        "fromServiceWorker": true,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Content-Encoding": "gzip",
+          "Connection": "keep-alive",
+          "X-Content-Type-Options": "nosniff",
+          "Content-Length": "11100",
+          "Keep-Alive": "timeout=5",
+          "Date": "Tue, 08 Dec 2026 13:11:42 GMT",
+          "Content-Type": "text/css",
+          "Vary": "Accept-Encoding"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/manifest.webmanifest",
+        "type": "Manifest",
+        "method": "GET",
+        "initiator": "parser",
+        "status": 200,
+        "mimeType": "application/manifest+json",
+        "fromDiskCache": false,
+        "fromServiceWorker": true,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Content-Length": "400",
+          "Keep-Alive": "timeout=5",
+          "Date": "Tue, 08 Dec 2026 13:11:42 GMT",
+          "Content-Type": "application/manifest+json",
+          "Connection": "keep-alive",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/assets/backgrounds/bg_01_tavern_v1.png",
+        "type": "Image",
+        "method": "GET",
+        "initiator": "parser",
+        "status": 200,
+        "mimeType": "image/png",
+        "fromDiskCache": false,
+        "fromServiceWorker": true,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Content-Length": "1516878",
+          "Keep-Alive": "timeout=5",
+          "Date": "Tue, 08 Dec 2026 13:11:42 GMT",
+          "Content-Type": "image/png",
+          "Connection": "keep-alive",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/assets/ui/game_emblem.png",
+        "type": "Image",
+        "method": "GET",
+        "initiator": "parser",
+        "status": 200,
+        "mimeType": "image/png",
+        "fromDiskCache": false,
+        "fromServiceWorker": true,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Content-Length": "895543",
+          "Keep-Alive": "timeout=5",
+          "Date": "Tue, 08 Dec 2026 13:11:42 GMT",
+          "Content-Type": "image/png",
+          "Connection": "keep-alive",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/socket.io/?EIO=4&transport=polling&t=pxebs37c",
+        "type": "XHR",
+        "method": "GET",
+        "initiator": "script",
+        "status": 200,
+        "mimeType": "text/plain",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "failed": false,
+        "headers": {
+          "cache-control": "no-store",
+          "connection": "keep-alive",
+          "access-control-allow-origin": "http://127.0.0.1:3100",
+          "content-length": "118",
+          "keep-alive": "timeout=72",
+          "date": "Tue, 08 Dec 2026 13:11:42 GMT",
+          "content-type": "text/plain; charset=UTF-8",
+          "vary": "Origin"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/socket.io/?EIO=4&transport=polling&t=pxec5ykg&sid=LOTEmvI0aTubqy34AACa",
+        "type": "XHR",
+        "method": "POST",
+        "initiator": "script",
+        "status": 200,
+        "mimeType": "text/html",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "failed": false,
+        "headers": {
+          "cache-control": "no-store",
+          "connection": "keep-alive",
+          "access-control-allow-origin": "http://127.0.0.1:3100",
+          "content-length": "2",
+          "keep-alive": "timeout=72",
+          "date": "Tue, 08 Dec 2026 13:11:42 GMT",
+          "content-type": "text/html",
+          "vary": "Origin"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/socket.io/?EIO=4&transport=polling&t=pxec9tb0&sid=LOTEmvI0aTubqy34AACa",
+        "type": "XHR",
+        "method": "GET",
+        "initiator": "script",
+        "status": 200,
+        "mimeType": "text/plain",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "failed": false,
+        "headers": {
+          "cache-control": "no-store",
+          "connection": "keep-alive",
+          "access-control-allow-origin": "http://127.0.0.1:3100",
+          "content-length": "32",
+          "keep-alive": "timeout=72",
+          "date": "Tue, 08 Dec 2026 13:11:42 GMT",
+          "content-type": "text/plain; charset=UTF-8",
+          "vary": "Origin"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/socket.io/?EIO=4&transport=polling&t=pxecvvqu&sid=LOTEmvI0aTubqy34AACa",
+        "type": "XHR",
+        "method": "GET",
+        "initiator": "script",
+        "status": 200,
+        "mimeType": "text/plain",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "failed": false,
+        "headers": {
+          "cache-control": "no-store",
+          "connection": "keep-alive",
+          "access-control-allow-origin": "http://127.0.0.1:3100",
+          "content-length": "712",
+          "keep-alive": "timeout=72",
+          "date": "Tue, 08 Dec 2026 13:11:42 GMT",
+          "content-type": "text/plain; charset=UTF-8",
+          "vary": "Origin"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/socket.io/?EIO=4&transport=polling&t=pxecvday&sid=LOTEmvI0aTubqy34AACa",
+        "type": "XHR",
+        "method": "POST",
+        "initiator": "script",
+        "status": 200,
+        "mimeType": "text/html",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "failed": false,
+        "headers": {
+          "cache-control": "no-store",
+          "connection": "keep-alive",
+          "access-control-allow-origin": "http://127.0.0.1:3100",
+          "content-length": "2",
+          "keep-alive": "timeout=72",
+          "date": "Tue, 08 Dec 2026 13:11:42 GMT",
+          "content-type": "text/html",
+          "vary": "Origin"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/assets/characters/wolf/idle.png",
+        "type": "Image",
+        "method": "GET",
+        "initiator": "script",
+        "status": 200,
+        "mimeType": "image/png",
+        "fromDiskCache": true,
+        "fromServiceWorker": true,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Content-Length": "1998590",
+          "Keep-Alive": "timeout=5",
+          "Date": "Tue, 08 Dec 2026 13:11:40 GMT",
+          "Content-Type": "image/png",
+          "Connection": "keep-alive",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/assets/cards/joker.png",
+        "type": "Image",
+        "method": "GET",
+        "initiator": "parser",
+        "status": 200,
+        "mimeType": "image/png",
+        "fromDiskCache": true,
+        "fromServiceWorker": true,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Content-Length": "3360765",
+          "Keep-Alive": "timeout=5",
+          "Date": "Tue, 08 Dec 2026 13:11:42 GMT",
+          "Content-Type": "image/png",
+          "Connection": "keep-alive",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/assets/textures/dark_walnut_table.png",
+        "type": "Image",
+        "method": "GET",
+        "initiator": "parser",
+        "status": 200,
+        "mimeType": "image/png",
+        "fromDiskCache": true,
+        "fromServiceWorker": true,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Content-Length": "2047903",
+          "Keep-Alive": "timeout=5",
+          "Date": "Tue, 08 Dec 2026 13:11:42 GMT",
+          "Content-Type": "image/png",
+          "Connection": "keep-alive",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/assets/ui/portrait_frame_active.png",
+        "type": "Image",
+        "method": "GET",
+        "initiator": "parser",
+        "status": 200,
+        "mimeType": "image/png",
+        "fromDiskCache": true,
+        "fromServiceWorker": true,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Content-Length": "1541456",
+          "Keep-Alive": "timeout=5",
+          "Date": "Tue, 08 Dec 2026 13:11:42 GMT",
+          "Content-Type": "image/png",
+          "Connection": "keep-alive",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/assets/ui/play_button_plate.png",
+        "type": "Image",
+        "method": "GET",
+        "initiator": "parser",
+        "status": 200,
+        "mimeType": "image/png",
+        "fromDiskCache": true,
+        "fromServiceWorker": true,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Content-Length": "2001787",
+          "Keep-Alive": "timeout=5",
+          "Date": "Tue, 08 Dec 2026 13:11:42 GMT",
+          "Content-Type": "image/png",
+          "Connection": "keep-alive",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/assets/cards/card_back.png",
+        "type": "Image",
+        "method": "GET",
+        "initiator": "parser",
+        "status": 200,
+        "mimeType": "image/png",
+        "fromDiskCache": true,
+        "fromServiceWorker": true,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Content-Length": "2759792",
+          "Keep-Alive": "timeout=5",
+          "Date": "Tue, 08 Dec 2026 13:11:42 GMT",
+          "Content-Type": "image/png",
+          "Connection": "keep-alive",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/favicon.ico",
+        "type": "Other",
+        "method": "GET",
+        "initiator": "other",
+        "status": 200,
+        "mimeType": "text/html",
+        "fromDiskCache": true,
+        "fromServiceWorker": true,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Content-Length": "688",
+          "Keep-Alive": "timeout=5",
+          "Date": "Tue, 08 Dec 2026 13:11:38 GMT",
+          "Content-Type": "text/html; charset=utf-8",
+          "Connection": "keep-alive",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/icons/app-icon.svg",
+        "type": "Other",
+        "method": "GET",
+        "initiator": "other",
+        "status": 200,
+        "mimeType": "image/svg+xml",
+        "fromDiskCache": true,
+        "fromServiceWorker": true,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Content-Encoding": "gzip",
+          "Connection": "keep-alive",
+          "X-Content-Type-Options": "nosniff",
+          "Content-Length": "495",
+          "Keep-Alive": "timeout=5",
+          "Date": "Tue, 08 Dec 2026 13:11:38 GMT",
+          "Content-Type": "image/svg+xml",
+          "Vary": "Accept-Encoding"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/favicon.ico",
+        "type": "Other",
+        "method": "GET",
+        "initiator": "other",
+        "status": 200,
+        "mimeType": "text/html",
+        "fromDiskCache": true,
+        "fromServiceWorker": true,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Content-Length": "688",
+          "Keep-Alive": "timeout=5",
+          "Date": "Tue, 08 Dec 2026 13:11:38 GMT",
+          "Content-Type": "text/html; charset=utf-8",
+          "Connection": "keep-alive",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/",
+        "type": "Document",
+        "method": "GET",
+        "initiator": "other",
+        "status": 200,
+        "mimeType": "text/html",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Connection": "keep-alive",
+          "Content-Length": "688",
+          "Content-Type": "text/html; charset=utf-8",
+          "Date": "Tue, 08 Dec 2026 13:11:42 GMT",
+          "Keep-Alive": "timeout=5",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/assets/index-9TF-NsOn.js",
+        "type": "Script",
+        "method": "GET",
+        "initiator": "parser",
+        "status": 200,
+        "mimeType": "application/javascript",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Content-Encoding": "gzip",
+          "Connection": "keep-alive",
+          "X-Content-Type-Options": "nosniff",
+          "Content-Length": "92612",
+          "Keep-Alive": "timeout=5",
+          "Date": "Tue, 08 Dec 2026 13:11:42 GMT",
+          "Content-Type": "application/javascript",
+          "Vary": "Accept-Encoding"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/assets/index-CsHanTQk.css",
+        "type": "Stylesheet",
+        "method": "GET",
+        "initiator": "parser",
+        "status": 200,
+        "mimeType": "text/css",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Content-Encoding": "gzip",
+          "Connection": "keep-alive",
+          "X-Content-Type-Options": "nosniff",
+          "Content-Length": "11100",
+          "Keep-Alive": "timeout=5",
+          "Date": "Tue, 08 Dec 2026 13:11:42 GMT",
+          "Content-Type": "text/css",
+          "Vary": "Accept-Encoding"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/manifest.webmanifest",
+        "type": "Manifest",
+        "method": "GET",
+        "initiator": "parser",
+        "status": 200,
+        "mimeType": "application/manifest+json",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Content-Length": "400",
+          "Keep-Alive": "timeout=5",
+          "Date": "Tue, 08 Dec 2026 13:11:42 GMT",
+          "Content-Type": "application/manifest+json",
+          "Connection": "keep-alive",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/assets/backgrounds/bg_01_tavern_v1.png",
+        "type": "Image",
+        "method": "GET",
+        "initiator": "parser",
+        "status": 200,
+        "mimeType": "image/png",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Content-Length": "1516878",
+          "Keep-Alive": "timeout=5",
+          "Date": "Tue, 08 Dec 2026 13:11:42 GMT",
+          "Content-Type": "image/png",
+          "Connection": "keep-alive",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/assets/ui/game_emblem.png",
+        "type": "Image",
+        "method": "GET",
+        "initiator": "parser",
+        "status": 200,
+        "mimeType": "image/png",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Content-Length": "895543",
+          "Keep-Alive": "timeout=5",
+          "Date": "Tue, 08 Dec 2026 13:11:42 GMT",
+          "Content-Type": "image/png",
+          "Connection": "keep-alive",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/socket.io/?EIO=4&transport=polling&t=pxeq2dkx",
+        "type": "XHR",
+        "method": "GET",
+        "initiator": "script",
+        "status": 200,
+        "mimeType": "text/plain",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "failed": false,
+        "headers": {
+          "cache-control": "no-store",
+          "connection": "keep-alive",
+          "access-control-allow-origin": "http://127.0.0.1:3100",
+          "content-length": "118",
+          "keep-alive": "timeout=72",
+          "date": "Tue, 08 Dec 2026 13:11:42 GMT",
+          "content-type": "text/plain; charset=UTF-8",
+          "vary": "Origin"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/socket.io/?EIO=4&transport=polling&t=pxeq8ub4&sid=F_klRHejBBNMAARGAACc",
+        "type": "XHR",
+        "method": "POST",
+        "initiator": "script",
+        "status": 200,
+        "mimeType": "text/html",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "failed": false,
+        "headers": {
+          "cache-control": "no-store",
+          "connection": "keep-alive",
+          "access-control-allow-origin": "http://127.0.0.1:3100",
+          "content-length": "2",
+          "keep-alive": "timeout=72",
+          "date": "Tue, 08 Dec 2026 13:11:42 GMT",
+          "content-type": "text/html",
+          "vary": "Origin"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/socket.io/?EIO=4&transport=polling&t=pxeq9z0h&sid=F_klRHejBBNMAARGAACc",
+        "type": "XHR",
+        "method": "GET",
+        "initiator": "script",
+        "status": 200,
+        "mimeType": "text/plain",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "failed": false,
+        "headers": {
+          "cache-control": "no-store",
+          "connection": "keep-alive",
+          "access-control-allow-origin": "http://127.0.0.1:3100",
+          "content-length": "32",
+          "keep-alive": "timeout=72",
+          "date": "Tue, 08 Dec 2026 13:11:42 GMT",
+          "content-type": "text/plain; charset=UTF-8",
+          "vary": "Origin"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/socket.io/?EIO=4&transport=polling&t=pxeqjg67&sid=F_klRHejBBNMAARGAACc",
+        "type": "XHR",
+        "method": "GET",
+        "initiator": "script",
+        "status": 200,
+        "mimeType": "application/octet-stream",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "failed": false,
+        "headers": {
+          "cache-control": "no-store",
+          "content-encoding": "gzip",
+          "connection": "keep-alive",
+          "access-control-allow-origin": "http://127.0.0.1:3100",
+          "content-length": "870",
+          "keep-alive": "timeout=72",
+          "date": "Tue, 08 Dec 2026 13:11:42 GMT",
+          "content-type": "text/plain; charset=UTF-8",
+          "vary": "Origin"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/socket.io/?EIO=4&transport=polling&t=pxeqk7w8&sid=F_klRHejBBNMAARGAACc",
+        "type": "XHR",
+        "method": "POST",
+        "initiator": "script",
+        "status": 200,
+        "mimeType": "text/html",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "failed": false,
+        "headers": {
+          "cache-control": "no-store",
+          "connection": "keep-alive",
+          "access-control-allow-origin": "http://127.0.0.1:3100",
+          "content-length": "2",
+          "keep-alive": "timeout=72",
+          "date": "Tue, 08 Dec 2026 13:11:42 GMT",
+          "content-type": "text/html",
+          "vary": "Origin"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/assets/characters/wolf/idle.png",
+        "type": "Image",
+        "method": "GET",
+        "initiator": "parser",
+        "status": 200,
+        "mimeType": "image/png",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Content-Length": "1998590",
+          "Keep-Alive": "timeout=5",
+          "Date": "Tue, 08 Dec 2026 13:11:42 GMT",
+          "Content-Type": "image/png",
+          "Connection": "keep-alive",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/assets/cards/joker.png",
+        "type": "Image",
+        "method": "GET",
+        "initiator": "parser",
+        "status": 200,
+        "mimeType": "image/png",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Content-Length": "3360765",
+          "Keep-Alive": "timeout=5",
+          "Date": "Tue, 08 Dec 2026 13:11:42 GMT",
+          "Content-Type": "image/png",
+          "Connection": "keep-alive",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/assets/textures/dark_walnut_table.png",
+        "type": "Image",
+        "method": "GET",
+        "initiator": "parser",
+        "status": 200,
+        "mimeType": "image/png",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Content-Length": "2047903",
+          "Keep-Alive": "timeout=5",
+          "Date": "Tue, 08 Dec 2026 13:11:42 GMT",
+          "Content-Type": "image/png",
+          "Connection": "keep-alive",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/assets/ui/portrait_frame_active.png",
+        "type": "Image",
+        "method": "GET",
+        "initiator": "parser",
+        "status": 200,
+        "mimeType": "image/png",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Content-Length": "1541456",
+          "Keep-Alive": "timeout=5",
+          "Date": "Tue, 08 Dec 2026 13:11:42 GMT",
+          "Content-Type": "image/png",
+          "Connection": "keep-alive",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/assets/ui/play_button_plate.png",
+        "type": "Image",
+        "method": "GET",
+        "initiator": "parser",
+        "status": 200,
+        "mimeType": "image/png",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Content-Length": "2001787",
+          "Keep-Alive": "timeout=5",
+          "Date": "Tue, 08 Dec 2026 13:11:42 GMT",
+          "Content-Type": "image/png",
+          "Connection": "keep-alive",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/assets/cards/card_back.png",
+        "type": "Image",
+        "method": "GET",
+        "initiator": "parser",
+        "status": 200,
+        "mimeType": "image/png",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Content-Length": "2759792",
+          "Keep-Alive": "timeout=5",
+          "Date": "Tue, 08 Dec 2026 13:11:42 GMT",
+          "Content-Type": "image/png",
+          "Connection": "keep-alive",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/favicon.ico",
+        "type": "Other",
+        "method": "GET",
+        "initiator": "other",
+        "status": 200,
+        "mimeType": "text/html",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Content-Length": "688",
+          "Keep-Alive": "timeout=5",
+          "Date": "Tue, 08 Dec 2026 13:11:42 GMT",
+          "Content-Type": "text/html; charset=utf-8",
+          "Connection": "keep-alive",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/favicon.ico",
+        "type": "Other",
+        "method": "GET",
+        "initiator": "other",
+        "status": 200,
+        "mimeType": "text/html",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Content-Length": "688",
+          "Keep-Alive": "timeout=5",
+          "Date": "Tue, 08 Dec 2026 13:11:42 GMT",
+          "Content-Type": "text/html; charset=utf-8",
+          "Connection": "keep-alive",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:3100/icons/app-icon.svg",
+        "type": "Other",
+        "method": "GET",
+        "initiator": "other",
+        "status": 200,
+        "mimeType": "image/svg+xml",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "failed": false,
+        "headers": {
+          "Cache-Control": "private, no-store",
+          "Content-Encoding": "gzip",
+          "Connection": "keep-alive",
+          "X-Content-Type-Options": "nosniff",
+          "Content-Length": "495",
+          "Keep-Alive": "timeout=5",
+          "Date": "Tue, 08 Dec 2026 13:11:42 GMT",
+          "Content-Type": "image/svg+xml",
+          "Vary": "Accept-Encoding"
+        }
+      }
+    ]
+  }
+}

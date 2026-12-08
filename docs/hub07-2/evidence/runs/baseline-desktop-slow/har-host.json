@@ -1,0 +1,1641 @@
+{
+ "log": {
+  "version": "1.2",
+  "creator": {
+   "name": "hub07-2-baseline",
+   "version": "baseline-desktop-slow"
+  },
+  "entries": [
+   {
+    "request": {
+     "method": "GET",
+     "url": "http://127.0.0.1:3100/",
+     "headers": []
+    },
+    "response": {
+     "status": 200,
+     "content": {
+      "mimeType": "text/html",
+      "size": null
+     },
+     "headers": [
+      {
+       "name": "Cache-Control",
+       "value": "private, no-store"
+      },
+      {
+       "name": "Connection",
+       "value": "keep-alive"
+      },
+      {
+       "name": "Content-Length",
+       "value": "688"
+      },
+      {
+       "name": "Content-Type",
+       "value": "text/html; charset=utf-8"
+      },
+      {
+       "name": "Date",
+       "value": "Tue, 08 Dec 2026 12:37:59 GMT"
+      },
+      {
+       "name": "Keep-Alive",
+       "value": "timeout=5"
+      },
+      {
+       "name": "X-Content-Type-Options",
+       "value": "nosniff"
+      }
+     ]
+    },
+    "cache": {
+     "beforeRequest": {
+      "comment": ""
+     }
+    },
+    "_resourceType": "Document",
+    "_initiator": "other",
+    "_fromServiceWorker": false,
+    "_failed": false
+   },
+   {
+    "request": {
+     "method": "GET",
+     "url": "http://127.0.0.1:3100/assets/index-9TF-NsOn.js",
+     "headers": []
+    },
+    "response": {
+     "status": 200,
+     "content": {
+      "mimeType": "application/javascript",
+      "size": null
+     },
+     "headers": [
+      {
+       "name": "Cache-Control",
+       "value": "private, no-store"
+      },
+      {
+       "name": "Content-Encoding",
+       "value": "gzip"
+      },
+      {
+       "name": "Connection",
+       "value": "keep-alive"
+      },
+      {
+       "name": "X-Content-Type-Options",
+       "value": "nosniff"
+      },
+      {
+       "name": "Content-Length",
+       "value": "92612"
+      },
+      {
+       "name": "Keep-Alive",
+       "value": "timeout=5"
+      },
+      {
+       "name": "Date",
+       "value": "Tue, 08 Dec 2026 12:38:00 GMT"
+      },
+      {
+       "name": "Content-Type",
+       "value": "application/javascript"
+      },
+      {
+       "name": "Vary",
+       "value": "Accept-Encoding"
+      }
+     ]
+    },
+    "cache": {
+     "beforeRequest": {
+      "comment": ""
+     }
+    },
+    "_resourceType": "Script",
+    "_initiator": "parser",
+    "_fromServiceWorker": false,
+    "_failed": false
+   },
+   {
+    "request": {
+     "method": "GET",
+     "url": "http://127.0.0.1:3100/assets/index-CsHanTQk.css",
+     "headers": []
+    },
+    "response": {
+     "status": 200,
+     "content": {
+      "mimeType": "text/css",
+      "size": null
+     },
+     "headers": [
+      {
+       "name": "Cache-Control",
+       "value": "private, no-store"
+      },
+      {
+       "name": "Content-Encoding",
+       "value": "gzip"
+      },
+      {
+       "name": "Connection",
+       "value": "keep-alive"
+      },
+      {
+       "name": "X-Content-Type-Options",
+       "value": "nosniff"
+      },
+      {
+       "name": "Content-Length",
+       "value": "11100"
+      },
+      {
+       "name": "Keep-Alive",
+       "value": "timeout=5"
+      },
+      {
+       "name": "Date",
+       "value": "Tue, 08 Dec 2026 12:38:00 GMT"
+      },
+      {
+       "name": "Content-Type",
+       "value": "text/css"
+      },
+      {
+       "name": "Vary",
+       "value": "Accept-Encoding"
+      }
+     ]
+    },
+    "cache": {
+     "beforeRequest": {
+      "comment": ""
+     }
+    },
+    "_resourceType": "Stylesheet",
+    "_initiator": "parser",
+    "_fromServiceWorker": false,
+    "_failed": false
+   },
+   {
+    "request": {
+     "method": "GET",
+     "url": "http://127.0.0.1:3100/manifest.webmanifest",
+     "headers": []
+    },
+    "response": {
+     "status": 200,
+     "content": {
+      "mimeType": "application/manifest+json",
+      "size": null
+     },
+     "headers": [
+      {
+       "name": "Cache-Control",
+       "value": "private, no-store"
+      },
+      {
+       "name": "Content-Length",
+       "value": "400"
+      },
+      {
+       "name": "Keep-Alive",
+       "value": "timeout=5"
+      },
+      {
+       "name": "Date",
+       "value": "Tue, 08 Dec 2026 12:38:00 GMT"
+      },
+      {
+       "name": "Content-Type",
+       "value": "application/manifest+json"
+      },
+      {
+       "name": "Connection",
+       "value": "keep-alive"
+      },
+      {
+       "name": "X-Content-Type-Options",
+       "value": "nosniff"
+      }
+     ]
+    },
+    "cache": {
+     "beforeRequest": {
+      "comment": ""
+     }
+    },
+    "_resourceType": "Manifest",
+    "_initiator": "parser",
+    "_fromServiceWorker": false,
+    "_failed": false
+   },
+   {
+    "request": {
+     "method": "GET",
+     "url": "http://127.0.0.1:3100/assets/backgrounds/bg_01_tavern_v1.png",
+     "headers": []
+    },
+    "response": {
+     "status": 200,
+     "content": {
+      "mimeType": "image/png",
+      "size": null
+     },
+     "headers": [
+      {
+       "name": "Cache-Control",
+       "value": "private, no-store"
+      },
+      {
+       "name": "Content-Length",
+       "value": "1516878"
+      },
+      {
+       "name": "Keep-Alive",
+       "value": "timeout=5"
+      },
+      {
+       "name": "Date",
+       "value": "Tue, 08 Dec 2026 12:38:00 GMT"
+      },
+      {
+       "name": "Content-Type",
+       "value": "image/png"
+      },
+      {
+       "name": "Connection",
+       "value": "keep-alive"
+      },
+      {
+       "name": "X-Content-Type-Options",
+       "value": "nosniff"
+      }
+     ]
+    },
+    "cache": {
+     "beforeRequest": {
+      "comment": ""
+     }
+    },
+    "_resourceType": "Image",
+    "_initiator": "parser",
+    "_fromServiceWorker": false,
+    "_failed": false
+   },
+   {
+    "request": {
+     "method": "GET",
+     "url": "http://127.0.0.1:3100/assets/ui/game_emblem.png",
+     "headers": []
+    },
+    "response": {
+     "status": 200,
+     "content": {
+      "mimeType": "image/png",
+      "size": null
+     },
+     "headers": [
+      {
+       "name": "Cache-Control",
+       "value": "private, no-store"
+      },
+      {
+       "name": "Content-Length",
+       "value": "895543"
+      },
+      {
+       "name": "Keep-Alive",
+       "value": "timeout=5"
+      },
+      {
+       "name": "Date",
+       "value": "Tue, 08 Dec 2026 12:38:01 GMT"
+      },
+      {
+       "name": "Content-Type",
+       "value": "image/png"
+      },
+      {
+       "name": "Connection",
+       "value": "keep-alive"
+      },
+      {
+       "name": "X-Content-Type-Options",
+       "value": "nosniff"
+      }
+     ]
+    },
+    "cache": {
+     "beforeRequest": {
+      "comment": ""
+     }
+    },
+    "_resourceType": "Image",
+    "_initiator": "parser",
+    "_fromServiceWorker": false,
+    "_failed": false
+   },
+   {
+    "request": {
+     "method": "GET",
+     "url": "http://127.0.0.1:3100/socket.io/?EIO=4&transport=polling&t=oq2rp9mv",
+     "headers": []
+    },
+    "response": {
+     "status": 200,
+     "content": {
+      "mimeType": "text/plain",
+      "size": null
+     },
+     "headers": [
+      {
+       "name": "cache-control",
+       "value": "no-store"
+      },
+      {
+       "name": "connection",
+       "value": "keep-alive"
+      },
+      {
+       "name": "access-control-allow-origin",
+       "value": "http://127.0.0.1:3100"
+      },
+      {
+       "name": "content-length",
+       "value": "118"
+      },
+      {
+       "name": "keep-alive",
+       "value": "timeout=72"
+      },
+      {
+       "name": "date",
+       "value": "Tue, 08 Dec 2026 12:38:01 GMT"
+      },
+      {
+       "name": "content-type",
+       "value": "text/plain; charset=UTF-8"
+      },
+      {
+       "name": "vary",
+       "value": "Origin"
+      }
+     ]
+    },
+    "cache": {
+     "beforeRequest": {
+      "comment": ""
+     }
+    },
+    "_resourceType": "XHR",
+    "_initiator": "script",
+    "_fromServiceWorker": false,
+    "_failed": false
+   },
+   {
+    "request": {
+     "method": "POST",
+     "url": "http://127.0.0.1:3100/socket.io/?EIO=4&transport=polling&t=oq2wsdr0&sid=gB9Var1VHmF773HoAABI",
+     "headers": []
+    },
+    "response": {
+     "status": 200,
+     "content": {
+      "mimeType": "text/html",
+      "size": null
+     },
+     "headers": [
+      {
+       "name": "cache-control",
+       "value": "no-store"
+      },
+      {
+       "name": "connection",
+       "value": "keep-alive"
+      },
+      {
+       "name": "access-control-allow-origin",
+       "value": "http://127.0.0.1:3100"
+      },
+      {
+       "name": "content-length",
+       "value": "2"
+      },
+      {
+       "name": "keep-alive",
+       "value": "timeout=72"
+      },
+      {
+       "name": "date",
+       "value": "Tue, 08 Dec 2026 12:38:01 GMT"
+      },
+      {
+       "name": "content-type",
+       "value": "text/html"
+      },
+      {
+       "name": "vary",
+       "value": "Origin"
+      }
+     ]
+    },
+    "cache": {
+     "beforeRequest": {
+      "comment": ""
+     }
+    },
+    "_resourceType": "XHR",
+    "_initiator": "script",
+    "_fromServiceWorker": false,
+    "_failed": false
+   },
+   {
+    "request": {
+     "method": "GET",
+     "url": "http://127.0.0.1:3100/socket.io/?EIO=4&transport=polling&t=oq2wu3gm&sid=gB9Var1VHmF773HoAABI",
+     "headers": []
+    },
+    "response": {
+     "status": 200,
+     "content": {
+      "mimeType": "text/plain",
+      "size": null
+     },
+     "headers": [
+      {
+       "name": "cache-control",
+       "value": "no-store"
+      },
+      {
+       "name": "connection",
+       "value": "keep-alive"
+      },
+      {
+       "name": "access-control-allow-origin",
+       "value": "http://127.0.0.1:3100"
+      },
+      {
+       "name": "content-length",
+       "value": "32"
+      },
+      {
+       "name": "keep-alive",
+       "value": "timeout=72"
+      },
+      {
+       "name": "date",
+       "value": "Tue, 08 Dec 2026 12:38:01 GMT"
+      },
+      {
+       "name": "content-type",
+       "value": "text/plain; charset=UTF-8"
+      },
+      {
+       "name": "vary",
+       "value": "Origin"
+      }
+     ]
+    },
+    "cache": {
+     "beforeRequest": {
+      "comment": ""
+     }
+    },
+    "_resourceType": "XHR",
+    "_initiator": "script",
+    "_fromServiceWorker": false,
+    "_failed": false
+   },
+   {
+    "request": {
+     "method": "GET",
+     "url": "http://127.0.0.1:3100/socket.io/?EIO=4&transport=polling&t=oq323x19&sid=gB9Var1VHmF773HoAABI",
+     "headers": []
+    },
+    "response": {
+     "status": 200,
+     "content": {
+      "mimeType": "text/plain",
+      "size": null
+     },
+     "headers": [
+      {
+       "name": "cache-control",
+       "value": "no-store"
+      },
+      {
+       "name": "connection",
+       "value": "keep-alive"
+      },
+      {
+       "name": "access-control-allow-origin",
+       "value": "http://127.0.0.1:3100"
+      },
+      {
+       "name": "content-length",
+       "value": "1"
+      },
+      {
+       "name": "keep-alive",
+       "value": "timeout=72"
+      },
+      {
+       "name": "date",
+       "value": "Tue, 08 Dec 2026 12:38:01 GMT"
+      },
+      {
+       "name": "content-type",
+       "value": "text/plain; charset=UTF-8"
+      },
+      {
+       "name": "vary",
+       "value": "Origin"
+      }
+     ]
+    },
+    "cache": {
+     "beforeRequest": {
+      "comment": ""
+     }
+    },
+    "_resourceType": "XHR",
+    "_initiator": "script",
+    "_fromServiceWorker": false,
+    "_failed": false
+   },
+   {
+    "request": {
+     "method": "GET",
+     "url": "http://127.0.0.1:3100/favicon.ico",
+     "headers": []
+    },
+    "response": {
+     "status": 200,
+     "content": {
+      "mimeType": "text/html",
+      "size": null
+     },
+     "headers": [
+      {
+       "name": "Cache-Control",
+       "value": "private, no-store"
+      },
+      {
+       "name": "Content-Length",
+       "value": "688"
+      },
+      {
+       "name": "Keep-Alive",
+       "value": "timeout=5"
+      },
+      {
+       "name": "Date",
+       "value": "Tue, 08 Dec 2026 12:38:12 GMT"
+      },
+      {
+       "name": "Content-Type",
+       "value": "text/html; charset=utf-8"
+      },
+      {
+       "name": "Connection",
+       "value": "keep-alive"
+      },
+      {
+       "name": "X-Content-Type-Options",
+       "value": "nosniff"
+      }
+     ]
+    },
+    "cache": {
+     "beforeRequest": {
+      "comment": ""
+     }
+    },
+    "_resourceType": "Other",
+    "_initiator": "other",
+    "_fromServiceWorker": false,
+    "_failed": false
+   },
+   {
+    "request": {
+     "method": "GET",
+     "url": "http://127.0.0.1:3100/icons/app-icon.svg",
+     "headers": []
+    },
+    "response": {
+     "status": 200,
+     "content": {
+      "mimeType": "image/svg+xml",
+      "size": null
+     },
+     "headers": [
+      {
+       "name": "Cache-Control",
+       "value": "private, no-store"
+      },
+      {
+       "name": "Content-Encoding",
+       "value": "gzip"
+      },
+      {
+       "name": "Connection",
+       "value": "keep-alive"
+      },
+      {
+       "name": "X-Content-Type-Options",
+       "value": "nosniff"
+      },
+      {
+       "name": "Content-Length",
+       "value": "495"
+      },
+      {
+       "name": "Keep-Alive",
+       "value": "timeout=5"
+      },
+      {
+       "name": "Date",
+       "value": "Tue, 08 Dec 2026 12:38:12 GMT"
+      },
+      {
+       "name": "Content-Type",
+       "value": "image/svg+xml"
+      },
+      {
+       "name": "Vary",
+       "value": "Accept-Encoding"
+      }
+     ]
+    },
+    "cache": {
+     "beforeRequest": {
+      "comment": ""
+     }
+    },
+    "_resourceType": "Other",
+    "_initiator": "other",
+    "_fromServiceWorker": false,
+    "_failed": false
+   },
+   {
+    "request": {
+     "method": "GET",
+     "url": "http://127.0.0.1:3100/assets/backgrounds/bg_lobby.png",
+     "headers": []
+    },
+    "response": {
+     "status": 200,
+     "content": {
+      "mimeType": "image/png",
+      "size": null
+     },
+     "headers": [
+      {
+       "name": "Cache-Control",
+       "value": "private, no-store"
+      },
+      {
+       "name": "Content-Length",
+       "value": "1493879"
+      },
+      {
+       "name": "Keep-Alive",
+       "value": "timeout=5"
+      },
+      {
+       "name": "Date",
+       "value": "Tue, 08 Dec 2026 12:38:14 GMT"
+      },
+      {
+       "name": "Content-Type",
+       "value": "image/png"
+      },
+      {
+       "name": "Connection",
+       "value": "keep-alive"
+      },
+      {
+       "name": "X-Content-Type-Options",
+       "value": "nosniff"
+      }
+     ]
+    },
+    "cache": {
+     "beforeRequest": {
+      "comment": "serviceworker"
+     }
+    },
+    "_resourceType": "Image",
+    "_initiator": "parser",
+    "_fromServiceWorker": true,
+    "_failed": false
+   },
+   {
+    "request": {
+     "method": "GET",
+     "url": "http://127.0.0.1:3100/assets/ui/room_code_plaque.png",
+     "headers": []
+    },
+    "response": {
+     "status": 200,
+     "content": {
+      "mimeType": "image/png",
+      "size": null
+     },
+     "headers": [
+      {
+       "name": "Cache-Control",
+       "value": "private, no-store"
+      },
+      {
+       "name": "Content-Length",
+       "value": "1907022"
+      },
+      {
+       "name": "Keep-Alive",
+       "value": "timeout=5"
+      },
+      {
+       "name": "Date",
+       "value": "Tue, 08 Dec 2026 12:38:14 GMT"
+      },
+      {
+       "name": "Content-Type",
+       "value": "image/png"
+      },
+      {
+       "name": "Connection",
+       "value": "keep-alive"
+      },
+      {
+       "name": "X-Content-Type-Options",
+       "value": "nosniff"
+      }
+     ]
+    },
+    "cache": {
+     "beforeRequest": {
+      "comment": "serviceworker"
+     }
+    },
+    "_resourceType": "Image",
+    "_initiator": "parser",
+    "_fromServiceWorker": true,
+    "_failed": false
+   },
+   {
+    "request": {
+     "method": "GET",
+     "url": "http://127.0.0.1:3100/assets/ui/play_button_plate.png",
+     "headers": []
+    },
+    "response": {
+     "status": 200,
+     "content": {
+      "mimeType": "image/png",
+      "size": null
+     },
+     "headers": [
+      {
+       "name": "Cache-Control",
+       "value": "private, no-store"
+      },
+      {
+       "name": "Content-Length",
+       "value": "2001787"
+      },
+      {
+       "name": "Keep-Alive",
+       "value": "timeout=5"
+      },
+      {
+       "name": "Date",
+       "value": "Tue, 08 Dec 2026 12:38:14 GMT"
+      },
+      {
+       "name": "Content-Type",
+       "value": "image/png"
+      },
+      {
+       "name": "Connection",
+       "value": "keep-alive"
+      },
+      {
+       "name": "X-Content-Type-Options",
+       "value": "nosniff"
+      }
+     ]
+    },
+    "cache": {
+     "beforeRequest": {
+      "comment": "serviceworker"
+     }
+    },
+    "_resourceType": "Image",
+    "_initiator": "parser",
+    "_fromServiceWorker": true,
+    "_failed": false
+   },
+   {
+    "request": {
+     "method": "GET",
+     "url": "http://127.0.0.1:3100/assets/characters/wolf/idle.png",
+     "headers": []
+    },
+    "response": {
+     "status": 200,
+     "content": {
+      "mimeType": "image/png",
+      "size": null
+     },
+     "headers": [
+      {
+       "name": "Cache-Control",
+       "value": "private, no-store"
+      },
+      {
+       "name": "Content-Length",
+       "value": "1998590"
+      },
+      {
+       "name": "Keep-Alive",
+       "value": "timeout=5"
+      },
+      {
+       "name": "Date",
+       "value": "Tue, 08 Dec 2026 12:38:14 GMT"
+      },
+      {
+       "name": "Content-Type",
+       "value": "image/png"
+      },
+      {
+       "name": "Connection",
+       "value": "keep-alive"
+      },
+      {
+       "name": "X-Content-Type-Options",
+       "value": "nosniff"
+      }
+     ]
+    },
+    "cache": {
+     "beforeRequest": {
+      "comment": "serviceworker"
+     }
+    },
+    "_resourceType": "Image",
+    "_initiator": "other",
+    "_fromServiceWorker": true,
+    "_failed": false
+   },
+   {
+    "request": {
+     "method": "GET",
+     "url": "http://127.0.0.1:3100/assets/characters/fox/idle.png",
+     "headers": []
+    },
+    "response": {
+     "status": 200,
+     "content": {
+      "mimeType": "image/png",
+      "size": null
+     },
+     "headers": [
+      {
+       "name": "Cache-Control",
+       "value": "private, no-store"
+      },
+      {
+       "name": "Content-Length",
+       "value": "1845432"
+      },
+      {
+       "name": "Keep-Alive",
+       "value": "timeout=5"
+      },
+      {
+       "name": "Date",
+       "value": "Tue, 08 Dec 2026 12:38:14 GMT"
+      },
+      {
+       "name": "Content-Type",
+       "value": "image/png"
+      },
+      {
+       "name": "Connection",
+       "value": "keep-alive"
+      },
+      {
+       "name": "X-Content-Type-Options",
+       "value": "nosniff"
+      }
+     ]
+    },
+    "cache": {
+     "beforeRequest": {
+      "comment": "serviceworker"
+     }
+    },
+    "_resourceType": "Image",
+    "_initiator": "other",
+    "_fromServiceWorker": true,
+    "_failed": false
+   },
+   {
+    "request": {
+     "method": "GET",
+     "url": "http://127.0.0.1:3100/assets/characters/bear/idle.png",
+     "headers": []
+    },
+    "response": {
+     "status": 200,
+     "content": {
+      "mimeType": "image/png",
+      "size": null
+     },
+     "headers": [
+      {
+       "name": "Cache-Control",
+       "value": "private, no-store"
+      },
+      {
+       "name": "Content-Length",
+       "value": "2698481"
+      },
+      {
+       "name": "Keep-Alive",
+       "value": "timeout=5"
+      },
+      {
+       "name": "Date",
+       "value": "Tue, 08 Dec 2026 12:38:14 GMT"
+      },
+      {
+       "name": "Content-Type",
+       "value": "image/png"
+      },
+      {
+       "name": "Connection",
+       "value": "keep-alive"
+      },
+      {
+       "name": "X-Content-Type-Options",
+       "value": "nosniff"
+      }
+     ]
+    },
+    "cache": {
+     "beforeRequest": {
+      "comment": "serviceworker"
+     }
+    },
+    "_resourceType": "Image",
+    "_initiator": "other",
+    "_fromServiceWorker": true,
+    "_failed": false
+   },
+   {
+    "request": {
+     "method": "GET",
+     "url": "http://127.0.0.1:3100/assets/characters/rabbit/idle.png",
+     "headers": []
+    },
+    "response": {
+     "status": 200,
+     "content": {
+      "mimeType": "image/png",
+      "size": null
+     },
+     "headers": [
+      {
+       "name": "Cache-Control",
+       "value": "private, no-store"
+      },
+      {
+       "name": "Content-Length",
+       "value": "1738389"
+      },
+      {
+       "name": "Keep-Alive",
+       "value": "timeout=5"
+      },
+      {
+       "name": "Date",
+       "value": "Tue, 08 Dec 2026 12:38:14 GMT"
+      },
+      {
+       "name": "Content-Type",
+       "value": "image/png"
+      },
+      {
+       "name": "Connection",
+       "value": "keep-alive"
+      },
+      {
+       "name": "X-Content-Type-Options",
+       "value": "nosniff"
+      }
+     ]
+    },
+    "cache": {
+     "beforeRequest": {
+      "comment": "serviceworker"
+     }
+    },
+    "_resourceType": "Image",
+    "_initiator": "other",
+    "_fromServiceWorker": true,
+    "_failed": false
+   },
+   {
+    "request": {
+     "method": "GET",
+     "url": "http://127.0.0.1:3100/assets/characters/cat/idle.png",
+     "headers": []
+    },
+    "response": {
+     "status": 200,
+     "content": {
+      "mimeType": "image/png",
+      "size": null
+     },
+     "headers": [
+      {
+       "name": "Cache-Control",
+       "value": "private, no-store"
+      },
+      {
+       "name": "Content-Length",
+       "value": "1915471"
+      },
+      {
+       "name": "Keep-Alive",
+       "value": "timeout=5"
+      },
+      {
+       "name": "Date",
+       "value": "Tue, 08 Dec 2026 12:38:14 GMT"
+      },
+      {
+       "name": "Content-Type",
+       "value": "image/png"
+      },
+      {
+       "name": "Connection",
+       "value": "keep-alive"
+      },
+      {
+       "name": "X-Content-Type-Options",
+       "value": "nosniff"
+      }
+     ]
+    },
+    "cache": {
+     "beforeRequest": {
+      "comment": "serviceworker"
+     }
+    },
+    "_resourceType": "Image",
+    "_initiator": "other",
+    "_fromServiceWorker": true,
+    "_failed": false
+   },
+   {
+    "request": {
+     "method": "GET",
+     "url": "http://127.0.0.1:3100/assets/characters/raccoon/idle.png",
+     "headers": []
+    },
+    "response": {
+     "status": 200,
+     "content": {
+      "mimeType": "image/png",
+      "size": null
+     },
+     "headers": [
+      {
+       "name": "Cache-Control",
+       "value": "private, no-store"
+      },
+      {
+       "name": "Content-Length",
+       "value": "2061267"
+      },
+      {
+       "name": "Keep-Alive",
+       "value": "timeout=5"
+      },
+      {
+       "name": "Date",
+       "value": "Tue, 08 Dec 2026 12:38:14 GMT"
+      },
+      {
+       "name": "Content-Type",
+       "value": "image/png"
+      },
+      {
+       "name": "Connection",
+       "value": "keep-alive"
+      },
+      {
+       "name": "X-Content-Type-Options",
+       "value": "nosniff"
+      }
+     ]
+    },
+    "cache": {
+     "beforeRequest": {
+      "comment": "serviceworker"
+     }
+    },
+    "_resourceType": "Image",
+    "_initiator": "other",
+    "_fromServiceWorker": true,
+    "_failed": false
+   },
+   {
+    "request": {
+     "method": "GET",
+     "url": "http://127.0.0.1:3100/assets/characters/frog/idle.png",
+     "headers": []
+    },
+    "response": {
+     "status": 200,
+     "content": {
+      "mimeType": "image/png",
+      "size": null
+     },
+     "headers": [
+      {
+       "name": "Cache-Control",
+       "value": "private, no-store"
+      },
+      {
+       "name": "Content-Length",
+       "value": "2556039"
+      },
+      {
+       "name": "Keep-Alive",
+       "value": "timeout=5"
+      },
+      {
+       "name": "Date",
+       "value": "Tue, 08 Dec 2026 12:38:14 GMT"
+      },
+      {
+       "name": "Content-Type",
+       "value": "image/png"
+      },
+      {
+       "name": "Connection",
+       "value": "keep-alive"
+      },
+      {
+       "name": "X-Content-Type-Options",
+       "value": "nosniff"
+      }
+     ]
+    },
+    "cache": {
+     "beforeRequest": {
+      "comment": "serviceworker"
+     }
+    },
+    "_resourceType": "Image",
+    "_initiator": "other",
+    "_fromServiceWorker": true,
+    "_failed": false
+   },
+   {
+    "request": {
+     "method": "GET",
+     "url": "http://127.0.0.1:3100/assets/characters/panda/idle.png",
+     "headers": []
+    },
+    "response": {
+     "status": 200,
+     "content": {
+      "mimeType": "image/png",
+      "size": null
+     },
+     "headers": [
+      {
+       "name": "Cache-Control",
+       "value": "private, no-store"
+      },
+      {
+       "name": "Content-Length",
+       "value": "2171435"
+      },
+      {
+       "name": "Keep-Alive",
+       "value": "timeout=5"
+      },
+      {
+       "name": "Date",
+       "value": "Tue, 08 Dec 2026 12:38:14 GMT"
+      },
+      {
+       "name": "Content-Type",
+       "value": "image/png"
+      },
+      {
+       "name": "Connection",
+       "value": "keep-alive"
+      },
+      {
+       "name": "X-Content-Type-Options",
+       "value": "nosniff"
+      }
+     ]
+    },
+    "cache": {
+     "beforeRequest": {
+      "comment": "serviceworker"
+     }
+    },
+    "_resourceType": "Image",
+    "_initiator": "other",
+    "_fromServiceWorker": true,
+    "_failed": false
+   },
+   {
+    "request": {
+     "method": "GET",
+     "url": "http://127.0.0.1:3100/assets/ui/portrait_frame_final.png",
+     "headers": []
+    },
+    "response": {
+     "status": 200,
+     "content": {
+      "mimeType": "image/png",
+      "size": null
+     },
+     "headers": [
+      {
+       "name": "Cache-Control",
+       "value": "private, no-store"
+      },
+      {
+       "name": "Content-Length",
+       "value": "1210134"
+      },
+      {
+       "name": "Keep-Alive",
+       "value": "timeout=5"
+      },
+      {
+       "name": "Date",
+       "value": "Tue, 08 Dec 2026 12:38:32 GMT"
+      },
+      {
+       "name": "Content-Type",
+       "value": "image/png"
+      },
+      {
+       "name": "Connection",
+       "value": "keep-alive"
+      },
+      {
+       "name": "X-Content-Type-Options",
+       "value": "nosniff"
+      }
+     ]
+    },
+    "cache": {
+     "beforeRequest": {
+      "comment": "serviceworker"
+     }
+    },
+    "_resourceType": "Image",
+    "_initiator": "parser",
+    "_fromServiceWorker": true,
+    "_failed": false
+   },
+   {
+    "request": {
+     "method": "GET",
+     "url": "http://127.0.0.1:3100/assets/cards/joker.png",
+     "headers": []
+    },
+    "response": {
+     "status": 200,
+     "content": {
+      "mimeType": "image/png",
+      "size": null
+     },
+     "headers": [
+      {
+       "name": "Cache-Control",
+       "value": "private, no-store"
+      },
+      {
+       "name": "Content-Length",
+       "value": "3360765"
+      },
+      {
+       "name": "Keep-Alive",
+       "value": "timeout=5"
+      },
+      {
+       "name": "Date",
+       "value": "Tue, 08 Dec 2026 12:38:34 GMT"
+      },
+      {
+       "name": "Content-Type",
+       "value": "image/png"
+      },
+      {
+       "name": "Connection",
+       "value": "keep-alive"
+      },
+      {
+       "name": "X-Content-Type-Options",
+       "value": "nosniff"
+      }
+     ]
+    },
+    "cache": {
+     "beforeRequest": {
+      "comment": "serviceworker"
+     }
+    },
+    "_resourceType": "Image",
+    "_initiator": "other",
+    "_fromServiceWorker": true,
+    "_failed": false
+   },
+   {
+    "request": {
+     "method": "GET",
+     "url": "http://127.0.0.1:3100/assets/textures/dark_walnut_table.png",
+     "headers": []
+    },
+    "response": {
+     "status": 200,
+     "content": {
+      "mimeType": "image/png",
+      "size": null
+     },
+     "headers": [
+      {
+       "name": "Cache-Control",
+       "value": "private, no-store"
+      },
+      {
+       "name": "Content-Length",
+       "value": "2047903"
+      },
+      {
+       "name": "Keep-Alive",
+       "value": "timeout=5"
+      },
+      {
+       "name": "Date",
+       "value": "Tue, 08 Dec 2026 12:38:34 GMT"
+      },
+      {
+       "name": "Content-Type",
+       "value": "image/png"
+      },
+      {
+       "name": "Connection",
+       "value": "keep-alive"
+      },
+      {
+       "name": "X-Content-Type-Options",
+       "value": "nosniff"
+      }
+     ]
+    },
+    "cache": {
+     "beforeRequest": {
+      "comment": "serviceworker"
+     }
+    },
+    "_resourceType": "Image",
+    "_initiator": "parser",
+    "_fromServiceWorker": true,
+    "_failed": false
+   },
+   {
+    "request": {
+     "method": "GET",
+     "url": "http://127.0.0.1:3100/assets/ui/portrait_frame_active.png",
+     "headers": []
+    },
+    "response": {
+     "status": 200,
+     "content": {
+      "mimeType": "image/png",
+      "size": null
+     },
+     "headers": [
+      {
+       "name": "Cache-Control",
+       "value": "private, no-store"
+      },
+      {
+       "name": "Content-Length",
+       "value": "1541456"
+      },
+      {
+       "name": "Keep-Alive",
+       "value": "timeout=5"
+      },
+      {
+       "name": "Date",
+       "value": "Tue, 08 Dec 2026 12:38:34 GMT"
+      },
+      {
+       "name": "Content-Type",
+       "value": "image/png"
+      },
+      {
+       "name": "Connection",
+       "value": "keep-alive"
+      },
+      {
+       "name": "X-Content-Type-Options",
+       "value": "nosniff"
+      }
+     ]
+    },
+    "cache": {
+     "beforeRequest": {
+      "comment": "serviceworker"
+     }
+    },
+    "_resourceType": "Image",
+    "_initiator": "parser",
+    "_fromServiceWorker": true,
+    "_failed": false
+   },
+   {
+    "request": {
+     "method": "GET",
+     "url": "http://127.0.0.1:3100/assets/cards/card_back.png",
+     "headers": []
+    },
+    "response": {
+     "status": 200,
+     "content": {
+      "mimeType": "image/png",
+      "size": null
+     },
+     "headers": [
+      {
+       "name": "Cache-Control",
+       "value": "private, no-store"
+      },
+      {
+       "name": "Content-Length",
+       "value": "2759792"
+      },
+      {
+       "name": "Keep-Alive",
+       "value": "timeout=5"
+      },
+      {
+       "name": "Date",
+       "value": "Tue, 08 Dec 2026 12:38:34 GMT"
+      },
+      {
+       "name": "Content-Type",
+       "value": "image/png"
+      },
+      {
+       "name": "Connection",
+       "value": "keep-alive"
+      },
+      {
+       "name": "X-Content-Type-Options",
+       "value": "nosniff"
+      }
+     ]
+    },
+    "cache": {
+     "beforeRequest": {
+      "comment": "serviceworker"
+     }
+    },
+    "_resourceType": "Image",
+    "_initiator": "parser",
+    "_fromServiceWorker": true,
+    "_failed": false
+   },
+   {
+    "request": {
+     "method": "GET",
+     "url": "http://127.0.0.1:3100/favicon.ico",
+     "headers": []
+    },
+    "response": {
+     "status": 200,
+     "content": {
+      "mimeType": "text/html",
+      "size": null
+     },
+     "headers": [
+      {
+       "name": "Cache-Control",
+       "value": "private, no-store"
+      },
+      {
+       "name": "Content-Length",
+       "value": "688"
+      },
+      {
+       "name": "Keep-Alive",
+       "value": "timeout=5"
+      },
+      {
+       "name": "Date",
+       "value": "Tue, 08 Dec 2026 12:38:35 GMT"
+      },
+      {
+       "name": "Content-Type",
+       "value": "text/html; charset=utf-8"
+      },
+      {
+       "name": "Connection",
+       "value": "keep-alive"
+      },
+      {
+       "name": "X-Content-Type-Options",
+       "value": "nosniff"
+      }
+     ]
+    },
+    "cache": {
+     "beforeRequest": {
+      "comment": "serviceworker"
+     }
+    },
+    "_resourceType": "Other",
+    "_initiator": "other",
+    "_fromServiceWorker": true,
+    "_failed": false
+   },
+   {
+    "request": {
+     "method": "GET",
+     "url": "http://127.0.0.1:3100/assets/ui/challenge_button_plate.png",
+     "headers": []
+    },
+    "response": {
+     "status": 200,
+     "content": {
+      "mimeType": "image/png",
+      "size": null
+     },
+     "headers": [
+      {
+       "name": "Cache-Control",
+       "value": "private, no-store"
+      },
+      {
+       "name": "Content-Length",
+       "value": "1619200"
+      },
+      {
+       "name": "Keep-Alive",
+       "value": "timeout=5"
+      },
+      {
+       "name": "Date",
+       "value": "Tue, 08 Dec 2026 12:39:07 GMT"
+      },
+      {
+       "name": "Content-Type",
+       "value": "image/png"
+      },
+      {
+       "name": "Connection",
+       "value": "keep-alive"
+      },
+      {
+       "name": "X-Content-Type-Options",
+       "value": "nosniff"
+      }
+     ]
+    },
+    "cache": {
+     "beforeRequest": {
+      "comment": "serviceworker"
+     }
+    },
+    "_resourceType": "Image",
+    "_initiator": "parser",
+    "_fromServiceWorker": true,
+    "_failed": false
+   }
+  ]
+ }
+}

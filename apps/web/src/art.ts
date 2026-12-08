@@ -3,17 +3,22 @@ import type { CharacterAbilityId, CharacterId, ItemId } from '@bluff-tavern/shar
 export const CHARACTER_IDS: CharacterId[] = ['WOLF', 'FOX', 'BEAR', 'RABBIT', 'CAT', 'RACCOON', 'FROG', 'PANDA'];
 
 export const CHARACTER_ART: Record<CharacterId, { name: string; image: string }> = {
-  WOLF: { name: '灰狼', image: '/assets/characters/wolf/idle.png' },
-  FOX: { name: '赤狐', image: '/assets/characters/fox/idle.png' },
-  BEAR: { name: '棕熊', image: '/assets/characters/bear/idle.png' },
-  RABBIT: { name: '白兔', image: '/assets/characters/rabbit/idle.png' },
-  CAT: { name: '黑猫', image: '/assets/characters/cat/idle.png' },
-  RACCOON: { name: '浣熊', image: '/assets/characters/raccoon/idle.png' },
-  FROG: { name: '青蛙', image: '/assets/characters/frog/idle.png' },
-  PANDA: { name: '熊猫', image: '/assets/characters/panda/idle.png' },
+  WOLF: { name: '灰狼', image: '/assets/characters/wolf/idle.webp' },
+  FOX: { name: '赤狐', image: '/assets/characters/fox/idle.webp' },
+  BEAR: { name: '棕熊', image: '/assets/characters/bear/idle.webp' },
+  RABBIT: { name: '白兔', image: '/assets/characters/rabbit/idle.webp' },
+  CAT: { name: '黑猫', image: '/assets/characters/cat/idle.webp' },
+  RACCOON: { name: '浣熊', image: '/assets/characters/raccoon/idle.webp' },
+  FROG: { name: '青蛙', image: '/assets/characters/frog/idle.webp' },
+  PANDA: { name: '熊猫', image: '/assets/characters/panda/idle.webp' },
 };
 
 export type CharacterMood = 'idle' | 'suspicious' | 'bluff' | 'shocked' | 'laugh' | 'nervous' | 'eliminated' | 'victory';
+
+// 随包发布的表情集：每个角色只有 idle / eliminated / victory 三张。
+// 其余 mood 仅存在于类型定义中，没有任何调用方；一旦被误用必须回落到 idle，
+// 否则运行时会拼出 /assets/characters/<id>/<mood>.webp 并 404（HUB-07.2 门禁 G2）。
+const SHIPPED_MOODS = new Set<CharacterMood>(['idle', 'eliminated', 'victory']);
 
 const COMPLETE_EXPRESSION_SETS = new Set<CharacterId>([
   'WOLF',
@@ -27,8 +32,9 @@ const COMPLETE_EXPRESSION_SETS = new Set<CharacterId>([
 ]);
 
 export function characterImage(character: CharacterId, mood: CharacterMood = 'idle') {
-  if (mood === 'idle' || !COMPLETE_EXPRESSION_SETS.has(character)) return CHARACTER_ART[character].image;
-  return `/assets/characters/${character.toLowerCase()}/${mood}.png`;
+  const idle = CHARACTER_ART[character].image;
+  if (mood === 'idle' || !SHIPPED_MOODS.has(mood) || !COMPLETE_EXPRESSION_SETS.has(character)) return idle;
+  return `/assets/characters/${character.toLowerCase()}/${mood}.webp`;
 }
 
 export const ITEM_NAMES: Record<ItemId, string> = {
@@ -51,14 +57,14 @@ export const CHARACTER_ABILITIES: Record<CharacterId, { id: CharacterAbilityId; 
 };
 
 export const ITEM_ART: Record<ItemId, string> = {
-  SPYGLASS: '/assets/items/spyglass.png',
-  SWAP_GLOVE: '/assets/items/swap_glove.png',
-  WAX_SEAL: '/assets/items/wax_seal.png',
-  TAVERN_MUG: '/assets/items/wooden_mug.png',
-  POCKET_WATCH: '/assets/items/pocket_watch.png',
+  SPYGLASS: '/assets/items/spyglass.webp',
+  SWAP_GLOVE: '/assets/items/swap_glove.webp',
+  WAX_SEAL: '/assets/items/wax_seal.webp',
+  TAVERN_MUG: '/assets/items/wooden_mug.webp',
+  POCKET_WATCH: '/assets/items/pocket_watch.webp',
 };
 
 export const CINEMATIC_ART = {
-  revolver: '/assets/cinematics/revolver_side_v1.png',
-  muzzleFlashSmoke: '/assets/cinematics/muzzle_flash_smoke_v1.png',
+  revolver: '/assets/cinematics/revolver_side_v1.webp',
+  muzzleFlashSmoke: '/assets/cinematics/muzzle_flash_smoke_v1.webp',
 } as const;

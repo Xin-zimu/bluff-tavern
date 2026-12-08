@@ -128,8 +128,8 @@ function RevolverBeat({ title, subtitle, chamber, tense = false, result }: { tit
   return <div className={`revolver-beat ${tense ? 'is-tense' : ''}`}>
     <h2>{title}</h2>
     <div className={`revolver-stage ${result?.hit ? 'is-hit' : result ? 'is-dry' : ''}`} aria-hidden="true">
-      <img className="revolver-stage__gun" src={CINEMATIC_ART.revolver} alt="" />
-      <img className="revolver-stage__flash" src={CINEMATIC_ART.muzzleFlashSmoke} alt="" />
+      <img className="revolver-stage__gun" src={CINEMATIC_ART.revolver} alt="" decoding="async" />
+      <img className="revolver-stage__flash" src={CINEMATIC_ART.muzzleFlashSmoke} alt="" decoding="async" />
       <div className="revolver-stage__cylinder">
         {Array.from({ length: 6 }, (_, index) => <span key={index} className={chamber === index ? 'is-current' : ''} />)}
       </div>

@@ -1,0 +1,47 @@
+﻿path,bytes,KiB,w,h,MP,alpha,kind,display,dpr,target,webpBytes,webpKiB,avifKiB,ratio,refs
+assets/cards/joker.png,3360765,3282.0,1024,1536,1.57,N,card,Joker 牌面物件 cover 76×118,3,330x495,36284,35.4,14.5,92.6,2
+assets/characters/bear/eliminated.png,2837696,2771.2,1184,1328,1.57,Y,char_eliminated,对局/结算头像 68px,3,257x288,24148,23.6,10.5,117.5,3
+assets/cards/card_back.png,2759792,2695.1,1024,1536,1.57,N,card,牌背 76×118 CSS（牌堆/发牌动画/reveal 背面）,3,330x495,34102,33.3,12.4,80.9,3
+assets/characters/bear/idle.png,2698481,2635.2,1230,1278,1.57,Y,char_idle,选角 82px / 大厅头像 43px / 对局头像 56px,3,331x344,34392,33.6,14.5,78.5,13
+assets/characters/bear/victory.png,2664793,2602.3,1219,1290,1.57,Y,char_victory,"结算立绘 clamp(156,30vw,244) 盒",2,529x560,85158,83.2,35.2,31.3,3
+assets/characters/frog/victory.png,2657437,2595.2,1312,1199,1.57,Y,char_victory,"结算立绘 clamp(156,30vw,244) 盒",2,560x512,91976,89.8,35.1,28.9,3
+assets/characters/panda/victory.png,2575961,2515.6,1230,1278,1.57,Y,char_victory,"结算立绘 clamp(156,30vw,244) 盒",2,539x560,75276,73.5,29.5,34.2,3
+assets/characters/frog/idle.png,2556039,2496.1,1312,1199,1.57,Y,char_idle,选角 82px / 大厅头像 43px / 对局头像 56px,3,344x314,35110,34.3,14.1,72.8,13
+assets/characters/frog/eliminated.png,2456992,2399.4,1306,1204,1.57,Y,char_eliminated,对局/结算头像 68px,3,288x266,22962,22.4,10.4,107.0,3
+assets/characters/raccoon/victory.png,2277933,2224.5,1214,1295,1.57,Y,char_victory,"结算立绘 clamp(156,30vw,244) 盒",2,525x560,82784,80.8,33.6,27.5,3
+assets/characters/fox/victory.png,2206543,2154.8,1254,1254,1.57,Y,char_victory,"结算立绘 clamp(156,30vw,244) 盒",2,560x560,79284,77.4,34.9,27.8,3
+assets/characters/panda/eliminated.png,2206193,2154.5,1314,1197,1.57,Y,char_eliminated,对局/结算头像 68px,3,288x262,18958,18.5,9.0,116.4,3
+assets/characters/raccoon/eliminated.png,2202774,2151.1,1230,1278,1.57,Y,char_eliminated,对局/结算头像 68px,3,277x288,27878,27.2,12.1,79.0,3
+assets/characters/panda/idle.png,2171435,2120.5,1312,1199,1.57,Y,char_idle,选角 82px / 大厅头像 43px / 对局头像 56px,3,344x314,27284,26.6,10.9,79.6,13
+assets/characters/rabbit/eliminated.png,2151753,2101.3,1237,1272,1.57,Y,char_eliminated,对局/结算头像 68px,3,280x288,23424,22.9,10.9,91.9,3
+assets/characters/cat/victory.png,2119963,2070.3,1199,1312,1.57,Y,char_victory,"结算立绘 clamp(156,30vw,244) 盒",2,512x560,73158,71.4,30.3,29.0,3
+assets/effects/victory_particles.png,2111811,2062.3,1536,1024,1.57,Y,effect,胜者光环 ≤280px 圆,2,600x400,122626,119.8,43.3,17.2,2
+assets/effects/challenge_burst.png,2069063,2020.6,1536,1024,1.57,Y,effect,质疑结果 156% 容器内 contain（约 243×162）,2,520x347,77346,75.5,33.3,26.8,1
+assets/characters/raccoon/idle.png,2061267,2013.0,1230,1278,1.57,Y,char_idle,选角 82px / 大厅头像 43px / 对局头像 56px,3,331x344,30018,29.3,14.1,68.7,13
+assets/textures/dark_walnut_table.png,2047903,1999.9,1254,1254,1.57,N,texture,桌面平铺 background-size 360–420px,2,800x800,50922,49.7,26.3,40.2,2
+assets/characters/wolf/eliminated.png,2010918,1963.8,1254,1254,1.57,Y,char_eliminated,对局/结算头像 68px,3,288x288,29614,28.9,11.1,67.9,3
+assets/ui/play_button_plate.png,2001787,1954.9,2098,749,1.57,Y,ui,按钮底板 300×60，background-size 100% 100%,2,700x250,45360,44.3,16.0,44.1,1
+assets/characters/wolf/idle.png,1998590,1951.7,1240,1269,1.57,Y,char_idle,选角 82px / 大厅头像 43px / 对局头像 56px,3,336x344,29862,29.2,14.0,66.9,13
+assets/characters/wolf/victory.png,1971518,1925.3,1254,1254,1.57,Y,char_victory,"结算立绘 clamp(156,30vw,244) 盒",2,560x560,79654,77.8,29.3,24.8,3
+assets/characters/cat/eliminated.png,1933965,1888.6,1199,1312,1.57,Y,char_eliminated,对局/结算头像 68px,3,263x288,19892,19.4,9.7,97.2,3
+assets/characters/rabbit/victory.png,1924174,1879.1,1225,1284,1.57,Y,char_victory,"结算立绘 clamp(156,30vw,244) 盒",2,534x560,64870,63.3,29.3,29.7,3
+assets/characters/cat/idle.png,1915471,1870.6,1206,1305,1.57,Y,char_idle,选角 82px / 大厅头像 43px / 对局头像 56px,3,318x344,29946,29.2,12.3,64.0,13
+assets/ui/room_code_plaque.png,1907022,1862.3,1942,809,1.57,Y,ui,.room-sign 300×142,2,640x267,38598,37.7,14.0,49.4,1
+assets/items/wooden_mug.png,1899503,1855.0,1254,1254,1.57,Y,item,道具图标 58px,3,200x200,13904,13.6,5.0,136.6,1
+assets/items/spyglass.png,1880734,1836.7,1536,1024,1.57,Y,item,道具图标 58px,3,200x133,8706,8.5,4.0,216.0,1
+assets/characters/fox/idle.png,1845432,1802.2,1312,1199,1.57,Y,char_idle,选角 82px / 大厅头像 43px / 对局头像 56px,3,344x314,30180,29.5,12.0,61.1,13
+assets/items/pocket_watch.png,1761907,1720.6,1312,1199,1.57,Y,item,道具图标 58px,3,200x183,16930,16.5,6.6,104.1,1
+assets/characters/fox/eliminated.png,1759020,1717.8,1310,1200,1.57,Y,char_eliminated,对局/结算头像 68px,3,288x264,20934,20.4,10.8,84.0,3
+assets/characters/rabbit/idle.png,1738389,1697.6,1234,1274,1.57,Y,char_idle,选角 82px / 大厅头像 43px / 对局头像 56px,3,333x344,27652,27.0,12.4,62.9,13
+assets/ui/portrait_frame_eliminated.png,1663833,1624.8,1302,1208,1.57,Y,ui,淘汰头像框 68px,3,288x267,25626,25.0,9.1,64.9,1
+assets/backgrounds/bg_victory.png,1628943,1590.8,1672,941,1.57,N,background,.app-shell--victory cover 全屏,2,1672x941,84530,82.5,44.6,19.3,1
+assets/ui/challenge_button_plate.png,1619200,1581.2,2098,749,1.57,Y,ui,质疑按钮底板 300×60,2,700x250,38302,37.4,13.5,42.3,1
+assets/items/swap_glove.png,1600743,1563.2,1254,1254,1.57,Y,item,道具图标 58px,3,200x200,11996,11.7,5.3,133.4,1
+assets/cinematics/muzzle_flash_smoke_v1.png,1581502,1544.4,1536,1024,1.57,Y,cinematic,枪口闪光 38%×48% of 470,2,420x280,28498,27.8,10.0,55.5,1
+assets/ui/portrait_frame_active.png,1541456,1505.3,1254,1254,1.57,Y,ui,当前回合头像框 68px,3,288x288,27038,26.4,10.6,57.0,1
+assets/backgrounds/bg_01_tavern_v1.png,1516878,1481.3,1672,941,1.57,N,background,body / .app-shell / 错误页 cover 全屏,2,1672x941,71806,70.1,41.0,21.1,3
+assets/backgrounds/bg_lobby.png,1493879,1458.9,1672,941,1.57,N,background,.app-shell--lobby cover 全屏,2,1672x941,65812,64.3,37.5,22.7,1
+assets/items/wax_seal.png,1340806,1309.4,1221,1289,1.57,Y,item,道具图标 58px,3,189x200,11034,10.8,4.7,121.5,1
+assets/ui/portrait_frame_final.png,1210134,1181.8,1271,1238,1.57,Y,ui,头像框 52–68px 盒 + 7% inset,3,288x281,18078,17.7,7.1,66.9,1
+assets/cinematics/revolver_side_v1.png,1146032,1119.2,1774,887,1.57,Y,cinematic,.revolver-stage ≤470×235 CSS,2,1100x550,90158,88.0,31.5,12.7,1
+assets/ui/game_emblem.png,895543,874.6,1672,941,1.57,Y,ui,.emblem 260×144,2,560x315,25562,25.0,9.4,35.0,1

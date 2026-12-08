@@ -1,0 +1,77 @@
+{
+  "url": "http://127.0.0.1:3100/",
+  "steps": [
+    {
+      "step": "打开首页",
+      "ok": true
+    },
+    {
+      "step": "创建房间",
+      "ok": true,
+      "code": "PN5529"
+    },
+    {
+      "step": "加入房间",
+      "ok": true
+    },
+    {
+      "step": "角色选择",
+      "ok": true,
+      "picked": [
+        "灰狼",
+        "熊猫"
+      ]
+    },
+    {
+      "step": "双方准备",
+      "ok": true
+    },
+    {
+      "step": "开局",
+      "ok": true
+    },
+    {
+      "step": "对局中刷新恢复",
+      "ok": true,
+      "ms": 233
+    },
+    {
+      "step": "对局至结算",
+      "ok": true,
+      "ms": 91477,
+      "sawChallenge": true,
+      "sawPunish": true,
+      "sawEliminated": true
+    },
+    {
+      "step": "再来一局",
+      "ok": true
+    }
+  ],
+  "counts": {
+    "play": 5,
+    "challenge": 5,
+    "punishment": 0
+  },
+  "errors": {
+    "host": [],
+    "guest": [],
+    "bad404": [],
+    "hosts": [
+      "127.0.0.1"
+    ],
+    "requests": 125
+  },
+  "assert": {
+    "noConsoleError": true,
+    "no404": true,
+    "sameOriginOnly": true,
+    "playedCards": true,
+    "challenged": true,
+    "reachedGameOver": true,
+    "rematchWorked": true,
+    "resumeWorked": true
+  },
+  "roomCode": "PN5529",
+  "summaryText": "淘汰顺序：alpha-回归 分享结果 再来一局 返回房间 / 修改模式 退出房间 V7.2.0 · Party Expansion · Classic / Quick / Escalation / Shared Revolver / Fre"
+}

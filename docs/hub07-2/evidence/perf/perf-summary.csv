@@ -1,0 +1,11 @@
+﻿group,side,profile,net,repeats,origin_total_mb,lobby_delta_mb,game_delta_mb,resume_cold_delta_mb,fcp_ms,lcp_ms,lcp_game_ms,dcl_ms,tbt_ms,root_mounted_ms,lobby_img_ready_ms,lobby_decode_ms,game_img_ready_ms,resume_cold_img_ready_ms,resume_cold_decode_ms,lobby_decoded_mb,heap_game_mb
+after-desktop-fast,after,desktop,fast,3,3.21,0.47,1.15,0.48,1068,1068,1068,79.9,203,96.1,158,38.2,18,1363,78.8,3.4,2.48
+after-desktop-slow,after,desktop,slow,3,3.12,0.47,1.17,0.44,860,2384,2384,1317.4,147,1328.8,33,29.3,19,27,17.6,3.4,2.6
+after-laptop-fast,after,laptop,fast,3,3.17,0.47,1.15,0.44,356,864,864,50.1,133,61.9,169,36,5,975,970.9,3.4,2.42
+after-mobile-fast,after,mobile,fast,3,3.21,0.47,1.15,0.48,696,696,696,57.8,98,66.9,195,57.4,5,568,562.9,3.4,2.49
+after-mobile-slow,after,mobile,slow,3,3.32,0.47,1.17,0.59,680,1888,1888,1317,81,1328,45,41.6,8,65,21.1,3.4,2.61
+before-desktop-fast,before,desktop,fast,3,83.01,21.35,18.38,15.48,1044,1296,1296,75.9,160,92.6,681,327.8,5,1535,1519.3,48.0,2.49
+before-desktop-slow,before,desktop,slow,3,90.49,21.35,19.53,22.96,1060,10072,10072,1104.5,131,1113,439,286,14,105165,66.3,48.0,2.2
+before-laptop-fast,before,laptop,fast,3,86.22,21.35,21.58,15.48,1016,1036,1036,85.9,182,103.5,669,367.7,286,699,58,48.0,2.45
+before-mobile-fast,before,mobile,fast,3,86.21,21.35,20.43,15.48,900,976,976,85.2,98,102.4,617,311.4,287,415,409.5,48.0,2.5
+before-mobile-slow,before,mobile,slow,3,93.7,21.35,22.74,22.96,928,9920,9920,1090.4,73,1098.2,430,279.4,161,90026,47.9,48.0,2.1

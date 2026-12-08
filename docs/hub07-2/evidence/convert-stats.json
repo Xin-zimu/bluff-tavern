@@ -1,0 +1,380 @@
+{
+ "totals": {
+  "origin": 91981973,
+  "webp": 2007632,
+  "avif": 865819,
+  "count": 46,
+  "webpRatio": 45.82,
+  "avifRatio": 106.24
+ },
+ "stats": [
+  {
+   "path": "assets/backgrounds/bg_01_tavern_v1.png",
+   "originBytes": 1516878,
+   "w": 1672,
+   "h": 941,
+   "webpBytes": 71806,
+   "avifBytes": 41972
+  },
+  {
+   "path": "assets/backgrounds/bg_lobby.png",
+   "originBytes": 1493879,
+   "w": 1672,
+   "h": 941,
+   "webpBytes": 65812,
+   "avifBytes": 38421
+  },
+  {
+   "path": "assets/backgrounds/bg_victory.png",
+   "originBytes": 1628943,
+   "w": 1672,
+   "h": 941,
+   "webpBytes": 84530,
+   "avifBytes": 45714
+  },
+  {
+   "path": "assets/cards/card_back.png",
+   "originBytes": 2759792,
+   "w": 330,
+   "h": 495,
+   "webpBytes": 34102,
+   "avifBytes": 12720
+  },
+  {
+   "path": "assets/cards/joker.png",
+   "originBytes": 3360765,
+   "w": 330,
+   "h": 495,
+   "webpBytes": 36284,
+   "avifBytes": 14851
+  },
+  {
+   "path": "assets/characters/bear/eliminated.png",
+   "originBytes": 2837696,
+   "w": 257,
+   "h": 288,
+   "webpBytes": 24148,
+   "avifBytes": 10786
+  },
+  {
+   "path": "assets/characters/bear/idle.png",
+   "originBytes": 2698481,
+   "w": 331,
+   "h": 344,
+   "webpBytes": 34392,
+   "avifBytes": 14809
+  },
+  {
+   "path": "assets/characters/bear/victory.png",
+   "originBytes": 2664793,
+   "w": 529,
+   "h": 560,
+   "webpBytes": 85158,
+   "avifBytes": 36027
+  },
+  {
+   "path": "assets/characters/cat/eliminated.png",
+   "originBytes": 1933965,
+   "w": 263,
+   "h": 288,
+   "webpBytes": 19892,
+   "avifBytes": 9938
+  },
+  {
+   "path": "assets/characters/cat/idle.png",
+   "originBytes": 1915471,
+   "w": 318,
+   "h": 344,
+   "webpBytes": 29946,
+   "avifBytes": 12548
+  },
+  {
+   "path": "assets/characters/cat/victory.png",
+   "originBytes": 2119963,
+   "w": 512,
+   "h": 560,
+   "webpBytes": 73158,
+   "avifBytes": 31037
+  },
+  {
+   "path": "assets/characters/fox/eliminated.png",
+   "originBytes": 1759020,
+   "w": 288,
+   "h": 264,
+   "webpBytes": 20934,
+   "avifBytes": 11012
+  },
+  {
+   "path": "assets/characters/fox/idle.png",
+   "originBytes": 1845432,
+   "w": 344,
+   "h": 314,
+   "webpBytes": 30180,
+   "avifBytes": 12241
+  },
+  {
+   "path": "assets/characters/fox/victory.png",
+   "originBytes": 2206543,
+   "w": 560,
+   "h": 560,
+   "webpBytes": 79284,
+   "avifBytes": 35736
+  },
+  {
+   "path": "assets/characters/frog/eliminated.png",
+   "originBytes": 2456992,
+   "w": 288,
+   "h": 266,
+   "webpBytes": 22962,
+   "avifBytes": 10606
+  },
+  {
+   "path": "assets/characters/frog/idle.png",
+   "originBytes": 2556039,
+   "w": 344,
+   "h": 314,
+   "webpBytes": 35110,
+   "avifBytes": 14410
+  },
+  {
+   "path": "assets/characters/frog/victory.png",
+   "originBytes": 2657437,
+   "w": 560,
+   "h": 512,
+   "webpBytes": 91976,
+   "avifBytes": 35927
+  },
+  {
+   "path": "assets/characters/panda/eliminated.png",
+   "originBytes": 2206193,
+   "w": 288,
+   "h": 262,
+   "webpBytes": 18958,
+   "avifBytes": 9212
+  },
+  {
+   "path": "assets/characters/panda/idle.png",
+   "originBytes": 2171435,
+   "w": 344,
+   "h": 314,
+   "webpBytes": 27284,
+   "avifBytes": 11208
+  },
+  {
+   "path": "assets/characters/panda/victory.png",
+   "originBytes": 2575961,
+   "w": 539,
+   "h": 560,
+   "webpBytes": 75276,
+   "avifBytes": 30166
+  },
+  {
+   "path": "assets/characters/rabbit/eliminated.png",
+   "originBytes": 2151753,
+   "w": 280,
+   "h": 288,
+   "webpBytes": 23424,
+   "avifBytes": 11195
+  },
+  {
+   "path": "assets/characters/rabbit/idle.png",
+   "originBytes": 1738389,
+   "w": 333,
+   "h": 344,
+   "webpBytes": 27652,
+   "avifBytes": 12714
+  },
+  {
+   "path": "assets/characters/rabbit/victory.png",
+   "originBytes": 1924174,
+   "w": 534,
+   "h": 560,
+   "webpBytes": 64870,
+   "avifBytes": 29997
+  },
+  {
+   "path": "assets/characters/raccoon/eliminated.png",
+   "originBytes": 2202774,
+   "w": 277,
+   "h": 288,
+   "webpBytes": 27878,
+   "avifBytes": 12402
+  },
+  {
+   "path": "assets/characters/raccoon/idle.png",
+   "originBytes": 2061267,
+   "w": 331,
+   "h": 344,
+   "webpBytes": 30018,
+   "avifBytes": 14445
+  },
+  {
+   "path": "assets/characters/raccoon/victory.png",
+   "originBytes": 2277933,
+   "w": 525,
+   "h": 560,
+   "webpBytes": 82784,
+   "avifBytes": 34397
+  },
+  {
+   "path": "assets/characters/wolf/eliminated.png",
+   "originBytes": 2010918,
+   "w": 288,
+   "h": 288,
+   "webpBytes": 29614,
+   "avifBytes": 11368
+  },
+  {
+   "path": "assets/characters/wolf/idle.png",
+   "originBytes": 1998590,
+   "w": 336,
+   "h": 344,
+   "webpBytes": 29862,
+   "avifBytes": 14367
+  },
+  {
+   "path": "assets/characters/wolf/victory.png",
+   "originBytes": 1971518,
+   "w": 560,
+   "h": 560,
+   "webpBytes": 79654,
+   "avifBytes": 30023
+  },
+  {
+   "path": "assets/cinematics/muzzle_flash_smoke_v1.png",
+   "originBytes": 1581502,
+   "w": 420,
+   "h": 280,
+   "webpBytes": 28498,
+   "avifBytes": 10265
+  },
+  {
+   "path": "assets/cinematics/revolver_side_v1.png",
+   "originBytes": 1146032,
+   "w": 1100,
+   "h": 550,
+   "webpBytes": 90158,
+   "avifBytes": 32213
+  },
+  {
+   "path": "assets/effects/challenge_burst.png",
+   "originBytes": 2069063,
+   "w": 520,
+   "h": 347,
+   "webpBytes": 77346,
+   "avifBytes": 34116
+  },
+  {
+   "path": "assets/effects/victory_particles.png",
+   "originBytes": 2111811,
+   "w": 600,
+   "h": 400,
+   "webpBytes": 122626,
+   "avifBytes": 44375
+  },
+  {
+   "path": "assets/items/pocket_watch.png",
+   "originBytes": 1761907,
+   "w": 200,
+   "h": 183,
+   "webpBytes": 16930,
+   "avifBytes": 6714
+  },
+  {
+   "path": "assets/items/spyglass.png",
+   "originBytes": 1880734,
+   "w": 200,
+   "h": 133,
+   "webpBytes": 8706,
+   "avifBytes": 4089
+  },
+  {
+   "path": "assets/items/swap_glove.png",
+   "originBytes": 1600743,
+   "w": 200,
+   "h": 200,
+   "webpBytes": 11996,
+   "avifBytes": 5380
+  },
+  {
+   "path": "assets/items/wax_seal.png",
+   "originBytes": 1340806,
+   "w": 189,
+   "h": 200,
+   "webpBytes": 11034,
+   "avifBytes": 4771
+  },
+  {
+   "path": "assets/items/wooden_mug.png",
+   "originBytes": 1899503,
+   "w": 200,
+   "h": 200,
+   "webpBytes": 13904,
+   "avifBytes": 5133
+  },
+  {
+   "path": "assets/textures/dark_walnut_table.png",
+   "originBytes": 2047903,
+   "w": 800,
+   "h": 800,
+   "webpBytes": 50922,
+   "avifBytes": 26944
+  },
+  {
+   "path": "assets/ui/challenge_button_plate.png",
+   "originBytes": 1619200,
+   "w": 700,
+   "h": 250,
+   "webpBytes": 38302,
+   "avifBytes": 13795
+  },
+  {
+   "path": "assets/ui/game_emblem.png",
+   "originBytes": 895543,
+   "w": 560,
+   "h": 315,
+   "webpBytes": 25562,
+   "avifBytes": 9668
+  },
+  {
+   "path": "assets/ui/play_button_plate.png",
+   "originBytes": 2001787,
+   "w": 700,
+   "h": 250,
+   "webpBytes": 45360,
+   "avifBytes": 16338
+  },
+  {
+   "path": "assets/ui/portrait_frame_active.png",
+   "originBytes": 1541456,
+   "w": 288,
+   "h": 288,
+   "webpBytes": 27038,
+   "avifBytes": 10889
+  },
+  {
+   "path": "assets/ui/portrait_frame_eliminated.png",
+   "originBytes": 1663833,
+   "w": 288,
+   "h": 267,
+   "webpBytes": 25626,
+   "avifBytes": 9292
+  },
+  {
+   "path": "assets/ui/portrait_frame_final.png",
+   "originBytes": 1210134,
+   "w": 288,
+   "h": 281,
+   "webpBytes": 18078,
+   "avifBytes": 7271
+  },
+  {
+   "path": "assets/ui/room_code_plaque.png",
+   "originBytes": 1907022,
+   "w": 640,
+   "h": 267,
+   "webpBytes": 38598,
+   "avifBytes": 14317
+  }
+ ]
+}

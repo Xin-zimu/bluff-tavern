@@ -1,0 +1,1092 @@
+[
+ {
+  "group": "after-desktop-fast",
+  "side": "after",
+  "profile": "desktop",
+  "net": "fast",
+  "repeats": 3,
+  "origin_total_mb": {
+   "median": 3.21,
+   "min": 3.17,
+   "max": 3.21,
+   "n": 3
+  },
+  "lobby_delta_mb": {
+   "median": 0.47,
+   "min": 0.47,
+   "max": 0.47,
+   "n": 3
+  },
+  "game_delta_mb": {
+   "median": 1.15,
+   "min": 1.15,
+   "max": 1.15,
+   "n": 3
+  },
+  "resume_cold_delta_mb": {
+   "median": 0.48,
+   "min": 0.44,
+   "max": 0.48,
+   "n": 3
+  },
+  "fcp_ms": {
+   "median": 1068,
+   "min": 820,
+   "max": 1276,
+   "n": 3
+  },
+  "lcp_ms": {
+   "median": 1068,
+   "min": 820,
+   "max": 1276,
+   "n": 3
+  },
+  "lcp_game_ms": {
+   "median": 1068,
+   "min": 820,
+   "max": 1276,
+   "n": 3
+  },
+  "dcl_ms": {
+   "median": 79.9,
+   "min": 56.8,
+   "max": 84,
+   "n": 3
+  },
+  "tbt_ms": {
+   "median": 203,
+   "min": 195,
+   "max": 263,
+   "n": 3
+  },
+  "root_mounted_ms": {
+   "median": 96.1,
+   "min": 67.9,
+   "max": 101.5,
+   "n": 3
+  },
+  "lobby_img_ready_ms": {
+   "median": 158,
+   "min": 42,
+   "max": 196,
+   "n": 3
+  },
+  "lobby_decode_ms": {
+   "median": 38.2,
+   "min": 28.1,
+   "max": 62.1,
+   "n": 3
+  },
+  "game_img_ready_ms": {
+   "median": 18,
+   "min": 6,
+   "max": 19,
+   "n": 3
+  },
+  "resume_cold_img_ready_ms": {
+   "median": 1363,
+   "min": 98,
+   "max": 1579,
+   "n": 3
+  },
+  "resume_cold_decode_ms": {
+   "median": 78.8,
+   "min": 8.2,
+   "max": 1353.8,
+   "n": 3
+  },
+  "lobby_decoded_mb": {
+   "median": 3.4,
+   "min": 3.4,
+   "max": 3.4,
+   "n": 3
+  },
+  "heap_game_mb": {
+   "median": 2.48,
+   "min": 2.45,
+   "max": 2.48,
+   "n": 3
+  }
+ },
+ {
+  "group": "after-desktop-slow",
+  "side": "after",
+  "profile": "desktop",
+  "net": "slow",
+  "repeats": 3,
+  "origin_total_mb": {
+   "median": 3.12,
+   "min": 2.8,
+   "max": 3.17,
+   "n": 3
+  },
+  "lobby_delta_mb": {
+   "median": 0.47,
+   "min": 0.47,
+   "max": 0.47,
+   "n": 3
+  },
+  "game_delta_mb": {
+   "median": 1.17,
+   "min": 0.8,
+   "max": 1.17,
+   "n": 3
+  },
+  "resume_cold_delta_mb": {
+   "median": 0.44,
+   "min": 0.4,
+   "max": 0.44,
+   "n": 3
+  },
+  "fcp_ms": {
+   "median": 860,
+   "min": 748,
+   "max": 864,
+   "n": 3
+  },
+  "lcp_ms": {
+   "median": 2384,
+   "min": 2372,
+   "max": 2572,
+   "n": 3
+  },
+  "lcp_game_ms": {
+   "median": 2384,
+   "min": 2372,
+   "max": 2572,
+   "n": 3
+  },
+  "dcl_ms": {
+   "median": 1317.4,
+   "min": 1317.3,
+   "max": 1326.1,
+   "n": 3
+  },
+  "tbt_ms": {
+   "median": 147,
+   "min": 127,
+   "max": 150,
+   "n": 3
+  },
+  "root_mounted_ms": {
+   "median": 1328.8,
+   "min": 1326.4,
+   "max": 1337.7,
+   "n": 3
+  },
+  "lobby_img_ready_ms": {
+   "median": 33,
+   "min": 32,
+   "max": 45,
+   "n": 3
+  },
+  "lobby_decode_ms": {
+   "median": 29.3,
+   "min": 28.1,
+   "max": 40.7,
+   "n": 3
+  },
+  "game_img_ready_ms": {
+   "median": 19,
+   "min": 14,
+   "max": 20,
+   "n": 3
+  },
+  "resume_cold_img_ready_ms": {
+   "median": 27,
+   "min": 24,
+   "max": 34,
+   "n": 3
+  },
+  "resume_cold_decode_ms": {
+   "median": 17.6,
+   "min": 14,
+   "max": 18,
+   "n": 3
+  },
+  "lobby_decoded_mb": {
+   "median": 3.4,
+   "min": 3.4,
+   "max": 3.4,
+   "n": 3
+  },
+  "heap_game_mb": {
+   "median": 2.6,
+   "min": 2.57,
+   "max": 2.62,
+   "n": 3
+  }
+ },
+ {
+  "group": "after-laptop-fast",
+  "side": "after",
+  "profile": "laptop",
+  "net": "fast",
+  "repeats": 3,
+  "origin_total_mb": {
+   "median": 3.17,
+   "min": 3.17,
+   "max": 3.21,
+   "n": 3
+  },
+  "lobby_delta_mb": {
+   "median": 0.47,
+   "min": 0.47,
+   "max": 0.47,
+   "n": 3
+  },
+  "game_delta_mb": {
+   "median": 1.15,
+   "min": 1.15,
+   "max": 1.15,
+   "n": 3
+  },
+  "resume_cold_delta_mb": {
+   "median": 0.44,
+   "min": 0.44,
+   "max": 0.48,
+   "n": 3
+  },
+  "fcp_ms": {
+   "median": 356,
+   "min": 336,
+   "max": 472,
+   "n": 3
+  },
+  "lcp_ms": {
+   "median": 864,
+   "min": 748,
+   "max": 908,
+   "n": 3
+  },
+  "lcp_game_ms": {
+   "median": 864,
+   "min": 748,
+   "max": 908,
+   "n": 3
+  },
+  "dcl_ms": {
+   "median": 50.1,
+   "min": 48.5,
+   "max": 60.1,
+   "n": 3
+  },
+  "tbt_ms": {
+   "median": 133,
+   "min": 90,
+   "max": 187,
+   "n": 3
+  },
+  "root_mounted_ms": {
+   "median": 61.9,
+   "min": 60.8,
+   "max": 72.3,
+   "n": 3
+  },
+  "lobby_img_ready_ms": {
+   "median": 169,
+   "min": 163,
+   "max": 176,
+   "n": 3
+  },
+  "lobby_decode_ms": {
+   "median": 36,
+   "min": 31.8,
+   "max": 38.9,
+   "n": 3
+  },
+  "game_img_ready_ms": {
+   "median": 5,
+   "min": 4,
+   "max": 5,
+   "n": 3
+  },
+  "resume_cold_img_ready_ms": {
+   "median": 975,
+   "min": 665,
+   "max": 1152,
+   "n": 3
+  },
+  "resume_cold_decode_ms": {
+   "median": 970.9,
+   "min": 654.6,
+   "max": 1149.1,
+   "n": 3
+  },
+  "lobby_decoded_mb": {
+   "median": 3.4,
+   "min": 3.4,
+   "max": 3.4,
+   "n": 3
+  },
+  "heap_game_mb": {
+   "median": 2.42,
+   "min": 2.37,
+   "max": 2.43,
+   "n": 3
+  }
+ },
+ {
+  "group": "after-mobile-fast",
+  "side": "after",
+  "profile": "mobile",
+  "net": "fast",
+  "repeats": 3,
+  "origin_total_mb": {
+   "median": 3.21,
+   "min": 3.21,
+   "max": 3.21,
+   "n": 3
+  },
+  "lobby_delta_mb": {
+   "median": 0.47,
+   "min": 0.47,
+   "max": 0.47,
+   "n": 3
+  },
+  "game_delta_mb": {
+   "median": 1.15,
+   "min": 1.15,
+   "max": 1.15,
+   "n": 3
+  },
+  "resume_cold_delta_mb": {
+   "median": 0.48,
+   "min": 0.48,
+   "max": 0.48,
+   "n": 3
+  },
+  "fcp_ms": {
+   "median": 696,
+   "min": 276,
+   "max": 796,
+   "n": 3
+  },
+  "lcp_ms": {
+   "median": 696,
+   "min": 656,
+   "max": 796,
+   "n": 3
+  },
+  "lcp_game_ms": {
+   "median": 696,
+   "min": 656,
+   "max": 796,
+   "n": 3
+  },
+  "dcl_ms": {
+   "median": 57.8,
+   "min": 56.9,
+   "max": 67.2,
+   "n": 3
+  },
+  "tbt_ms": {
+   "median": 98,
+   "min": 97,
+   "max": 119,
+   "n": 3
+  },
+  "root_mounted_ms": {
+   "median": 66.9,
+   "min": 66.5,
+   "max": 81.5,
+   "n": 3
+  },
+  "lobby_img_ready_ms": {
+   "median": 195,
+   "min": 190,
+   "max": 201,
+   "n": 3
+  },
+  "lobby_decode_ms": {
+   "median": 57.4,
+   "min": 48.2,
+   "max": 63.4,
+   "n": 3
+  },
+  "game_img_ready_ms": {
+   "median": 5,
+   "min": 3,
+   "max": 13,
+   "n": 3
+  },
+  "resume_cold_img_ready_ms": {
+   "median": 568,
+   "min": 514,
+   "max": 1100,
+   "n": 3
+  },
+  "resume_cold_decode_ms": {
+   "median": 562.9,
+   "min": 508.2,
+   "max": 1095,
+   "n": 3
+  },
+  "lobby_decoded_mb": {
+   "median": 3.4,
+   "min": 3.4,
+   "max": 3.4,
+   "n": 3
+  },
+  "heap_game_mb": {
+   "median": 2.49,
+   "min": 2.48,
+   "max": 2.5,
+   "n": 3
+  }
+ },
+ {
+  "group": "after-mobile-slow",
+  "side": "after",
+  "profile": "mobile",
+  "net": "slow",
+  "repeats": 3,
+  "origin_total_mb": {
+   "median": 3.32,
+   "min": 3.32,
+   "max": 3.36,
+   "n": 3
+  },
+  "lobby_delta_mb": {
+   "median": 0.47,
+   "min": 0.47,
+   "max": 0.47,
+   "n": 3
+  },
+  "game_delta_mb": {
+   "median": 1.17,
+   "min": 1.17,
+   "max": 1.17,
+   "n": 3
+  },
+  "resume_cold_delta_mb": {
+   "median": 0.59,
+   "min": 0.59,
+   "max": 0.63,
+   "n": 3
+  },
+  "fcp_ms": {
+   "median": 680,
+   "min": 664,
+   "max": 700,
+   "n": 3
+  },
+  "lcp_ms": {
+   "median": 1888,
+   "min": 1868,
+   "max": 2040,
+   "n": 3
+  },
+  "lcp_game_ms": {
+   "median": 1888,
+   "min": 1868,
+   "max": 2040,
+   "n": 3
+  },
+  "dcl_ms": {
+   "median": 1317,
+   "min": 1315.6,
+   "max": 1327.9,
+   "n": 3
+  },
+  "tbt_ms": {
+   "median": 81,
+   "min": 78,
+   "max": 125,
+   "n": 3
+  },
+  "root_mounted_ms": {
+   "median": 1328,
+   "min": 1325.4,
+   "max": 1341.2,
+   "n": 3
+  },
+  "lobby_img_ready_ms": {
+   "median": 45,
+   "min": 42,
+   "max": 45,
+   "n": 3
+  },
+  "lobby_decode_ms": {
+   "median": 41.6,
+   "min": 38.3,
+   "max": 42,
+   "n": 3
+  },
+  "game_img_ready_ms": {
+   "median": 8,
+   "min": 8,
+   "max": 10,
+   "n": 3
+  },
+  "resume_cold_img_ready_ms": {
+   "median": 65,
+   "min": 28,
+   "max": 154,
+   "n": 3
+  },
+  "resume_cold_decode_ms": {
+   "median": 21.1,
+   "min": 20,
+   "max": 37.7,
+   "n": 3
+  },
+  "lobby_decoded_mb": {
+   "median": 3.4,
+   "min": 3.4,
+   "max": 3.4,
+   "n": 3
+  },
+  "heap_game_mb": {
+   "median": 2.61,
+   "min": 2.6,
+   "max": 2.62,
+   "n": 3
+  }
+ },
+ {
+  "group": "before-desktop-fast",
+  "side": "before",
+  "profile": "desktop",
+  "net": "fast",
+  "repeats": 3,
+  "origin_total_mb": {
+   "median": 83.01,
+   "min": 83.01,
+   "max": 83.59,
+   "n": 3
+  },
+  "lobby_delta_mb": {
+   "median": 21.35,
+   "min": 21.35,
+   "max": 21.35,
+   "n": 3
+  },
+  "game_delta_mb": {
+   "median": 18.38,
+   "min": 18.38,
+   "max": 21.58,
+   "n": 3
+  },
+  "resume_cold_delta_mb": {
+   "median": 15.48,
+   "min": 12.85,
+   "max": 15.48,
+   "n": 3
+  },
+  "fcp_ms": {
+   "median": 1044,
+   "min": 1016,
+   "max": 1260,
+   "n": 3
+  },
+  "lcp_ms": {
+   "median": 1296,
+   "min": 1044,
+   "max": 1492,
+   "n": 3
+  },
+  "lcp_game_ms": {
+   "median": 1296,
+   "min": 1044,
+   "max": 1492,
+   "n": 3
+  },
+  "dcl_ms": {
+   "median": 75.9,
+   "min": 65,
+   "max": 111.1,
+   "n": 3
+  },
+  "tbt_ms": {
+   "median": 160,
+   "min": 89,
+   "max": 182,
+   "n": 3
+  },
+  "root_mounted_ms": {
+   "median": 92.6,
+   "min": 80.7,
+   "max": 133.1,
+   "n": 3
+  },
+  "lobby_img_ready_ms": {
+   "median": 681,
+   "min": 558,
+   "max": 730,
+   "n": 3
+  },
+  "lobby_decode_ms": {
+   "median": 327.8,
+   "min": 283.9,
+   "max": 362.7,
+   "n": 3
+  },
+  "game_img_ready_ms": {
+   "median": 5,
+   "min": 5,
+   "max": 284,
+   "n": 3
+  },
+  "resume_cold_img_ready_ms": {
+   "median": 1535,
+   "min": 269,
+   "max": 1667,
+   "n": 3
+  },
+  "resume_cold_decode_ms": {
+   "median": 1519.3,
+   "min": 124.2,
+   "max": 1644.5,
+   "n": 3
+  },
+  "lobby_decoded_mb": {
+   "median": 48.0,
+   "min": 48.0,
+   "max": 48.0,
+   "n": 3
+  },
+  "heap_game_mb": {
+   "median": 2.49,
+   "min": 2.47,
+   "max": 2.5,
+   "n": 3
+  }
+ },
+ {
+  "group": "before-desktop-slow",
+  "side": "before",
+  "profile": "desktop",
+  "net": "slow",
+  "repeats": 3,
+  "origin_total_mb": {
+   "median": 90.49,
+   "min": 90.46,
+   "max": 90.49,
+   "n": 3
+  },
+  "lobby_delta_mb": {
+   "median": 21.35,
+   "min": 21.35,
+   "max": 21.35,
+   "n": 3
+  },
+  "game_delta_mb": {
+   "median": 19.53,
+   "min": 19.53,
+   "max": 22.74,
+   "n": 3
+  },
+  "resume_cold_delta_mb": {
+   "median": 22.96,
+   "min": 19.72,
+   "max": 22.96,
+   "n": 3
+  },
+  "fcp_ms": {
+   "median": 1060,
+   "min": 1056,
+   "max": 1136,
+   "n": 3
+  },
+  "lcp_ms": {
+   "median": 10072,
+   "min": 10064,
+   "max": 10084,
+   "n": 3
+  },
+  "lcp_game_ms": {
+   "median": 10072,
+   "min": 10064,
+   "max": 10084,
+   "n": 3
+  },
+  "dcl_ms": {
+   "median": 1104.5,
+   "min": 1097.8,
+   "max": 1105,
+   "n": 3
+  },
+  "tbt_ms": {
+   "median": 131,
+   "min": 116,
+   "max": 190,
+   "n": 3
+  },
+  "root_mounted_ms": {
+   "median": 1113,
+   "min": 1107.8,
+   "max": 1116.6,
+   "n": 3
+  },
+  "lobby_img_ready_ms": {
+   "median": 439,
+   "min": 423,
+   "max": 446,
+   "n": 3
+  },
+  "lobby_decode_ms": {
+   "median": 286,
+   "min": 282.4,
+   "max": 300.3,
+   "n": 3
+  },
+  "game_img_ready_ms": {
+   "median": 14,
+   "min": 3,
+   "max": 362,
+   "n": 3
+  },
+  "resume_cold_img_ready_ms": {
+   "median": 105165,
+   "min": 84964,
+   "max": 105580,
+   "n": 3
+  },
+  "resume_cold_decode_ms": {
+   "median": 66.3,
+   "min": 47.2,
+   "max": 102.7,
+   "n": 3
+  },
+  "lobby_decoded_mb": {
+   "median": 48.0,
+   "min": 48.0,
+   "max": 48.0,
+   "n": 3
+  },
+  "heap_game_mb": {
+   "median": 2.2,
+   "min": 2.05,
+   "max": 2.26,
+   "n": 3
+  }
+ },
+ {
+  "group": "before-laptop-fast",
+  "side": "before",
+  "profile": "laptop",
+  "net": "fast",
+  "repeats": 3,
+  "origin_total_mb": {
+   "median": 86.22,
+   "min": 83.01,
+   "max": 86.22,
+   "n": 3
+  },
+  "lobby_delta_mb": {
+   "median": 21.35,
+   "min": 21.35,
+   "max": 21.35,
+   "n": 3
+  },
+  "game_delta_mb": {
+   "median": 21.58,
+   "min": 18.38,
+   "max": 21.58,
+   "n": 3
+  },
+  "resume_cold_delta_mb": {
+   "median": 15.48,
+   "min": 15.48,
+   "max": 15.48,
+   "n": 3
+  },
+  "fcp_ms": {
+   "median": 1016,
+   "min": 980,
+   "max": 1036,
+   "n": 3
+  },
+  "lcp_ms": {
+   "median": 1036,
+   "min": 1016,
+   "max": 1192,
+   "n": 3
+  },
+  "lcp_game_ms": {
+   "median": 1036,
+   "min": 1016,
+   "max": 1192,
+   "n": 3
+  },
+  "dcl_ms": {
+   "median": 85.9,
+   "min": 71.7,
+   "max": 86.4,
+   "n": 3
+  },
+  "tbt_ms": {
+   "median": 182,
+   "min": 160,
+   "max": 217,
+   "n": 3
+  },
+  "root_mounted_ms": {
+   "median": 103.5,
+   "min": 86.2,
+   "max": 107.3,
+   "n": 3
+  },
+  "lobby_img_ready_ms": {
+   "median": 669,
+   "min": 664,
+   "max": 677,
+   "n": 3
+  },
+  "lobby_decode_ms": {
+   "median": 367.7,
+   "min": 361.9,
+   "max": 380.6,
+   "n": 3
+  },
+  "game_img_ready_ms": {
+   "median": 286,
+   "min": 8,
+   "max": 288,
+   "n": 3
+  },
+  "resume_cold_img_ready_ms": {
+   "median": 699,
+   "min": 382,
+   "max": 1107,
+   "n": 3
+  },
+  "resume_cold_decode_ms": {
+   "median": 58,
+   "min": 40.5,
+   "max": 972.9,
+   "n": 3
+  },
+  "lobby_decoded_mb": {
+   "median": 48.0,
+   "min": 48.0,
+   "max": 48.0,
+   "n": 3
+  },
+  "heap_game_mb": {
+   "median": 2.45,
+   "min": 2.39,
+   "max": 2.46,
+   "n": 3
+  }
+ },
+ {
+  "group": "before-mobile-fast",
+  "side": "before",
+  "profile": "mobile",
+  "net": "fast",
+  "repeats": 3,
+  "origin_total_mb": {
+   "median": 86.21,
+   "min": 79.8,
+   "max": 86.22,
+   "n": 3
+  },
+  "lobby_delta_mb": {
+   "median": 21.35,
+   "min": 21.35,
+   "max": 21.35,
+   "n": 3
+  },
+  "game_delta_mb": {
+   "median": 20.43,
+   "min": 17.22,
+   "max": 20.43,
+   "n": 3
+  },
+  "resume_cold_delta_mb": {
+   "median": 15.48,
+   "min": 12.27,
+   "max": 15.48,
+   "n": 3
+  },
+  "fcp_ms": {
+   "median": 900,
+   "min": 868,
+   "max": 976,
+   "n": 3
+  },
+  "lcp_ms": {
+   "median": 976,
+   "min": 900,
+   "max": 1048,
+   "n": 3
+  },
+  "lcp_game_ms": {
+   "median": 976,
+   "min": 900,
+   "max": 1048,
+   "n": 3
+  },
+  "dcl_ms": {
+   "median": 85.2,
+   "min": 82.7,
+   "max": 86.8,
+   "n": 3
+  },
+  "tbt_ms": {
+   "median": 98,
+   "min": 89,
+   "max": 138,
+   "n": 3
+  },
+  "root_mounted_ms": {
+   "median": 102.4,
+   "min": 98,
+   "max": 104.4,
+   "n": 3
+  },
+  "lobby_img_ready_ms": {
+   "median": 617,
+   "min": 595,
+   "max": 643,
+   "n": 3
+  },
+  "lobby_decode_ms": {
+   "median": 311.4,
+   "min": 303.5,
+   "max": 317.6,
+   "n": 3
+  },
+  "game_img_ready_ms": {
+   "median": 287,
+   "min": 154,
+   "max": 291,
+   "n": 3
+  },
+  "resume_cold_img_ready_ms": {
+   "median": 415,
+   "min": 239,
+   "max": 607,
+   "n": 3
+  },
+  "resume_cold_decode_ms": {
+   "median": 409.5,
+   "min": 233.2,
+   "max": 600.6,
+   "n": 3
+  },
+  "lobby_decoded_mb": {
+   "median": 48.0,
+   "min": 48.0,
+   "max": 48.0,
+   "n": 3
+  },
+  "heap_game_mb": {
+   "median": 2.5,
+   "min": 2.49,
+   "max": 2.51,
+   "n": 3
+  }
+ },
+ {
+  "group": "before-mobile-slow",
+  "side": "before",
+  "profile": "mobile",
+  "net": "slow",
+  "repeats": 3,
+  "origin_total_mb": {
+   "median": 93.7,
+   "min": 87.29,
+   "max": 93.7,
+   "n": 3
+  },
+  "lobby_delta_mb": {
+   "median": 21.35,
+   "min": 21.35,
+   "max": 21.35,
+   "n": 3
+  },
+  "game_delta_mb": {
+   "median": 22.74,
+   "min": 19.53,
+   "max": 22.74,
+   "n": 3
+  },
+  "resume_cold_delta_mb": {
+   "median": 22.96,
+   "min": 19.76,
+   "max": 22.96,
+   "n": 3
+  },
+  "fcp_ms": {
+   "median": 928,
+   "min": 916,
+   "max": 932,
+   "n": 3
+  },
+  "lcp_ms": {
+   "median": 9920,
+   "min": 9916,
+   "max": 9936,
+   "n": 3
+  },
+  "lcp_game_ms": {
+   "median": 9920,
+   "min": 9916,
+   "max": 9936,
+   "n": 3
+  },
+  "dcl_ms": {
+   "median": 1090.4,
+   "min": 1079.1,
+   "max": 1093.6,
+   "n": 3
+  },
+  "tbt_ms": {
+   "median": 73,
+   "min": 58,
+   "max": 77,
+   "n": 3
+  },
+  "root_mounted_ms": {
+   "median": 1098.2,
+   "min": 1086.4,
+   "max": 1101.1,
+   "n": 3
+  },
+  "lobby_img_ready_ms": {
+   "median": 430,
+   "min": 337,
+   "max": 616,
+   "n": 3
+  },
+  "lobby_decode_ms": {
+   "median": 279.4,
+   "min": 199.2,
+   "max": 291,
+   "n": 3
+  },
+  "game_img_ready_ms": {
+   "median": 161,
+   "min": 156,
+   "max": 167,
+   "n": 3
+  },
+  "resume_cold_img_ready_ms": {
+   "median": 90026,
+   "min": 87476,
+   "max": 106759,
+   "n": 3
+  },
+  "resume_cold_decode_ms": {
+   "median": 47.9,
+   "min": 17.3,
+   "max": 99.6,
+   "n": 3
+  },
+  "lobby_decoded_mb": {
+   "median": 48.0,
+   "min": 48.0,
+   "max": 48.0,
+   "n": 3
+  },
+  "heap_game_mb": {
+   "median": 2.1,
+   "min": 2.1,
+   "max": 2.1,
+   "n": 3
+  }
+ }
+]

@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { ConnectionBadge } from './components/ConnectionBadge';
 import { ErrorBoundary } from './components/ErrorBoundary';
+import { prefetchGameArt } from './art-prefetch';
 import { socket } from './socket/client';
 import { HomeScreen } from './screens/HomeScreen';
 import { LobbyScreen } from './screens/LobbyScreen';
@@ -270,6 +271,14 @@ export function App() {
     if (navigator.share) void navigator.share({ title: '诡牌酒馆战报', text }).catch(() => undefined);
     else void navigator.clipboard?.writeText(text).then(() => state.setNotice('战报已复制'));
   };
+  const roomAllReady = Boolean(
+    state.room
+    && state.room.status === 'LOBBY'
+    && state.room.players.length >= 2
+    && state.room.players.every((player) => player.status === 'READY'),
+  );
+  // 全员准备后预热对局资源：开局不再出现空牌位 / 无头像框（弱网自动跳过，见 art-prefetch）
+  useEffect(() => { if (roomAllReady) prefetchGameArt(); }, [roomAllReady]);
   const lowPerformance = navigator.hardwareConcurrency <= 4 || ('deviceMemory' in navigator && (navigator as Navigator & { deviceMemory?: number }).deviceMemory !== undefined && (navigator as Navigator & { deviceMemory?: number }).deviceMemory! <= 4);
   const lowPowerActive = lowPerformance || manualLowPower;
   const reduceMotion = motionPreference === 'reduced' || (motionPreference === 'system' && systemReducedMotion);
