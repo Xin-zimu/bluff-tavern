@@ -62,27 +62,26 @@
 
 ## 4. 缓存策略观察（供 HUB-07.1 参考，本轮不改）
 
-实测 `https://tavern.xins.dev/` 当前响应头（2026-12-08）：
+实测 `https://tavern.xins.dev/` 当前响应头（2026-12-08 20:30 复查）：
 
 | 资源 | `Cache-Control` | `cf-cache-status` |
 | --- | --- | --- |
 | `/`（HTML） | `private, no-store` | DYNAMIC |
-| `/assets/index-*.js` | `public, max-age=31536000, immutable` | HIT（历史上曾以 immutable 回填） |
-| `/assets/index-*.css` | 同上 | HIT |
-| `/assets/characters/wolf/idle.png` | `private, no-store` | **BYPASS** |
-| `/assets/backgrounds/bg_01_tavern_v1.png` | `private, no-store` | **BYPASS** |
+| `/assets/index-*.js` | `private, no-store` | DYNAMIC |
+| `/assets/index-*.css` | `private, no-store` | DYNAMIC |
+| `/assets/characters/wolf/idle.png` | `private, no-store` | DYNAMIC |
+| `/assets/backgrounds/bg_01_tavern_v1.png` | `private, no-store` | DYNAMIC |
 | `/sw.js` | `no-cache` | BYPASS |
 
-两点事实：
+三点事实：
 
-1. **线上 Nginx 配置与仓库模板不一致。** `/etc/nginx/sites-available/tavern.xins.dev` 中缺少仓库模板 `deploy/games/tavern/tavern.xins.dev.conf` 里的 `map $uri $tavern_cache_control` 块，改为整站 `add_header Cache-Control "private, no-store" always;`（第 55–56 行附近）。结果是**按路径分级的缓存策略实际未生效**。
-2. **图片完全没有走 Cloudflare 缓存（`BYPASS`）**，每次冷加载的 21 MB 都回源到泰国机房。此前报告"依赖边缘缓存"的判断与实测不符：命中的只有 JS/CSS（历史回填）。
+1. **线上 Nginx 配置与仓库模板不一致。** `/etc/nginx/sites-available/tavern.xins.dev` 中缺少仓库模板 `deploy/games/tavern/tavern.xins.dev.conf` 里的 `map $uri $tavern_cache_control` 块，改为整站 `add_header Cache-Control "private, no-store" always;`（第 55 行）。结果是**按路径分级的缓存策略实际未生效**。
+2. **图片完全没有走 Cloudflare 缓存**，每次冷加载的 21 MB 都回源到泰国机房。此前报告"依赖边缘缓存"的判断与实测不符。
+3. **该文件在本轮审计期间（2026-12-08 19:29）被 HUB-07.1 一侧修改**：哈希文件名 JS/CSS 原本可从边缘命中（`immutable` + `HIT`），现在同样改为 `private, no-store` + `DYNAMIC`，即整站统一不缓存。本轮审计未修改该文件，此处仅记录观察结果，供 HUB-07.1 确认是否为预期收紧。
 
-这一项属于 **HUB-07.1 的 Nginx/Cloudflare 范围**，本轮不做修改。它对本优化的影响：
+第 3 点对 HUB-07.2 的含义：**"每次访问都全额回源"从只针对图片，变成了针对全部静态资源**（含 344 KB 的 JS/CSS）。这进一步放大了把 21 MB 降到 0.38 MB 的收益；反之，若不做体积优化，收紧缓存策略会让冷启动成本变得更高。
 
-- 好消息：即使 CDN 不缓存，图片降到 1.9 MB 后慢速网络也能在 15 秒回合内完成加载（实测见基线报告）；
-- 若 HUB-07.1 修正为按路径 `public, max-age=604800`，冷启动之后的所有访问都会命中边缘，收益进一步放大；
-- 受 Basic Auth 保护的响应默认被 Cloudflare 判定为不可公开缓存，需要显式的 Cache Rule/`Cache Everything` 才能让图片进边缘 —— 这属于安全策略权衡，由 HUB-07.1 决定。
+> 这些都属于 **HUB-07.1 的 Nginx/Cloudflare 范围**，本轮不改。若 HUB-07.1 后续为图片恢复 `public, max-age=604800`，冷启动之后的所有访问都会命中边缘，本优化收益进一步放大；受 Basic Auth 保护的响应需显式 Cache Rule/`Cache Everything` 才能进边缘，这属于安全策略权衡，由 HUB-07.1 决定。
 
 ---
 

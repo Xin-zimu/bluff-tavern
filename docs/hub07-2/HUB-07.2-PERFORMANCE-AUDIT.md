@@ -118,14 +118,16 @@ assets/           209 MB 设计源目录（不发布）：含 emotes/props/icons
 
 | 资源 | `Cache-Control` | `cf-cache-status` |
 | --- | --- | --- |
-| `/assets/index-*.js` | `public, max-age=31536000, immutable` | HIT |
-| `/assets/characters/wolf/idle.png` | `private, no-store` | **BYPASS** |
-| `/assets/backgrounds/bg_01_tavern_v1.png` | `private, no-store` | **BYPASS** |
+| `/`（HTML） | `private, no-store` | DYNAMIC |
+| `/assets/index-*.js` | `private, no-store`（19:29 前为 `immutable` + HIT） | DYNAMIC |
+| `/assets/characters/wolf/idle.png` | `private, no-store` | DYNAMIC |
+| `/assets/backgrounds/bg_01_tavern_v1.png` | `private, no-store` | DYNAMIC |
 
 - 线上 Nginx 的缓存分级 `map` 缺失（与仓库模板 `deploy/games/tavern/tavern.xins.dev.conf` 不一致），改为整站 `private, no-store`；
-- 受 Basic Auth 保护的内容默认被 Cloudflare 判为不可公开缓存。
+- 受 Basic Auth 保护的内容默认被 Cloudflare 判为不可公开缓存；
+- 审计期间（19:29）该文件被 HUB-07.1 一侧收紧为"全站不缓存"，本轮未修改该文件。
 
-因此**每一次冷加载都会把 21 MB 从泰国源站完整送出**。这与 HUB-06 报告中"实际源站出网集中在首次回填"的结论相冲突——本次以响应头与 `cf-cache-status` 为准。该项归 HUB-07.1，本轮不改。
+因此**每一次冷加载都会把 21 MB 从泰国源站完整送出**，且此后的收紧使 JS/CSS（344 KB）也不再走边缘。这与 HUB-06 报告中"实际源站出网集中在首次回填"的结论相冲突——本次以响应头与 `cf-cache-status` 为准。该项归 HUB-07.1，本轮不改。
 
 ### 3.4 瓶颈归因排序
 
