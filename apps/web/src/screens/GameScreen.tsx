@@ -114,7 +114,7 @@ export function GameScreen({ room, game, playerId, audioMuted, lowPowerActive, r
       </li>)}</ul>
     </section>
     {!isGameOver && game.phase === 'CHALLENGE_WINDOW' && <ChallengeWindowPanel game={game} now={syncedNow} selfCanChallenge={canFreeChallenge} onChallenge={() => { if (!audioMuted) playUiTone(180); onChallenge(); }} />}
-    {!isGameOver && <section className={`hand${tipsy ? ' hand--tipsy' : ''}${game.tavernEvent?.type === 'NO_JOKER' ? ' hand--no-joker' : ''}`} aria-label="你的手牌">{game.hand.map((card, index) => <button key={`${card}-${index}`} className={`card card--${card.toLowerCase()} ${selected.includes(index) ? 'selected' : ''}`} aria-pressed={selected.includes(index)} onClick={() => toggle(index)} disabled={!canPlay}>{card === 'JOKER' ? <img src="/assets/cards/joker.png" alt="Joker" /> : <span>{card}</span>}</button>)}</section>}
+    {!isGameOver && <section className={`hand${tipsy ? ' hand--tipsy' : ''}${game.tavernEvent?.type === 'NO_JOKER' ? ' hand--no-joker' : ''}`} aria-label="你的手牌">{game.hand.map((card, index) => <button key={`${card}-${index}`} className={`card card--${card.toLowerCase()} ${selected.includes(index) ? 'selected' : ''}`} aria-pressed={selected.includes(index)} onClick={() => toggle(index)} disabled={!canPlay}>{card === 'JOKER' ? <img src="/assets/cards/joker.webp" alt="Joker" /> : <span>{card}</span>}</button>)}</section>}
     {!isGameOver && <button className="button button--primary button--art-start play-button" disabled={!canSubmitPlay} onClick={play}>出 {selected.length || ''} 张牌</button>}
     {!isGameOver && (game.items.length > 0 || activeItemEffect || activeAbilityEffect) && <div className="item-dock">
       {activeAbilityEffect && <p className={`ability-effect ability-effect--${activeAbilityEffect.riskLevel?.toLowerCase() ?? 'neutral'}`} aria-live="polite"><strong>{activeAbilityEffect.title}</strong>{activeAbilityEffect.message}</p>}
@@ -127,13 +127,13 @@ export function GameScreen({ room, game, playerId, audioMuted, lowPowerActive, r
       })}</div>}
     </div>}
     {canChallenge && game.phase !== 'CHALLENGE_WINDOW' && <button className="button button--secondary button--art-challenge play-button" onClick={() => { if (!audioMuted) playUiTone(180); onChallenge(); }}>质疑上一手</button>}
-    {game.challengeResult && <div className="challenge-result" aria-live="polite"><img src="/assets/effects/challenge_burst.png" alt="" aria-hidden="true" /><p>翻牌：{game.challengeResult.revealedCards.join('、')}；{game.challengeResult.wasBluff ? '上一位玩家撒谎' : '质疑失败'}，失败者：{players.find((player) => player.id === game.challengeResult?.failedPlayerId)?.nickname}</p></div>}
+    {game.challengeResult && <div className="challenge-result" aria-live="polite"><img src="/assets/effects/challenge_burst.webp" alt="" aria-hidden="true" /><p>翻牌：{game.challengeResult.revealedCards.join('、')}；{game.challengeResult.wasBluff ? '上一位玩家撒谎' : '质疑失败'}，失败者：{players.find((player) => player.id === game.challengeResult?.failedPlayerId)?.nickname}</p></div>}
     {game.punishment && <p className="future-note">{describePunishmentNote(game.punishment)}</p>}
     <CinematicLayer room={room} game={game} now={syncedNow} />
     {room.players.some((player) => !player.isConnected) && <div className="reconnect-overlay" aria-live="polite">有玩家暂时离线，对局状态会在重连后恢复。</div>}
     <RulesPanel open={rulesOpen} game={game} onClose={() => setRulesOpen(false)} />
     {game.phase === 'GAME_OVER' && <section className="victory-panel" aria-label="本局结果">
-      <img className="victory-particles" src="/assets/effects/victory_particles.png" alt="" aria-hidden="true" />
+      <img className="victory-particles" src="/assets/effects/victory_particles.webp" alt="" aria-hidden="true" />
       <p className="eyebrow">酒馆最终胜者</p>
       {winner?.characterId && <div className="character-portrait victory-portrait" aria-hidden="true"><img src={characterImage(winner.characterId, 'victory')} alt="" /></div>}
       <h2>{winner?.nickname}</h2>
@@ -184,7 +184,7 @@ function describeLastPlay(game: GameView, lastPlayerName: string | undefined): s
 
 function CardFace({ rank, size = 'normal', className = '', style }: { rank: CardRank; size?: 'normal' | 'small'; className?: string; style?: CSSProperties }) {
   return <span className={`rank-card rank-card--${size} rank-card--${rank.toLowerCase()}${className ? ` ${className}` : ''}`} style={style}>
-    {rank === 'JOKER' ? <img src="/assets/cards/joker.png" alt="Joker" /> : <span>{rank}</span>}
+    {rank === 'JOKER' ? <img src="/assets/cards/joker.webp" alt="Joker" /> : <span>{rank}</span>}
   </span>;
 }
 
