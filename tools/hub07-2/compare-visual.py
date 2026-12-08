@@ -18,16 +18,21 @@ BEFORE = 'docs/hub07-2/evidence/visual/before'
 AFTER = 'docs/hub07-2/evidence/visual/after'
 OUT = 'docs/hub07-2/evidence/visual/compare'
 
-# 每场景的 1:1 复核区（CSS 像素，视口 1440x900）
+# 每场景的 1:1 复核区（CSS 像素，视口 1440x900）。
+# 坐标是按实际截图量出来的，不是估的；只覆盖"静态可复现"的场景，
+# 游戏内过场（06–09）每帧都在变，前后不是同一画面，不做像素级锐度结论。
 CROPS = {
-    '02-lobby-host': {'picker': (630, 360, 1400, 800), 'plaque': (40, 300, 420, 470)},
-    '04-character': {'picker': (630, 360, 1400, 800)},
-    '05-game-start': {'table': (300, 240, 1150, 600)},
-    '06-play-cards': {'table': (300, 240, 1150, 600)},
-    '07-challenge-result': {'table': (300, 240, 1150, 600)},
-    '09-victory': {'portrait': (1000, 200, 1440, 620)},
-    '01-home': {'emblem': (560, 40, 880, 240)},
+    # 只取"纯美术、且两侧内容稳定"的区域：房间码/手牌/目标牌每局随机，不能进锐度统计
+    '01-home': {'emblem': (445, 175, 590, 340), 'bg': (60, 600, 380, 850)},
+    '02-lobby-host': {'avatars': (855, 315, 1275, 535), 'bg': (60, 600, 380, 850)},
+    '03-lobby-guest': {'avatars': (855, 315, 1275, 535), 'bg': (60, 600, 380, 850)},
+    '04-character': {'picker': (855, 310, 1280, 540)},
+    '05-game-start': {'felt': (860, 320, 1180, 450)},
+    '10-rematch': {'avatars': (855, 315, 1275, 535)},
 }
+
+# 动态场景：仅记录整页 SSIM 作参考，不出锐度比
+DYNAMIC = {'06-play-cards', '07-challenge-result', '08-eliminated', '09-victory'}
 
 
 def load(p):
@@ -81,6 +86,12 @@ for bp in sorted(glob.glob(os.path.join(BEFORE, '*-dpr1.png'))):
     ap = os.path.join(AFTER, f'{stem}-dpr1.png')
     if not os.path.exists(ap):
         report.append({'scene': stem, 'status': 'missing-after'})
+        continue
+    if stem in DYNAMIC:
+        # 动态过场：前后不是同一帧（随机手牌、过场时序、淘汰与结算同屏），
+        # 任何 SSIM/锐度数字都会被误读成"画质退化"，所以只留并排图，不出数字。
+        pair_png(bp, ap, os.path.join(OUT, f'{stem}-full.png'))
+        report.append({'scene': stem, 'status': 'dynamic-skip', 'note': 'dynamic scene: 仅作渲染证据，不做像素级对比'})
         continue
     b, a = load(bp), load(ap)
     if b.shape != a.shape:
