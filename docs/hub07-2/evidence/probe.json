@@ -1,0 +1,566 @@
+[
+ {
+  "path": "assets/characters/wolf/idle.png",
+  "originBytes": 1998590,
+  "originW": 1240,
+  "originH": 1269,
+  "targetW": 336,
+  "targetH": 344,
+  "variants": [
+   {
+    "fmt": "webp",
+    "q": 95,
+    "bytes": 47522,
+    "ratio": 42.1
+   },
+   {
+    "fmt": "webp",
+    "q": 90,
+    "bytes": 39048,
+    "ratio": 51.2
+   },
+   {
+    "fmt": "webp",
+    "q": 85,
+    "bytes": 32506,
+    "ratio": 61.5
+   },
+   {
+    "fmt": "webp",
+    "q": 80,
+    "bytes": 28184,
+    "ratio": 70.9
+   },
+   {
+    "fmt": "webp",
+    "q": 75,
+    "bytes": 24724,
+    "ratio": 80.8
+   },
+   {
+    "fmt": "webp",
+    "q": 70,
+    "bytes": 23752,
+    "ratio": 84.1
+   },
+   {
+    "fmt": "webp-lossless",
+    "q": "ll",
+    "bytes": 120950,
+    "ratio": 16.5
+   },
+   {
+    "fmt": "avif",
+    "q": 70,
+    "bytes": 25880,
+    "ratio": 77.2
+   },
+   {
+    "fmt": "avif",
+    "q": 60,
+    "bytes": 19901,
+    "ratio": 100.4
+   },
+   {
+    "fmt": "avif",
+    "q": 50,
+    "bytes": 14367,
+    "ratio": 139.1
+   },
+   {
+    "fmt": "avif",
+    "q": 40,
+    "bytes": 10351,
+    "ratio": 193.1
+   },
+   {
+    "fmt": "avif",
+    "q": 32,
+    "bytes": 8196,
+    "ratio": 243.8
+   },
+   {
+    "fmt": "png",
+    "q": null,
+    "bytes": 202766,
+    "ratio": 9.9
+   },
+   {
+    "fmt": "png-palette",
+    "q": 90,
+    "bytes": 52688,
+    "ratio": 37.9
+   }
+  ]
+ },
+ {
+  "path": "assets/characters/cat/victory.png",
+  "originBytes": 2119963,
+  "originW": 1199,
+  "originH": 1312,
+  "targetW": 512,
+  "targetH": 560,
+  "variants": [
+   {
+    "fmt": "webp",
+    "q": 95,
+    "bytes": 117446,
+    "ratio": 18.1
+   },
+   {
+    "fmt": "webp",
+    "q": 90,
+    "bytes": 94594,
+    "ratio": 22.4
+   },
+   {
+    "fmt": "webp",
+    "q": 85,
+    "bytes": 78778,
+    "ratio": 26.9
+   },
+   {
+    "fmt": "webp",
+    "q": 80,
+    "bytes": 69982,
+    "ratio": 30.3
+   },
+   {
+    "fmt": "webp",
+    "q": 75,
+    "bytes": 62342,
+    "ratio": 34
+   },
+   {
+    "fmt": "webp",
+    "q": 70,
+    "bytes": 60024,
+    "ratio": 35.3
+   },
+   {
+    "fmt": "webp-lossless",
+    "q": "ll",
+    "bytes": 300516,
+    "ratio": 7.1
+   },
+   {
+    "fmt": "avif",
+    "q": 70,
+    "bytes": 56846,
+    "ratio": 37.3
+   },
+   {
+    "fmt": "avif",
+    "q": 60,
+    "bytes": 43148,
+    "ratio": 49.1
+   },
+   {
+    "fmt": "avif",
+    "q": 50,
+    "bytes": 31037,
+    "ratio": 68.3
+   },
+   {
+    "fmt": "avif",
+    "q": 40,
+    "bytes": 21901,
+    "ratio": 96.8
+   },
+   {
+    "fmt": "avif",
+    "q": 32,
+    "bytes": 16748,
+    "ratio": 126.6
+   },
+   {
+    "fmt": "png",
+    "q": null,
+    "bytes": 513179,
+    "ratio": 4.1
+   },
+   {
+    "fmt": "png-palette",
+    "q": 90,
+    "bytes": 125572,
+    "ratio": 16.9
+   }
+  ]
+ },
+ {
+  "path": "assets/cards/joker.png",
+  "originBytes": 3360765,
+  "originW": 1024,
+  "originH": 1536,
+  "targetW": 330,
+  "targetH": 495,
+  "variants": [
+   {
+    "fmt": "webp",
+    "q": 95,
+    "bytes": 76374,
+    "ratio": 44
+   },
+   {
+    "fmt": "webp",
+    "q": 90,
+    "bytes": 55496,
+    "ratio": 60.6
+   },
+   {
+    "fmt": "webp",
+    "q": 85,
+    "bytes": 41810,
+    "ratio": 80.4
+   },
+   {
+    "fmt": "webp",
+    "q": 80,
+    "bytes": 32654,
+    "ratio": 102.9
+   },
+   {
+    "fmt": "webp",
+    "q": 75,
+    "bytes": 25956,
+    "ratio": 129.5
+   },
+   {
+    "fmt": "webp",
+    "q": 70,
+    "bytes": 23916,
+    "ratio": 140.5
+   },
+   {
+    "fmt": "webp-lossless",
+    "q": "ll",
+    "bytes": 219270,
+    "ratio": 15.3
+   },
+   {
+    "fmt": "avif",
+    "q": 70,
+    "bytes": 33194,
+    "ratio": 101.2
+   },
+   {
+    "fmt": "avif",
+    "q": 60,
+    "bytes": 22828,
+    "ratio": 147.2
+   },
+   {
+    "fmt": "avif",
+    "q": 50,
+    "bytes": 14851,
+    "ratio": 226.3
+   },
+   {
+    "fmt": "avif",
+    "q": 40,
+    "bytes": 9776,
+    "ratio": 343.8
+   },
+   {
+    "fmt": "avif",
+    "q": 32,
+    "bytes": 7308,
+    "ratio": 459.9
+   },
+   {
+    "fmt": "png",
+    "q": null,
+    "bytes": 359640,
+    "ratio": 9.3
+   },
+   {
+    "fmt": "png-palette",
+    "q": 90,
+    "bytes": 114187,
+    "ratio": 29.4
+   }
+  ]
+ },
+ {
+  "path": "assets/backgrounds/bg_01_tavern_v1.png",
+  "originBytes": 1516878,
+  "originW": 1672,
+  "originH": 941,
+  "targetW": 1672,
+  "targetH": 941,
+  "variants": [
+   {
+    "fmt": "webp",
+    "q": 95,
+    "bytes": 215374,
+    "ratio": 7
+   },
+   {
+    "fmt": "webp",
+    "q": 90,
+    "bytes": 131582,
+    "ratio": 11.5
+   },
+   {
+    "fmt": "webp",
+    "q": 85,
+    "bytes": 86818,
+    "ratio": 17.5
+   },
+   {
+    "fmt": "webp",
+    "q": 80,
+    "bytes": 64098,
+    "ratio": 23.7
+   },
+   {
+    "fmt": "webp",
+    "q": 75,
+    "bytes": 47980,
+    "ratio": 31.6
+   },
+   {
+    "fmt": "webp",
+    "q": 70,
+    "bytes": 44856,
+    "ratio": 33.8
+   },
+   {
+    "fmt": "webp-lossless",
+    "q": "ll",
+    "bytes": 1132628,
+    "ratio": 1.3
+   },
+   {
+    "fmt": "avif",
+    "q": 70,
+    "bytes": 73950,
+    "ratio": 20.5
+   },
+   {
+    "fmt": "avif",
+    "q": 60,
+    "bytes": 56445,
+    "ratio": 26.9
+   },
+   {
+    "fmt": "avif",
+    "q": 50,
+    "bytes": 41972,
+    "ratio": 36.1
+   },
+   {
+    "fmt": "avif",
+    "q": 40,
+    "bytes": 27199,
+    "ratio": 55.8
+   },
+   {
+    "fmt": "avif",
+    "q": 32,
+    "bytes": 18846,
+    "ratio": 80.5
+   },
+   {
+    "fmt": "png",
+    "q": null,
+    "bytes": 1913297,
+    "ratio": 0.8
+   },
+   {
+    "fmt": "png-palette",
+    "q": 90,
+    "bytes": 410478,
+    "ratio": 3.7
+   }
+  ]
+ },
+ {
+  "path": "assets/ui/room_code_plaque.png",
+  "originBytes": 1907022,
+  "originW": 1942,
+  "originH": 809,
+  "targetW": 640,
+  "targetH": 267,
+  "variants": [
+   {
+    "fmt": "webp",
+    "q": 95,
+    "bytes": 63306,
+    "ratio": 30.1
+   },
+   {
+    "fmt": "webp",
+    "q": 90,
+    "bytes": 50994,
+    "ratio": 37.4
+   },
+   {
+    "fmt": "webp",
+    "q": 85,
+    "bytes": 42670,
+    "ratio": 44.7
+   },
+   {
+    "fmt": "webp",
+    "q": 80,
+    "bytes": 36640,
+    "ratio": 52
+   },
+   {
+    "fmt": "webp",
+    "q": 75,
+    "bytes": 32152,
+    "ratio": 59.3
+   },
+   {
+    "fmt": "webp",
+    "q": 70,
+    "bytes": 30798,
+    "ratio": 61.9
+   },
+   {
+    "fmt": "webp-lossless",
+    "q": "ll",
+    "bytes": 156214,
+    "ratio": 12.2
+   },
+   {
+    "fmt": "avif",
+    "q": 70,
+    "bytes": 27369,
+    "ratio": 69.7
+   },
+   {
+    "fmt": "avif",
+    "q": 60,
+    "bytes": 20397,
+    "ratio": 93.5
+   },
+   {
+    "fmt": "avif",
+    "q": 50,
+    "bytes": 14317,
+    "ratio": 133.2
+   },
+   {
+    "fmt": "avif",
+    "q": 40,
+    "bytes": 9861,
+    "ratio": 193.4
+   },
+   {
+    "fmt": "avif",
+    "q": 32,
+    "bytes": 7411,
+    "ratio": 257.3
+   },
+   {
+    "fmt": "png",
+    "q": null,
+    "bytes": 257188,
+    "ratio": 7.4
+   },
+   {
+    "fmt": "png-palette",
+    "q": 90,
+    "bytes": 68510,
+    "ratio": 27.8
+   }
+  ]
+ },
+ {
+  "path": "assets/items/spyglass.png",
+  "originBytes": 1880734,
+  "originW": 1536,
+  "originH": 1024,
+  "targetW": 200,
+  "targetH": 133,
+  "variants": [
+   {
+    "fmt": "webp",
+    "q": 95,
+    "bytes": 11830,
+    "ratio": 159
+   },
+   {
+    "fmt": "webp",
+    "q": 90,
+    "bytes": 10308,
+    "ratio": 182.5
+   },
+   {
+    "fmt": "webp",
+    "q": 85,
+    "bytes": 9166,
+    "ratio": 205.2
+   },
+   {
+    "fmt": "webp",
+    "q": 80,
+    "bytes": 8364,
+    "ratio": 224.9
+   },
+   {
+    "fmt": "webp",
+    "q": 75,
+    "bytes": 7692,
+    "ratio": 244.5
+   },
+   {
+    "fmt": "webp",
+    "q": 70,
+    "bytes": 7480,
+    "ratio": 251.4
+   },
+   {
+    "fmt": "webp-lossless",
+    "q": "ll",
+    "bytes": 21760,
+    "ratio": 86.4
+   },
+   {
+    "fmt": "avif",
+    "q": 70,
+    "bytes": 6495,
+    "ratio": 289.6
+   },
+   {
+    "fmt": "avif",
+    "q": 60,
+    "bytes": 5280,
+    "ratio": 356.2
+   },
+   {
+    "fmt": "avif",
+    "q": 50,
+    "bytes": 4089,
+    "ratio": 459.9
+   },
+   {
+    "fmt": "avif",
+    "q": 40,
+    "bytes": 3254,
+    "ratio": 578
+   },
+   {
+    "fmt": "avif",
+    "q": 32,
+    "bytes": 2682,
+    "ratio": 701.2
+   },
+   {
+    "fmt": "png",
+    "q": null,
+    "bytes": 31108,
+    "ratio": 60.5
+   },
+   {
+    "fmt": "png-palette",
+    "q": 90,
+    "bytes": 10086,
+    "ratio": 186.5
+   }
+  ]
+ }
+]

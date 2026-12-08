@@ -1,0 +1,1565 @@
+{
+ "summary": {
+  "count": 46,
+  "totalBytes": 91981973,
+  "duplicates": [],
+  "unreferenced": [],
+  "allSameMegapixels": [
+   1.57
+  ]
+ },
+ "rows": [
+  {
+   "path": "assets/backgrounds/bg_01_tavern_v1.png",
+   "bytes": 1516878,
+   "w": 1672,
+   "h": 941,
+   "megapixels": 1.57,
+   "format": "png",
+   "alpha": false,
+   "trimBox": null,
+   "kind": "background",
+   "display": "body / .app-shell / 错误页 cover 全屏",
+   "dpr": 2,
+   "targetW": null,
+   "targetH": null,
+   "refs": [
+    {
+     "file": "apps/web/src/styles.css",
+     "line": 4
+    },
+    {
+     "file": "apps/web/src/styles.css",
+     "line": 8
+    },
+    {
+     "file": "apps/web/src/styles.css",
+     "line": 257
+    }
+   ],
+   "sha": "d5fa954860ca6cde"
+  },
+  {
+   "path": "assets/backgrounds/bg_lobby.png",
+   "bytes": 1493879,
+   "w": 1672,
+   "h": 941,
+   "megapixels": 1.57,
+   "format": "png",
+   "alpha": false,
+   "trimBox": null,
+   "kind": "background",
+   "display": ".app-shell--lobby cover 全屏",
+   "dpr": 2,
+   "targetW": null,
+   "targetH": null,
+   "refs": [
+    {
+     "file": "apps/web/src/styles.css",
+     "line": 9
+    }
+   ],
+   "sha": "25e199eacf7526a5"
+  },
+  {
+   "path": "assets/backgrounds/bg_victory.png",
+   "bytes": 1628943,
+   "w": 1672,
+   "h": 941,
+   "megapixels": 1.57,
+   "format": "png",
+   "alpha": false,
+   "trimBox": null,
+   "kind": "background",
+   "display": ".app-shell--victory cover 全屏",
+   "dpr": 2,
+   "targetW": null,
+   "targetH": null,
+   "refs": [
+    {
+     "file": "apps/web/src/styles.css",
+     "line": 260
+    }
+   ],
+   "sha": "fe00045846c27992"
+  },
+  {
+   "path": "assets/cards/card_back.png",
+   "bytes": 2759792,
+   "w": 1024,
+   "h": 1536,
+   "megapixels": 1.57,
+   "format": "png",
+   "alpha": false,
+   "trimBox": null,
+   "kind": "card",
+   "display": "牌背 76×118 CSS（牌堆/发牌动画/reveal 背面）",
+   "dpr": 3,
+   "targetW": 330,
+   "targetH": 500,
+   "refs": [
+    {
+     "file": "apps/web/src/styles.css",
+     "line": 152
+    },
+    {
+     "file": "apps/web/src/styles.css",
+     "line": 299
+    },
+    {
+     "file": "apps/web/src/styles.css",
+     "line": 315
+    }
+   ],
+   "sha": "40787c4157d268c5"
+  },
+  {
+   "path": "assets/cards/joker.png",
+   "bytes": 3360765,
+   "w": 1024,
+   "h": 1536,
+   "megapixels": 1.57,
+   "format": "png",
+   "alpha": false,
+   "trimBox": null,
+   "kind": "card",
+   "display": "Joker 牌面物件 cover 76×118",
+   "dpr": 3,
+   "targetW": 330,
+   "targetH": 500,
+   "refs": [
+    {
+     "file": "apps/web/src/screens/GameScreen.tsx",
+     "line": 117
+    },
+    {
+     "file": "apps/web/src/screens/GameScreen.tsx",
+     "line": 187
+    }
+   ],
+   "sha": "5499e7e2a86b0370"
+  },
+  {
+   "path": "assets/characters/bear/eliminated.png",
+   "bytes": 2837696,
+   "w": 1184,
+   "h": 1328,
+   "megapixels": 1.57,
+   "format": "png",
+   "alpha": true,
+   "trimBox": null,
+   "kind": "char_eliminated",
+   "display": "对局/结算头像 68px",
+   "dpr": 3,
+   "targetW": 288,
+   "targetH": 288,
+   "refs": [
+    {
+     "file": "apps/web/src/styles.css",
+     "line": 167
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": "dynamic"
+    },
+    {
+     "file": "apps/web/src/screens/GameScreen.tsx",
+     "line": "dynamic"
+    }
+   ],
+   "sha": "22bbb2c71ad28b73"
+  },
+  {
+   "path": "assets/characters/bear/idle.png",
+   "bytes": 2698481,
+   "w": 1230,
+   "h": 1278,
+   "megapixels": 1.57,
+   "format": "png",
+   "alpha": true,
+   "trimBox": null,
+   "kind": "char_idle",
+   "display": "选角 82px / 大厅头像 43px / 对局头像 56px",
+   "dpr": 3,
+   "targetW": 344,
+   "targetH": 344,
+   "refs": [
+    {
+     "file": "apps/web/src/art.ts",
+     "line": 6
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": 7
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": 8
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": 9
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": 10
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": 11
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": 12
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": 13
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": "dynamic"
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": "CHARACTER_ART"
+    },
+    {
+     "file": "apps/web/src/screens/GameScreen.tsx",
+     "line": "dynamic"
+    },
+    {
+     "file": "apps/web/src/screens/GameScreen.tsx",
+     "line": "CHARACTER_ART"
+    },
+    {
+     "file": "apps/web/src/screens/LobbyScreen.tsx",
+     "line": "CHARACTER_ART"
+    }
+   ],
+   "sha": "382e91f49dc1fc7b"
+  },
+  {
+   "path": "assets/characters/bear/victory.png",
+   "bytes": 2664793,
+   "w": 1219,
+   "h": 1290,
+   "megapixels": 1.57,
+   "format": "png",
+   "alpha": true,
+   "trimBox": null,
+   "kind": "char_victory",
+   "display": "结算立绘 clamp(156,30vw,244) 盒",
+   "dpr": 2,
+   "targetW": 560,
+   "targetH": 560,
+   "refs": [
+    {
+     "file": "apps/web/src/styles.css",
+     "line": 260
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": "dynamic"
+    },
+    {
+     "file": "apps/web/src/screens/GameScreen.tsx",
+     "line": "dynamic"
+    }
+   ],
+   "sha": "7967323dc0cd5c85"
+  },
+  {
+   "path": "assets/characters/cat/eliminated.png",
+   "bytes": 1933965,
+   "w": 1199,
+   "h": 1312,
+   "megapixels": 1.57,
+   "format": "png",
+   "alpha": true,
+   "trimBox": null,
+   "kind": "char_eliminated",
+   "display": "对局/结算头像 68px",
+   "dpr": 3,
+   "targetW": 288,
+   "targetH": 288,
+   "refs": [
+    {
+     "file": "apps/web/src/styles.css",
+     "line": 167
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": "dynamic"
+    },
+    {
+     "file": "apps/web/src/screens/GameScreen.tsx",
+     "line": "dynamic"
+    }
+   ],
+   "sha": "3cce71c95d3233b9"
+  },
+  {
+   "path": "assets/characters/cat/idle.png",
+   "bytes": 1915471,
+   "w": 1206,
+   "h": 1305,
+   "megapixels": 1.57,
+   "format": "png",
+   "alpha": true,
+   "trimBox": null,
+   "kind": "char_idle",
+   "display": "选角 82px / 大厅头像 43px / 对局头像 56px",
+   "dpr": 3,
+   "targetW": 344,
+   "targetH": 344,
+   "refs": [
+    {
+     "file": "apps/web/src/art.ts",
+     "line": 6
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": 7
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": 8
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": 9
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": 10
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": 11
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": 12
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": 13
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": "dynamic"
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": "CHARACTER_ART"
+    },
+    {
+     "file": "apps/web/src/screens/GameScreen.tsx",
+     "line": "dynamic"
+    },
+    {
+     "file": "apps/web/src/screens/GameScreen.tsx",
+     "line": "CHARACTER_ART"
+    },
+    {
+     "file": "apps/web/src/screens/LobbyScreen.tsx",
+     "line": "CHARACTER_ART"
+    }
+   ],
+   "sha": "9c10f5785e586f7c"
+  },
+  {
+   "path": "assets/characters/cat/victory.png",
+   "bytes": 2119963,
+   "w": 1199,
+   "h": 1312,
+   "megapixels": 1.57,
+   "format": "png",
+   "alpha": true,
+   "trimBox": null,
+   "kind": "char_victory",
+   "display": "结算立绘 clamp(156,30vw,244) 盒",
+   "dpr": 2,
+   "targetW": 560,
+   "targetH": 560,
+   "refs": [
+    {
+     "file": "apps/web/src/styles.css",
+     "line": 260
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": "dynamic"
+    },
+    {
+     "file": "apps/web/src/screens/GameScreen.tsx",
+     "line": "dynamic"
+    }
+   ],
+   "sha": "f5970306af9358fd"
+  },
+  {
+   "path": "assets/characters/fox/eliminated.png",
+   "bytes": 1759020,
+   "w": 1310,
+   "h": 1200,
+   "megapixels": 1.57,
+   "format": "png",
+   "alpha": true,
+   "trimBox": null,
+   "kind": "char_eliminated",
+   "display": "对局/结算头像 68px",
+   "dpr": 3,
+   "targetW": 288,
+   "targetH": 288,
+   "refs": [
+    {
+     "file": "apps/web/src/styles.css",
+     "line": 167
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": "dynamic"
+    },
+    {
+     "file": "apps/web/src/screens/GameScreen.tsx",
+     "line": "dynamic"
+    }
+   ],
+   "sha": "3e1287e7265ab298"
+  },
+  {
+   "path": "assets/characters/fox/idle.png",
+   "bytes": 1845432,
+   "w": 1312,
+   "h": 1199,
+   "megapixels": 1.57,
+   "format": "png",
+   "alpha": true,
+   "trimBox": null,
+   "kind": "char_idle",
+   "display": "选角 82px / 大厅头像 43px / 对局头像 56px",
+   "dpr": 3,
+   "targetW": 344,
+   "targetH": 344,
+   "refs": [
+    {
+     "file": "apps/web/src/art.ts",
+     "line": 6
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": 7
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": 8
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": 9
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": 10
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": 11
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": 12
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": 13
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": "dynamic"
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": "CHARACTER_ART"
+    },
+    {
+     "file": "apps/web/src/screens/GameScreen.tsx",
+     "line": "dynamic"
+    },
+    {
+     "file": "apps/web/src/screens/GameScreen.tsx",
+     "line": "CHARACTER_ART"
+    },
+    {
+     "file": "apps/web/src/screens/LobbyScreen.tsx",
+     "line": "CHARACTER_ART"
+    }
+   ],
+   "sha": "1ffcb9b4a4554fe7"
+  },
+  {
+   "path": "assets/characters/fox/victory.png",
+   "bytes": 2206543,
+   "w": 1254,
+   "h": 1254,
+   "megapixels": 1.57,
+   "format": "png",
+   "alpha": true,
+   "trimBox": null,
+   "kind": "char_victory",
+   "display": "结算立绘 clamp(156,30vw,244) 盒",
+   "dpr": 2,
+   "targetW": 560,
+   "targetH": 560,
+   "refs": [
+    {
+     "file": "apps/web/src/styles.css",
+     "line": 260
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": "dynamic"
+    },
+    {
+     "file": "apps/web/src/screens/GameScreen.tsx",
+     "line": "dynamic"
+    }
+   ],
+   "sha": "e41dec882d29ea03"
+  },
+  {
+   "path": "assets/characters/frog/eliminated.png",
+   "bytes": 2456992,
+   "w": 1306,
+   "h": 1204,
+   "megapixels": 1.57,
+   "format": "png",
+   "alpha": true,
+   "trimBox": null,
+   "kind": "char_eliminated",
+   "display": "对局/结算头像 68px",
+   "dpr": 3,
+   "targetW": 288,
+   "targetH": 288,
+   "refs": [
+    {
+     "file": "apps/web/src/styles.css",
+     "line": 167
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": "dynamic"
+    },
+    {
+     "file": "apps/web/src/screens/GameScreen.tsx",
+     "line": "dynamic"
+    }
+   ],
+   "sha": "09f5e31086f9a6db"
+  },
+  {
+   "path": "assets/characters/frog/idle.png",
+   "bytes": 2556039,
+   "w": 1312,
+   "h": 1199,
+   "megapixels": 1.57,
+   "format": "png",
+   "alpha": true,
+   "trimBox": null,
+   "kind": "char_idle",
+   "display": "选角 82px / 大厅头像 43px / 对局头像 56px",
+   "dpr": 3,
+   "targetW": 344,
+   "targetH": 344,
+   "refs": [
+    {
+     "file": "apps/web/src/art.ts",
+     "line": 6
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": 7
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": 8
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": 9
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": 10
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": 11
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": 12
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": 13
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": "dynamic"
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": "CHARACTER_ART"
+    },
+    {
+     "file": "apps/web/src/screens/GameScreen.tsx",
+     "line": "dynamic"
+    },
+    {
+     "file": "apps/web/src/screens/GameScreen.tsx",
+     "line": "CHARACTER_ART"
+    },
+    {
+     "file": "apps/web/src/screens/LobbyScreen.tsx",
+     "line": "CHARACTER_ART"
+    }
+   ],
+   "sha": "0c63c11190b461f4"
+  },
+  {
+   "path": "assets/characters/frog/victory.png",
+   "bytes": 2657437,
+   "w": 1312,
+   "h": 1199,
+   "megapixels": 1.57,
+   "format": "png",
+   "alpha": true,
+   "trimBox": null,
+   "kind": "char_victory",
+   "display": "结算立绘 clamp(156,30vw,244) 盒",
+   "dpr": 2,
+   "targetW": 560,
+   "targetH": 560,
+   "refs": [
+    {
+     "file": "apps/web/src/styles.css",
+     "line": 260
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": "dynamic"
+    },
+    {
+     "file": "apps/web/src/screens/GameScreen.tsx",
+     "line": "dynamic"
+    }
+   ],
+   "sha": "b710dd0c985d9428"
+  },
+  {
+   "path": "assets/characters/panda/eliminated.png",
+   "bytes": 2206193,
+   "w": 1314,
+   "h": 1197,
+   "megapixels": 1.57,
+   "format": "png",
+   "alpha": true,
+   "trimBox": null,
+   "kind": "char_eliminated",
+   "display": "对局/结算头像 68px",
+   "dpr": 3,
+   "targetW": 288,
+   "targetH": 288,
+   "refs": [
+    {
+     "file": "apps/web/src/styles.css",
+     "line": 167
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": "dynamic"
+    },
+    {
+     "file": "apps/web/src/screens/GameScreen.tsx",
+     "line": "dynamic"
+    }
+   ],
+   "sha": "8bd02595e78a7a61"
+  },
+  {
+   "path": "assets/characters/panda/idle.png",
+   "bytes": 2171435,
+   "w": 1312,
+   "h": 1199,
+   "megapixels": 1.57,
+   "format": "png",
+   "alpha": true,
+   "trimBox": null,
+   "kind": "char_idle",
+   "display": "选角 82px / 大厅头像 43px / 对局头像 56px",
+   "dpr": 3,
+   "targetW": 344,
+   "targetH": 344,
+   "refs": [
+    {
+     "file": "apps/web/src/art.ts",
+     "line": 6
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": 7
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": 8
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": 9
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": 10
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": 11
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": 12
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": 13
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": "dynamic"
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": "CHARACTER_ART"
+    },
+    {
+     "file": "apps/web/src/screens/GameScreen.tsx",
+     "line": "dynamic"
+    },
+    {
+     "file": "apps/web/src/screens/GameScreen.tsx",
+     "line": "CHARACTER_ART"
+    },
+    {
+     "file": "apps/web/src/screens/LobbyScreen.tsx",
+     "line": "CHARACTER_ART"
+    }
+   ],
+   "sha": "ef4c494a7224b520"
+  },
+  {
+   "path": "assets/characters/panda/victory.png",
+   "bytes": 2575961,
+   "w": 1230,
+   "h": 1278,
+   "megapixels": 1.57,
+   "format": "png",
+   "alpha": true,
+   "trimBox": null,
+   "kind": "char_victory",
+   "display": "结算立绘 clamp(156,30vw,244) 盒",
+   "dpr": 2,
+   "targetW": 560,
+   "targetH": 560,
+   "refs": [
+    {
+     "file": "apps/web/src/styles.css",
+     "line": 260
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": "dynamic"
+    },
+    {
+     "file": "apps/web/src/screens/GameScreen.tsx",
+     "line": "dynamic"
+    }
+   ],
+   "sha": "d5206faf6c49e7cb"
+  },
+  {
+   "path": "assets/characters/rabbit/eliminated.png",
+   "bytes": 2151753,
+   "w": 1237,
+   "h": 1272,
+   "megapixels": 1.57,
+   "format": "png",
+   "alpha": true,
+   "trimBox": null,
+   "kind": "char_eliminated",
+   "display": "对局/结算头像 68px",
+   "dpr": 3,
+   "targetW": 288,
+   "targetH": 288,
+   "refs": [
+    {
+     "file": "apps/web/src/styles.css",
+     "line": 167
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": "dynamic"
+    },
+    {
+     "file": "apps/web/src/screens/GameScreen.tsx",
+     "line": "dynamic"
+    }
+   ],
+   "sha": "ae9f2662628c1adf"
+  },
+  {
+   "path": "assets/characters/rabbit/idle.png",
+   "bytes": 1738389,
+   "w": 1234,
+   "h": 1274,
+   "megapixels": 1.57,
+   "format": "png",
+   "alpha": true,
+   "trimBox": null,
+   "kind": "char_idle",
+   "display": "选角 82px / 大厅头像 43px / 对局头像 56px",
+   "dpr": 3,
+   "targetW": 344,
+   "targetH": 344,
+   "refs": [
+    {
+     "file": "apps/web/src/art.ts",
+     "line": 6
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": 7
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": 8
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": 9
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": 10
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": 11
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": 12
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": 13
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": "dynamic"
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": "CHARACTER_ART"
+    },
+    {
+     "file": "apps/web/src/screens/GameScreen.tsx",
+     "line": "dynamic"
+    },
+    {
+     "file": "apps/web/src/screens/GameScreen.tsx",
+     "line": "CHARACTER_ART"
+    },
+    {
+     "file": "apps/web/src/screens/LobbyScreen.tsx",
+     "line": "CHARACTER_ART"
+    }
+   ],
+   "sha": "3dab3260f143616d"
+  },
+  {
+   "path": "assets/characters/rabbit/victory.png",
+   "bytes": 1924174,
+   "w": 1225,
+   "h": 1284,
+   "megapixels": 1.57,
+   "format": "png",
+   "alpha": true,
+   "trimBox": null,
+   "kind": "char_victory",
+   "display": "结算立绘 clamp(156,30vw,244) 盒",
+   "dpr": 2,
+   "targetW": 560,
+   "targetH": 560,
+   "refs": [
+    {
+     "file": "apps/web/src/styles.css",
+     "line": 260
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": "dynamic"
+    },
+    {
+     "file": "apps/web/src/screens/GameScreen.tsx",
+     "line": "dynamic"
+    }
+   ],
+   "sha": "1ce6a902c5fe1297"
+  },
+  {
+   "path": "assets/characters/raccoon/eliminated.png",
+   "bytes": 2202774,
+   "w": 1230,
+   "h": 1278,
+   "megapixels": 1.57,
+   "format": "png",
+   "alpha": true,
+   "trimBox": null,
+   "kind": "char_eliminated",
+   "display": "对局/结算头像 68px",
+   "dpr": 3,
+   "targetW": 288,
+   "targetH": 288,
+   "refs": [
+    {
+     "file": "apps/web/src/styles.css",
+     "line": 167
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": "dynamic"
+    },
+    {
+     "file": "apps/web/src/screens/GameScreen.tsx",
+     "line": "dynamic"
+    }
+   ],
+   "sha": "46c4e96d9a3be35e"
+  },
+  {
+   "path": "assets/characters/raccoon/idle.png",
+   "bytes": 2061267,
+   "w": 1230,
+   "h": 1278,
+   "megapixels": 1.57,
+   "format": "png",
+   "alpha": true,
+   "trimBox": null,
+   "kind": "char_idle",
+   "display": "选角 82px / 大厅头像 43px / 对局头像 56px",
+   "dpr": 3,
+   "targetW": 344,
+   "targetH": 344,
+   "refs": [
+    {
+     "file": "apps/web/src/art.ts",
+     "line": 6
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": 7
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": 8
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": 9
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": 10
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": 11
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": 12
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": 13
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": "dynamic"
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": "CHARACTER_ART"
+    },
+    {
+     "file": "apps/web/src/screens/GameScreen.tsx",
+     "line": "dynamic"
+    },
+    {
+     "file": "apps/web/src/screens/GameScreen.tsx",
+     "line": "CHARACTER_ART"
+    },
+    {
+     "file": "apps/web/src/screens/LobbyScreen.tsx",
+     "line": "CHARACTER_ART"
+    }
+   ],
+   "sha": "aa7bdc6e18c135b4"
+  },
+  {
+   "path": "assets/characters/raccoon/victory.png",
+   "bytes": 2277933,
+   "w": 1214,
+   "h": 1295,
+   "megapixels": 1.57,
+   "format": "png",
+   "alpha": true,
+   "trimBox": null,
+   "kind": "char_victory",
+   "display": "结算立绘 clamp(156,30vw,244) 盒",
+   "dpr": 2,
+   "targetW": 560,
+   "targetH": 560,
+   "refs": [
+    {
+     "file": "apps/web/src/styles.css",
+     "line": 260
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": "dynamic"
+    },
+    {
+     "file": "apps/web/src/screens/GameScreen.tsx",
+     "line": "dynamic"
+    }
+   ],
+   "sha": "e4ae0662888c6339"
+  },
+  {
+   "path": "assets/characters/wolf/eliminated.png",
+   "bytes": 2010918,
+   "w": 1254,
+   "h": 1254,
+   "megapixels": 1.57,
+   "format": "png",
+   "alpha": true,
+   "trimBox": null,
+   "kind": "char_eliminated",
+   "display": "对局/结算头像 68px",
+   "dpr": 3,
+   "targetW": 288,
+   "targetH": 288,
+   "refs": [
+    {
+     "file": "apps/web/src/styles.css",
+     "line": 167
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": "dynamic"
+    },
+    {
+     "file": "apps/web/src/screens/GameScreen.tsx",
+     "line": "dynamic"
+    }
+   ],
+   "sha": "9480c89491c852fd"
+  },
+  {
+   "path": "assets/characters/wolf/idle.png",
+   "bytes": 1998590,
+   "w": 1240,
+   "h": 1269,
+   "megapixels": 1.57,
+   "format": "png",
+   "alpha": true,
+   "trimBox": null,
+   "kind": "char_idle",
+   "display": "选角 82px / 大厅头像 43px / 对局头像 56px",
+   "dpr": 3,
+   "targetW": 344,
+   "targetH": 344,
+   "refs": [
+    {
+     "file": "apps/web/src/art.ts",
+     "line": 6
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": 7
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": 8
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": 9
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": 10
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": 11
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": 12
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": 13
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": "dynamic"
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": "CHARACTER_ART"
+    },
+    {
+     "file": "apps/web/src/screens/GameScreen.tsx",
+     "line": "dynamic"
+    },
+    {
+     "file": "apps/web/src/screens/GameScreen.tsx",
+     "line": "CHARACTER_ART"
+    },
+    {
+     "file": "apps/web/src/screens/LobbyScreen.tsx",
+     "line": "CHARACTER_ART"
+    }
+   ],
+   "sha": "61ec3482b7c16f8c"
+  },
+  {
+   "path": "assets/characters/wolf/victory.png",
+   "bytes": 1971518,
+   "w": 1254,
+   "h": 1254,
+   "megapixels": 1.57,
+   "format": "png",
+   "alpha": true,
+   "trimBox": null,
+   "kind": "char_victory",
+   "display": "结算立绘 clamp(156,30vw,244) 盒",
+   "dpr": 2,
+   "targetW": 560,
+   "targetH": 560,
+   "refs": [
+    {
+     "file": "apps/web/src/styles.css",
+     "line": 260
+    },
+    {
+     "file": "apps/web/src/art.ts",
+     "line": "dynamic"
+    },
+    {
+     "file": "apps/web/src/screens/GameScreen.tsx",
+     "line": "dynamic"
+    }
+   ],
+   "sha": "bafde5ea020f27cf"
+  },
+  {
+   "path": "assets/cinematics/muzzle_flash_smoke_v1.png",
+   "bytes": 1581502,
+   "w": 1536,
+   "h": 1024,
+   "megapixels": 1.57,
+   "format": "png",
+   "alpha": true,
+   "trimBox": null,
+   "kind": "cinematic",
+   "display": "枪口闪光 38%×48% of 470",
+   "dpr": 2,
+   "targetW": 420,
+   "targetH": 420,
+   "refs": [
+    {
+     "file": "apps/web/src/art.ts",
+     "line": 63
+    }
+   ],
+   "sha": "37dd5f1de08628a2"
+  },
+  {
+   "path": "assets/cinematics/revolver_side_v1.png",
+   "bytes": 1146032,
+   "w": 1774,
+   "h": 887,
+   "megapixels": 1.57,
+   "format": "png",
+   "alpha": true,
+   "trimBox": null,
+   "kind": "cinematic",
+   "display": ".revolver-stage ≤470×235 CSS",
+   "dpr": 2,
+   "targetW": 1100,
+   "targetH": 1100,
+   "refs": [
+    {
+     "file": "apps/web/src/art.ts",
+     "line": 62
+    }
+   ],
+   "sha": "533da2ae05be1eb2"
+  },
+  {
+   "path": "assets/effects/challenge_burst.png",
+   "bytes": 2069063,
+   "w": 1536,
+   "h": 1024,
+   "megapixels": 1.57,
+   "format": "png",
+   "alpha": true,
+   "trimBox": null,
+   "kind": "effect",
+   "display": "质疑结果 156% 容器内 contain（约 243×162）",
+   "dpr": 2,
+   "targetW": 520,
+   "targetH": 520,
+   "refs": [
+    {
+     "file": "apps/web/src/screens/GameScreen.tsx",
+     "line": 130
+    }
+   ],
+   "sha": "94e3a5cb316dea38"
+  },
+  {
+   "path": "assets/effects/victory_particles.png",
+   "bytes": 2111811,
+   "w": 1536,
+   "h": 1024,
+   "megapixels": 1.57,
+   "format": "png",
+   "alpha": true,
+   "trimBox": null,
+   "kind": "effect",
+   "display": "胜者光环 ≤280px 圆",
+   "dpr": 2,
+   "targetW": 600,
+   "targetH": 600,
+   "refs": [
+    {
+     "file": "apps/web/src/styles.css",
+     "line": 359
+    },
+    {
+     "file": "apps/web/src/screens/GameScreen.tsx",
+     "line": 136
+    }
+   ],
+   "sha": "6c1f95f7d5159654"
+  },
+  {
+   "path": "assets/items/pocket_watch.png",
+   "bytes": 1761907,
+   "w": 1312,
+   "h": 1199,
+   "megapixels": 1.57,
+   "format": "png",
+   "alpha": true,
+   "trimBox": null,
+   "kind": "item",
+   "display": "道具图标 58px",
+   "dpr": 3,
+   "targetW": 200,
+   "targetH": 200,
+   "refs": [
+    {
+     "file": "apps/web/src/art.ts",
+     "line": 58
+    }
+   ],
+   "sha": "488c8f2053c3c097"
+  },
+  {
+   "path": "assets/items/spyglass.png",
+   "bytes": 1880734,
+   "w": 1536,
+   "h": 1024,
+   "megapixels": 1.57,
+   "format": "png",
+   "alpha": true,
+   "trimBox": null,
+   "kind": "item",
+   "display": "道具图标 58px",
+   "dpr": 3,
+   "targetW": 200,
+   "targetH": 200,
+   "refs": [
+    {
+     "file": "apps/web/src/art.ts",
+     "line": 54
+    }
+   ],
+   "sha": "ca992794ae77e56d"
+  },
+  {
+   "path": "assets/items/swap_glove.png",
+   "bytes": 1600743,
+   "w": 1254,
+   "h": 1254,
+   "megapixels": 1.57,
+   "format": "png",
+   "alpha": true,
+   "trimBox": null,
+   "kind": "item",
+   "display": "道具图标 58px",
+   "dpr": 3,
+   "targetW": 200,
+   "targetH": 200,
+   "refs": [
+    {
+     "file": "apps/web/src/art.ts",
+     "line": 55
+    }
+   ],
+   "sha": "6f4d925de2858128"
+  },
+  {
+   "path": "assets/items/wax_seal.png",
+   "bytes": 1340806,
+   "w": 1221,
+   "h": 1289,
+   "megapixels": 1.57,
+   "format": "png",
+   "alpha": true,
+   "trimBox": null,
+   "kind": "item",
+   "display": "道具图标 58px",
+   "dpr": 3,
+   "targetW": 200,
+   "targetH": 200,
+   "refs": [
+    {
+     "file": "apps/web/src/art.ts",
+     "line": 56
+    }
+   ],
+   "sha": "2387da34cbd2c4ef"
+  },
+  {
+   "path": "assets/items/wooden_mug.png",
+   "bytes": 1899503,
+   "w": 1254,
+   "h": 1254,
+   "megapixels": 1.57,
+   "format": "png",
+   "alpha": true,
+   "trimBox": null,
+   "kind": "item",
+   "display": "道具图标 58px",
+   "dpr": 3,
+   "targetW": 200,
+   "targetH": 200,
+   "refs": [
+    {
+     "file": "apps/web/src/art.ts",
+     "line": 57
+    }
+   ],
+   "sha": "62937728e08f29e7"
+  },
+  {
+   "path": "assets/textures/dark_walnut_table.png",
+   "bytes": 2047903,
+   "w": 1254,
+   "h": 1254,
+   "megapixels": 1.57,
+   "format": "png",
+   "alpha": false,
+   "trimBox": null,
+   "kind": "texture",
+   "display": "桌面平铺 background-size 360–420px",
+   "dpr": 2,
+   "targetW": 800,
+   "targetH": 800,
+   "refs": [
+    {
+     "file": "apps/web/src/styles.css",
+     "line": 152
+    },
+    {
+     "file": "apps/web/src/styles.css",
+     "line": 156
+    }
+   ],
+   "sha": "7e3b29bd78b44c5b"
+  },
+  {
+   "path": "assets/ui/challenge_button_plate.png",
+   "bytes": 1619200,
+   "w": 2098,
+   "h": 749,
+   "megapixels": 1.57,
+   "format": "png",
+   "alpha": true,
+   "trimBox": null,
+   "kind": "ui",
+   "display": "质疑按钮底板 300×60",
+   "dpr": 2,
+   "targetW": 700,
+   "targetH": 700,
+   "refs": [
+    {
+     "file": "apps/web/src/styles.css",
+     "line": 183
+    }
+   ],
+   "sha": "643c57f244a4bb0a"
+  },
+  {
+   "path": "assets/ui/game_emblem.png",
+   "bytes": 895543,
+   "w": 1672,
+   "h": 941,
+   "megapixels": 1.57,
+   "format": "png",
+   "alpha": true,
+   "trimBox": null,
+   "kind": "ui",
+   "display": ".emblem 260×144",
+   "dpr": 2,
+   "targetW": 560,
+   "targetH": 560,
+   "refs": [
+    {
+     "file": "apps/web/src/screens/HomeScreen.tsx",
+     "line": 15
+    }
+   ],
+   "sha": "af286d99d6d33030"
+  },
+  {
+   "path": "assets/ui/play_button_plate.png",
+   "bytes": 2001787,
+   "w": 2098,
+   "h": 749,
+   "megapixels": 1.57,
+   "format": "png",
+   "alpha": true,
+   "trimBox": null,
+   "kind": "ui",
+   "display": "按钮底板 300×60，background-size 100% 100%",
+   "dpr": 2,
+   "targetW": 700,
+   "targetH": 700,
+   "refs": [
+    {
+     "file": "apps/web/src/styles.css",
+     "line": 182
+    }
+   ],
+   "sha": "bfe0f9f865c202eb"
+  },
+  {
+   "path": "assets/ui/portrait_frame_active.png",
+   "bytes": 1541456,
+   "w": 1254,
+   "h": 1254,
+   "megapixels": 1.57,
+   "format": "png",
+   "alpha": true,
+   "trimBox": null,
+   "kind": "ui",
+   "display": "当前回合头像框 68px",
+   "dpr": 3,
+   "targetW": 288,
+   "targetH": 288,
+   "refs": [
+    {
+     "file": "apps/web/src/styles.css",
+     "line": 163
+    }
+   ],
+   "sha": "593aa0b5d02798f3"
+  },
+  {
+   "path": "assets/ui/portrait_frame_eliminated.png",
+   "bytes": 1663833,
+   "w": 1302,
+   "h": 1208,
+   "megapixels": 1.57,
+   "format": "png",
+   "alpha": true,
+   "trimBox": null,
+   "kind": "ui",
+   "display": "淘汰头像框 68px",
+   "dpr": 3,
+   "targetW": 288,
+   "targetH": 288,
+   "refs": [
+    {
+     "file": "apps/web/src/styles.css",
+     "line": 167
+    }
+   ],
+   "sha": "7630307b7b2550a8"
+  },
+  {
+   "path": "assets/ui/portrait_frame_final.png",
+   "bytes": 1210134,
+   "w": 1271,
+   "h": 1238,
+   "megapixels": 1.57,
+   "format": "png",
+   "alpha": true,
+   "trimBox": null,
+   "kind": "ui",
+   "display": "头像框 52–68px 盒 + 7% inset",
+   "dpr": 3,
+   "targetW": 288,
+   "targetH": 288,
+   "refs": [
+    {
+     "file": "apps/web/src/styles.css",
+     "line": 57
+    }
+   ],
+   "sha": "670990c91cf87bd6"
+  },
+  {
+   "path": "assets/ui/room_code_plaque.png",
+   "bytes": 1907022,
+   "w": 1942,
+   "h": 809,
+   "megapixels": 1.57,
+   "format": "png",
+   "alpha": true,
+   "trimBox": null,
+   "kind": "ui",
+   "display": ".room-sign 300×142",
+   "dpr": 2,
+   "targetW": 640,
+   "targetH": 640,
+   "refs": [
+    {
+     "file": "apps/web/src/styles.css",
+     "line": 39
+    }
+   ],
+   "sha": "5596b1faa19338c2"
+  }
+ ]
+}

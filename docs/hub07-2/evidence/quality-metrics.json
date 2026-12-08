@@ -1,0 +1,548 @@
+[
+ {
+  "asset": "assets/characters/wolf/idle.png",
+  "ref": "original-336x344.png",
+  "target": "336x344",
+  "variants": [
+   {
+    "psnr": 34.87,
+    "ssim": 0.9926,
+    "p95_maxerr": 14.88,
+    "maxerr": 81.4,
+    "edge_mae": 4.32,
+    "visible_mae": 3.71,
+    "alpha_mae": 0.0,
+    "edge_pixels": 6098,
+    "tag": "webp-q90",
+    "bytes": 36900
+   },
+   {
+    "psnr": 33.29,
+    "ssim": 0.9821,
+    "p95_maxerr": 17.86,
+    "maxerr": 78.4,
+    "edge_mae": 5.21,
+    "visible_mae": 4.76,
+    "alpha_mae": 0.0,
+    "edge_pixels": 6098,
+    "tag": "webp-q80",
+    "bytes": 26902
+   },
+   {
+    "psnr": 32.48,
+    "ssim": 0.9755,
+    "p95_maxerr": 19.69,
+    "maxerr": 77.4,
+    "edge_mae": 5.7,
+    "visible_mae": 5.29,
+    "alpha_mae": 0.0,
+    "edge_pixels": 6098,
+    "tag": "webp-q75",
+    "bytes": 23538
+   },
+   {
+    "psnr": 32.2,
+    "ssim": 0.973,
+    "p95_maxerr": 19.84,
+    "maxerr": 89.3,
+    "edge_mae": 5.87,
+    "visible_mae": 5.49,
+    "alpha_mae": 0.0,
+    "edge_pixels": 6098,
+    "tag": "webp-q70",
+    "bytes": 22612
+   },
+   {
+    "psnr": 34.9,
+    "ssim": 0.9807,
+    "p95_maxerr": 14.72,
+    "maxerr": 69.5,
+    "edge_mae": 4.48,
+    "visible_mae": 4.09,
+    "alpha_mae": 0.168,
+    "edge_pixels": 6098,
+    "tag": "avif-q60",
+    "bytes": 19901
+   },
+   {
+    "psnr": 32.82,
+    "ssim": 0.9681,
+    "p95_maxerr": 18.55,
+    "maxerr": 84.1,
+    "edge_mae": 5.58,
+    "visible_mae": 5.15,
+    "alpha_mae": 0.24,
+    "edge_pixels": 6098,
+    "tag": "avif-q50",
+    "bytes": 14367
+   },
+   {
+    "psnr": 30.77,
+    "ssim": 0.9483,
+    "p95_maxerr": 22.85,
+    "maxerr": 123.0,
+    "edge_mae": 7.08,
+    "visible_mae": 6.43,
+    "alpha_mae": 0.299,
+    "edge_pixels": 6098,
+    "tag": "avif-q40",
+    "bytes": 10351
+   }
+  ]
+ },
+ {
+  "asset": "assets/characters/cat/victory.png",
+  "ref": "original-512x560.png",
+  "target": "512x560",
+  "variants": [
+   {
+    "psnr": 36.31,
+    "ssim": 0.9888,
+    "p95_maxerr": 11.91,
+    "maxerr": 76.4,
+    "edge_mae": 2.81,
+    "visible_mae": 2.93,
+    "alpha_mae": 0.0,
+    "edge_pixels": 88513,
+    "tag": "webp-q90",
+    "bytes": 91768
+   },
+   {
+    "psnr": 34.61,
+    "ssim": 0.9732,
+    "p95_maxerr": 14.88,
+    "maxerr": 93.3,
+    "edge_mae": 3.67,
+    "visible_mae": 3.86,
+    "alpha_mae": 0.0,
+    "edge_pixels": 88513,
+    "tag": "webp-q80",
+    "bytes": 67440
+   },
+   {
+    "psnr": 33.59,
+    "ssim": 0.9633,
+    "p95_maxerr": 16.87,
+    "maxerr": 94.3,
+    "edge_mae": 4.12,
+    "visible_mae": 4.37,
+    "alpha_mae": 0.0,
+    "edge_pixels": 88513,
+    "tag": "webp-q75",
+    "bytes": 59924
+   },
+   {
+    "psnr": 33.31,
+    "ssim": 0.9597,
+    "p95_maxerr": 17.72,
+    "maxerr": 90.3,
+    "edge_mae": 4.28,
+    "visible_mae": 4.53,
+    "alpha_mae": 0.0,
+    "edge_pixels": 88513,
+    "tag": "webp-q70",
+    "bytes": 57978
+   },
+   {
+    "psnr": 35.98,
+    "ssim": 0.9725,
+    "p95_maxerr": 11.91,
+    "maxerr": 78.4,
+    "edge_mae": 3.33,
+    "visible_mae": 3.41,
+    "alpha_mae": 0.296,
+    "edge_pixels": 88513,
+    "tag": "avif-q60",
+    "bytes": 43148
+   },
+   {
+    "psnr": 34.01,
+    "ssim": 0.9592,
+    "p95_maxerr": 15.07,
+    "maxerr": 106.2,
+    "edge_mae": 4.07,
+    "visible_mae": 4.18,
+    "alpha_mae": 0.397,
+    "edge_pixels": 88513,
+    "tag": "avif-q50",
+    "bytes": 31037
+   },
+   {
+    "psnr": 31.94,
+    "ssim": 0.9398,
+    "p95_maxerr": 19.71,
+    "maxerr": 104.2,
+    "edge_mae": 4.99,
+    "visible_mae": 5.18,
+    "alpha_mae": 0.474,
+    "edge_pixels": 88513,
+    "tag": "avif-q40",
+    "bytes": 21901
+   }
+  ]
+ },
+ {
+  "asset": "assets/cards/joker.png",
+  "ref": "original-330x495.png",
+  "target": "330x495",
+  "variants": [
+   {
+    "psnr": 35.05,
+    "ssim": 0.9867,
+    "p95_maxerr": 14.0,
+    "maxerr": 52.0,
+    "edge_mae": 0.0,
+    "visible_mae": 3.01,
+    "alpha_mae": 0.0,
+    "edge_pixels": 0,
+    "tag": "webp-q90",
+    "bytes": 52528
+   },
+   {
+    "psnr": 33.07,
+    "ssim": 0.9645,
+    "p95_maxerr": 17.0,
+    "maxerr": 61.0,
+    "edge_mae": 0.0,
+    "visible_mae": 3.98,
+    "alpha_mae": 0.0,
+    "edge_pixels": 0,
+    "tag": "webp-q80",
+    "bytes": 30816
+   },
+   {
+    "psnr": 32.17,
+    "ssim": 0.9528,
+    "p95_maxerr": 18.0,
+    "maxerr": 58.0,
+    "edge_mae": 0.0,
+    "visible_mae": 4.43,
+    "alpha_mae": 0.0,
+    "edge_pixels": 0,
+    "tag": "webp-q75",
+    "bytes": 24472
+   },
+   {
+    "psnr": 31.87,
+    "ssim": 0.9484,
+    "p95_maxerr": 19.0,
+    "maxerr": 58.0,
+    "edge_mae": 0.0,
+    "visible_mae": 4.59,
+    "alpha_mae": 0.0,
+    "edge_pixels": 0,
+    "tag": "webp-q70",
+    "bytes": 22690
+   },
+   {
+    "psnr": 33.72,
+    "ssim": 0.9509,
+    "p95_maxerr": 14.0,
+    "maxerr": 47.0,
+    "edge_mae": 0.0,
+    "visible_mae": 3.77,
+    "alpha_mae": 0.0,
+    "edge_pixels": 0,
+    "tag": "avif-q60",
+    "bytes": 22828
+   },
+   {
+    "psnr": 31.78,
+    "ssim": 0.9263,
+    "p95_maxerr": 18.0,
+    "maxerr": 70.0,
+    "edge_mae": 0.0,
+    "visible_mae": 4.59,
+    "alpha_mae": 0.0,
+    "edge_pixels": 0,
+    "tag": "avif-q50",
+    "bytes": 14851
+   },
+   {
+    "psnr": 29.67,
+    "ssim": 0.8955,
+    "p95_maxerr": 23.0,
+    "maxerr": 83.0,
+    "edge_mae": 0.0,
+    "visible_mae": 5.64,
+    "alpha_mae": 0.0,
+    "edge_pixels": 0,
+    "tag": "avif-q40",
+    "bytes": 9776
+   }
+  ]
+ },
+ {
+  "asset": "assets/backgrounds/bg_01_tavern_v1.png",
+  "ref": "original-1672x941.png",
+  "target": "1672x941",
+  "variants": [
+   {
+    "psnr": 42.35,
+    "ssim": 0.985,
+    "p95_maxerr": 5.0,
+    "maxerr": 55.0,
+    "edge_mae": 0.0,
+    "visible_mae": 1.19,
+    "alpha_mae": 0.0,
+    "edge_pixels": 0,
+    "tag": "webp-q90",
+    "bytes": 115730
+   },
+   {
+    "psnr": 39.95,
+    "ssim": 0.9722,
+    "p95_maxerr": 7.0,
+    "maxerr": 71.0,
+    "edge_mae": 0.0,
+    "visible_mae": 1.55,
+    "alpha_mae": 0.0,
+    "edge_pixels": 0,
+    "tag": "webp-q80",
+    "bytes": 57506
+   },
+   {
+    "psnr": 39.11,
+    "ssim": 0.9657,
+    "p95_maxerr": 8.0,
+    "maxerr": 69.0,
+    "edge_mae": 0.0,
+    "visible_mae": 1.68,
+    "alpha_mae": 0.0,
+    "edge_pixels": 0,
+    "tag": "webp-q75",
+    "bytes": 43586
+   },
+   {
+    "psnr": 38.86,
+    "ssim": 0.9638,
+    "p95_maxerr": 8.0,
+    "maxerr": 74.0,
+    "edge_mae": 0.0,
+    "visible_mae": 1.73,
+    "alpha_mae": 0.0,
+    "edge_pixels": 0,
+    "tag": "webp-q70",
+    "bytes": 40510
+   },
+   {
+    "psnr": 43.45,
+    "ssim": 0.982,
+    "p95_maxerr": 5.0,
+    "maxerr": 44.0,
+    "edge_mae": 0.0,
+    "visible_mae": 1.11,
+    "alpha_mae": 0.0,
+    "edge_pixels": 0,
+    "tag": "avif-q60",
+    "bytes": 56445
+   },
+   {
+    "psnr": 42.3,
+    "ssim": 0.9776,
+    "p95_maxerr": 5.0,
+    "maxerr": 66.0,
+    "edge_mae": 0.0,
+    "visible_mae": 1.23,
+    "alpha_mae": 0.0,
+    "edge_pixels": 0,
+    "tag": "avif-q50",
+    "bytes": 41972
+   },
+   {
+    "psnr": 40.44,
+    "ssim": 0.967,
+    "p95_maxerr": 7.0,
+    "maxerr": 72.0,
+    "edge_mae": 0.0,
+    "visible_mae": 1.46,
+    "alpha_mae": 0.0,
+    "edge_pixels": 0,
+    "tag": "avif-q40",
+    "bytes": 27199
+   }
+  ]
+ },
+ {
+  "asset": "assets/ui/room_code_plaque.png",
+  "ref": "original-640x267.png",
+  "target": "640x267",
+  "variants": [
+   {
+    "psnr": 35.27,
+    "ssim": 0.9927,
+    "p95_maxerr": 13.84,
+    "maxerr": 84.3,
+    "edge_mae": 3.76,
+    "visible_mae": 3.73,
+    "alpha_mae": 0.0,
+    "edge_pixels": 36967,
+    "tag": "webp-q90",
+    "bytes": 47458
+   },
+   {
+    "psnr": 33.91,
+    "ssim": 0.9818,
+    "p95_maxerr": 15.87,
+    "maxerr": 92.9,
+    "edge_mae": 4.67,
+    "visible_mae": 4.63,
+    "alpha_mae": 0.0,
+    "edge_pixels": 36967,
+    "tag": "webp-q80",
+    "bytes": 34474
+   },
+   {
+    "psnr": 33.13,
+    "ssim": 0.9754,
+    "p95_maxerr": 17.86,
+    "maxerr": 94.3,
+    "edge_mae": 5.18,
+    "visible_mae": 5.13,
+    "alpha_mae": 0.0,
+    "edge_pixels": 36967,
+    "tag": "webp-q75",
+    "bytes": 30374
+   },
+   {
+    "psnr": 32.9,
+    "ssim": 0.973,
+    "p95_maxerr": 18.78,
+    "maxerr": 96.2,
+    "edge_mae": 5.36,
+    "visible_mae": 5.3,
+    "alpha_mae": 0.0,
+    "edge_pixels": 36967,
+    "tag": "webp-q70",
+    "bytes": 29180
+   },
+   {
+    "psnr": 35.54,
+    "ssim": 0.9787,
+    "p95_maxerr": 12.98,
+    "maxerr": 96.2,
+    "edge_mae": 3.99,
+    "visible_mae": 3.9,
+    "alpha_mae": 0.253,
+    "edge_pixels": 36967,
+    "tag": "avif-q60",
+    "bytes": 20397
+   },
+   {
+    "psnr": 33.58,
+    "ssim": 0.9659,
+    "p95_maxerr": 16.85,
+    "maxerr": 146.7,
+    "edge_mae": 4.94,
+    "visible_mae": 4.79,
+    "alpha_mae": 0.307,
+    "edge_pixels": 36967,
+    "tag": "avif-q50",
+    "bytes": 14317
+   },
+   {
+    "psnr": 31.44,
+    "ssim": 0.9463,
+    "p95_maxerr": 20.84,
+    "maxerr": 143.9,
+    "edge_mae": 6.13,
+    "visible_mae": 5.98,
+    "alpha_mae": 0.366,
+    "edge_pixels": 36967,
+    "tag": "avif-q40",
+    "bytes": 9861
+   }
+  ]
+ },
+ {
+  "asset": "assets/items/spyglass.png",
+  "ref": "original-200x133.png",
+  "target": "200x133",
+  "variants": [
+   {
+    "psnr": 34.64,
+    "ssim": 0.9968,
+    "p95_maxerr": 15.87,
+    "maxerr": 71.4,
+    "edge_mae": 4.22,
+    "visible_mae": 5.22,
+    "alpha_mae": 0.0,
+    "edge_pixels": 4219,
+    "tag": "webp-q90",
+    "bytes": 9996
+   },
+   {
+    "psnr": 33.41,
+    "ssim": 0.991,
+    "p95_maxerr": 18.85,
+    "maxerr": 69.5,
+    "edge_mae": 5.21,
+    "visible_mae": 6.39,
+    "alpha_mae": 0.0,
+    "edge_pixels": 4219,
+    "tag": "webp-q80",
+    "bytes": 8054
+   },
+   {
+    "psnr": 32.53,
+    "ssim": 0.9844,
+    "p95_maxerr": 20.84,
+    "maxerr": 79.4,
+    "edge_mae": 5.88,
+    "visible_mae": 7.11,
+    "alpha_mae": 0.0,
+    "edge_pixels": 4219,
+    "tag": "webp-q75",
+    "bytes": 7360
+   },
+   {
+    "psnr": 32.27,
+    "ssim": 0.9826,
+    "p95_maxerr": 21.83,
+    "maxerr": 75.4,
+    "edge_mae": 6.07,
+    "visible_mae": 7.36,
+    "alpha_mae": 0.0,
+    "edge_pixels": 4219,
+    "tag": "webp-q70",
+    "bytes": 7116
+   },
+   {
+    "psnr": 35.7,
+    "ssim": 0.9896,
+    "p95_maxerr": 13.95,
+    "maxerr": 72.4,
+    "edge_mae": 4.21,
+    "visible_mae": 5.03,
+    "alpha_mae": 0.413,
+    "edge_pixels": 4219,
+    "tag": "avif-q60",
+    "bytes": 5280
+   },
+   {
+    "psnr": 33.54,
+    "ssim": 0.9813,
+    "p95_maxerr": 18.51,
+    "maxerr": 98.2,
+    "edge_mae": 5.26,
+    "visible_mae": 6.37,
+    "alpha_mae": 0.526,
+    "edge_pixels": 4219,
+    "tag": "avif-q50",
+    "bytes": 4089
+   },
+   {
+    "psnr": 31.38,
+    "ssim": 0.965,
+    "p95_maxerr": 23.69,
+    "maxerr": 120.1,
+    "edge_mae": 6.65,
+    "visible_mae": 8.16,
+    "alpha_mae": 0.598,
+    "edge_pixels": 4219,
+    "tag": "avif-q40",
+    "bytes": 3254
+   }
+  ]
+ }
+]

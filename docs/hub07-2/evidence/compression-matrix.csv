@@ -1,0 +1,7 @@
+﻿asset,origin_MiB,origin_px,target_px,png_recompressed_KiB,webp_q95,webp_q90,webp_q85,webp_q80,webp_q75,webp_q70,webp_lossless,avif_q70,avif_q60,avif_q50,avif_q40,avif_q32
+assets/characters/wolf/idle.png,1.91,1240x1269,336x344,198.0,46.4,38.1,31.7,27.5,24.1,23.2,118.1,25.3,19.4,14.0,10.1,8.0
+assets/characters/cat/victory.png,2.02,1199x1312,512x560,501.2,114.7,92.4,76.9,68.3,60.9,58.6,293.5,55.5,42.1,30.3,21.4,16.4
+assets/cards/joker.png,3.21,1024x1536,330x495,351.2,74.6,54.2,40.8,31.9,25.3,23.4,214.1,32.4,22.3,14.5,9.5,7.1
+assets/backgrounds/bg_01_tavern_v1.png,1.45,1672x941,1672x941,1868.5,210.3,128.5,84.8,62.6,46.9,43.8,1106.1,72.2,55.1,41.0,26.6,18.4
+assets/ui/room_code_plaque.png,1.82,1942x809,640x267,251.2,61.8,49.8,41.7,35.8,31.4,30.1,152.6,26.7,19.9,14.0,9.6,7.2
+assets/items/spyglass.png,1.79,1536x1024,200x133,30.4,11.6,10.1,9.0,8.2,7.5,7.3,21.2,6.3,5.2,4.0,3.2,2.6
